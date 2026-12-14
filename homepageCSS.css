@@ -273,6 +273,7 @@ a:hover {
 }
 
 .navLink1 {
+    text-decoration:none;
     box-sizing:border-box;
     padding-right:16px;
     font-size:24px;
@@ -2566,6 +2567,10 @@ input::placeholder {
 
 /* #endregion */
 
+
+
+/* #region | Spoiler alerts on pages */
+
 .spoilerAlertBackground {
     position:fixed;
     width:100%;
@@ -2648,4 +2653,4 @@ input::placeholder {
     color:var(--secondaryColour)
 }
 
-/* #region | Spoiler alerts on pages */
+/* #endregion */
