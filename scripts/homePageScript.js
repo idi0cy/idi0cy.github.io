@@ -814,7 +814,6 @@ function updateScrollThumb(event) {
     theMainBody.scrollTo({
       left:0,
       top: ((theMainBody.scrollHeight - ((ratio/100) * theMainBody.offsetHeight)) * (ratio/100)),
-      behavior:'smooth'
     })
   }
 }
