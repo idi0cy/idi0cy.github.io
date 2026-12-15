@@ -1966,24 +1966,19 @@ sup:hover {
 .foldingSection {
     max-width:100%;
     padding:12px;
-    background-color: var(--secondaryColour);
+    background-color: var(--quaternaryColour);
     margin-top:24px;
     margin-bottom:24px;
     clip-path: polygon(0 0, calc(100% - 1.5em) 0, 100% 1.5em, 100% 100%, 100% 100%, 0 100%, 0 100%, 0 0);
-    height:100%;
+    border: 2px solid var(--tertiaryColour)
 }
 
-.foldingSecBorder {
-    width:calc(100% - 2px);
-    background-color: var(--quaternaryColour);
-    position:relative;
-    height:calc(100% - 2px);
-    z-index:10;
+.foldingSection::after{
+    content:'';
+    width:2.12em;
+    height:2px;
 
-    top:1px;
-    left:1px;
-
-    clip-path:polygon(0 0, calc(100% - 1.5em) 0, 100% 1.5em, 100% 100%, 100% 100%, 0 100%, 0 100%, 0 0);
+    background-color: var(--tertiaryColour);
 }
 
 .foldHeader1 {
