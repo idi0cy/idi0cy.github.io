@@ -1970,19 +1970,25 @@ sup:hover {
     margin-top:24px;
     margin-bottom:24px;
     clip-path: polygon(0 0, calc(100% - 1.5em) 0, 100% 1.5em, 100% 100%, 100% 100%, 0 100%, 0 100%, 0 0);
-    border: 2px solid var(--tertiaryColour)
+    border: 2px solid var(--tertiaryColour);
+    position:relative;
 }
-
 .foldingSection::after{
     content:'';
-    width:2.12em;
+    width:2.12132em;
     height:2px;
-
     background-color: var(--tertiaryColour);
+
+    display:inline-block;
+    position:absolute;
+    top:0;
+    right:0;
+    /* Remember 15px X and 4px Y */
+    transform: rotate(45deg) translateX(0.7em) translateY(0.15em);
 }
 
 .foldHeader1 {
-    font-size:clamp(16px, 2vw, 24px);
+    font-size:clamp(24px, 2vw, 32px);
     color:var(--secondBaseColour);
 }
 
