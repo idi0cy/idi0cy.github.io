@@ -13,18 +13,3 @@ function foldSection_type2(selector) {
         foldingArrow.classList.add('open')
     }
 }
-
-var windowSizeX = 0
-var windowSizeY = window.innerHeight
-
-const fontNode = document.querySelector(".foldingSection")
-var thingy = window.getComputedStyle(fontNode, null).getPropertyValue('font-size')
-var fontSize = parseFloat(thingy)
-
-var targetFontSize = 0
-
-function calculateCorrectStyles() {
-    fontSize = parseFloat(fontSize)
-    console.log(fontSize)
-}
-window.addEventListener('resize', calculateCorrectStyles)
