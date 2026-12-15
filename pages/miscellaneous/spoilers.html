@@ -3,12 +3,448 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Spoiler Warning System | Deicidium</title>
-    <link rel="stylesheet" href="../../homepageCSS.css">
+    <title>Default Template | Deicidium</title>
+    <link rel="stylesheet" href="/homepageCSS.css">
 </head>
-<body>
-    
+<body class="noPadding">
+
+    <header class = "flexBoxTop">
+        <div class="LogoAndTitleFlex">
+            <a href="/index.html">
+
+                <!--BIG SPOOKY SVG-->
+                <?xml version="1.0" encoding="utf-8"?>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="-75.1978 -75.1413 662.3449 662.367" width="662.3449px" height="662.367px" xmlns:bx="https://boxy-svg.com" id="logo" color="rgb(67, 247, 233)">
+                    <ellipse style="fill: none; paint-order: fill; stroke: currentColor; stroke-width: 24px; transform-origin: 255.276px 209.961px 0px;" cx="256" cy="256" rx="243.83" ry="243.802" transform="matrix(0.48231202, -0.87599897, 0.87599897, 0.48231202, -39.98068603, 24.51028107)" class="logoColourChange"/>
+                    <ellipse style="fill: none; paint-order: fill; stroke: currentColor; stroke-width: 16px; transform-origin: 255.276px 209.961px 0px;" cx="256" cy="256" rx="42.517" ry="42.517" transform="matrix(0.48231202, -0.87599897, 0.87599897, 0.48231202, -39.98076995, 24.51018952)" class="logoColourChange"/>
+                    <path style="fill: none; stroke: currentColor; stroke-width: 16px; transform-origin: 215.296px 234.471px 0px;" d="M 216.048 36.004 L 216.039 237.857" transform="matrix(0.48231101, -0.87599999, 0.87599999, 0.48231101, 5.7e-7, 0.00001252)" class="logoColourChange"/>
+                    <path style="fill: none; stroke: currentColor; stroke-width: 16px; transform-origin: 215.295px 234.472px 0px;" d="M 256.028 299.328 L 257.423 500.355" transform="matrix(0.99979395, -0.020303, 0.020303, 0.99979395, -0.00002374, -0.00004164)" class="logoColourChange"/>
+                    <path d="M 261.007 184.924 L 273.93 210.77 L 248.084 210.77 L 261.007 184.924 Z" bx:shape="triangle 248.084 184.924 25.846 25.846 0.5 0 1@ea77e27d" style="stroke: rgb(0, 0, 0); stroke-width: 0px; fill: currentColor; transform-origin: 280.525px 243.284px 0px;" transform="matrix(-0.96516699, -0.26163599, 0.26163599, -0.96516699, -78.42181534, 131.83637967)" class="logoColourChange"/>
+                    <path style="fill: none; stroke: currentColor; stroke-width: 16px; transform-origin: 215.298px 234.471px 0px;" d="M 175.677 301.758 L 175.669 503.61" transform="matrix(-0.51748002, -0.85569501, 0.85569501, -0.51748002, 0.00000489, 0.00000399)" class="logoColourChange"/>
+                    <path style="fill: none; stroke: currentColor; stroke-width: 12px; transform-origin: 215.296px 234.471px 0px;" d="M 76.264 118.834 L 186.561 250.696" transform="matrix(0.48231101, -0.87599999, 0.87599999, 0.48231101, 5.7e-7, 0.00001252)" class="logoColourChange"/>
+                    <path style="fill: none; stroke: rgb(0, 0, 0); stroke-width: 1px; transform-origin: 215.296px 234.471px 0px;" d="" transform="matrix(0.99980593, -0.01972, 0.01972, 0.99980593, -0.00000299, -0.00001037)" class="logoColourChange"/>
+                    <path style="fill: none; stroke: rgb(0, 0, 0); stroke-width: 1px; transform-origin: 215.296px 234.471px 0px;" d="" transform="matrix(0.99980593, -0.01972, 0.01972, 0.99980593, -0.00000299, -0.00001037)" class="logoColourChange"/>
+                    <path style="fill: none; stroke: rgb(0, 0, 0); stroke-width: 1px; transform-origin: 215.296px 234.471px 0px;" d="" transform="matrix(0.99980593, -0.01972, 0.01972, 0.99980593, -0.00000299, -0.00001037)" class="logoColourChange"/>
+                    <path style="fill: none; stroke: currentColor; stroke-width: 12px; transform-origin: 215.296px 234.471px 0px;" d="M 106.368 223.292 L 177.561 260.939" transform="matrix(0.48231101, -0.87599999, 0.87599999, 0.48231101, 5.7e-7, 0.00001252)" class="logoColourChange"/>
+                    <path style="fill: none; stroke: currentColor; stroke-width: 12px; transform-origin: 215.296px 234.471px 0px;" d="M 45.867 320.476 L 173.591 289.447" transform="matrix(0.48231101, -0.87599999, 0.87599999, 0.48231101, 5.7e-7, 0.00001252)" class="logoColourChange"/>
+                    <path style="fill: none; stroke: currentColor; stroke-width: 12px; transform-origin: 215.296px 234.471px 0px;" d="M 17.719 252.701 L 174.391 275.445" transform="matrix(0.48231101, -0.87599999, 0.87599999, 0.48231101, 5.7e-7, 0.00001252)" class="logoColourChange"/>
+                    <path style="fill: none; stroke: currentColor; stroke-width: 12px; transform-origin: 215.296px 234.471px 0px;" d="M 189.102 208.67 L 200.55 241.995" transform="matrix(0.48231101, -0.87599999, 0.87599999, 0.48231101, 5.7e-7, 0.00001252)" class="logoColourChange"/>
+                    <path d="M 261.007 184.924 L 273.93 210.77 L 248.084 210.77 L 261.007 184.924 Z" bx:shape="triangle 248.084 184.924 25.846 25.846 0.5 0 1@ea77e27d" style="stroke: rgb(0, 0, 0); stroke-width: 0px; fill: currentColor; transform-origin: 280.525px 243.284px 0px;" transform="matrix(0.177651, -0.98409402, 0.98409402, 0.177651, -59.80739426, -11.06858305)" class="logoColourChange"/>
+                    <path style="stroke: rgb(0, 0, 0); stroke-width: 0px; fill: currentColor; transform-origin: 634.605px 492.406px 0px;" transform="matrix(-0.282251, -0.75106198, 0.75106198, -0.282251, -373.15413977, -378.55391833)" d="M 732.3 461.019 A 106.278 106.278 0 0 1 682.344 577.921 L 664.228 546.703 A 70.184 70.184 0 0 0 697.218 469.503 Z" bx:shape="pie 629 486 70.184 106.278 76.405 149.872 1@a56f7088" class="logoColourChange"/>
+                    <rect x="303.92" y="159.902" width="25.435" height="158.489" style="stroke: rgb(0, 0, 0); fill: currentColor; stroke-width: 0px; transform-origin: 338.717px 242.044px 0px;" transform="matrix(0.827613, -0.56129903, 0.56129903, 0.827613, -77.26614959, -128.1920533)" class="logoColourChange"/>
+                    <path d="M 42.726 131.402 L 55.255 155.719 L 42.726 155.719 L 42.726 131.402 Z" bx:shape="triangle 42.726 131.402 12.529 24.317 0 0 1@dafec501" style="stroke: rgb(0, 0, 0); stroke-width: 0px; fill: currentColor; transform-origin: 33.288px 231.957px 0px;" transform="matrix(-0.82700998, 0.56218702, -0.56218702, -0.82700998, 228.16267058, -118.10516573)" class="logoColourChange"/>
+                    <path d="M -48.909 -90.088 L -34.567 -73.415 L -48.909 -73.415 L -48.909 -90.088 Z" bx:shape="triangle -48.909 -90.088 14.342 16.673 0 0 1@13a8d453" style="stroke: rgb(0, 0, 0); stroke-width: 0px; fill: currentColor; transform-origin: -14.998px 3.192px 0px;" transform="matrix(0.83385909, -0.55197698, -0.55197698, -0.83385909, 276.44917023, 110.66049112)" class="logoColourChange"/>
+                    <path d="M 316.028 57.033 L 335.442 73.468 L 274.623 145.305 L 260.106 123.089 L 316.028 57.033 Z M 255.309 168.121 L 240.791 145.905 L 257.911 125.681 L 272.43 147.897 L 255.309 168.121 Z M 233.035 194.429 L 213.625 177.993 L 238.596 148.497 L 253.115 170.712 L 233.035 194.429 Z" style="stroke: rgb(0, 0, 0); fill: currentColor; stroke-width: 0px; transform-origin: 261.449px 113.851px 0px;" transform="matrix(0.99982899, -0.01851, 0.01851, 0.99982899, -0.00000694, 0.00003307)" class="logoColourChange"/>
+                    <path d="M 42.726 131.403 L 55.255 155.721 L 42.726 155.721 L 42.726 131.403 Z" bx:shape="triangle 42.726 131.403 12.529 24.318 0 0 1@4d5ea9c3" style="stroke: rgb(0, 0, 0); stroke-width: 0px; fill: currentColor; transform-origin: 73.023px 235.504px 0px;" transform="matrix(-0.77572399, -0.631073, 0.631073, -0.77572399, 188.42748954, -121.65246357)" class="logoColourChange"/>
+                    <path d="M 48.909 90.088 L 63.251 106.761 L 48.909 106.761 L 48.909 90.088 Z" bx:shape="triangle 48.909 90.088 14.342 16.673 0 0 1@3a8078e7" style="stroke: rgb(0, 0, 0); stroke-width: 0px; fill: currentColor; transform-origin: 43.045px 186.423px 0px;" transform="matrix(0.76790601, 0.64056301, 0.64056301, -0.76790601, 218.4051958, -72.57108795)" class="logoColourChange"/>
+                    <ellipse style="fill: rgba(0, 0, 0, 0); stroke: currentColor; stroke-width: 8px; transform-origin: 255.206px 298.341px 0px;" cx="211.548" cy="113.318" rx="44.545" ry="44.545" transform="matrix(-0.46847099, 0.88347906, -0.88347906, -0.46847099, -39.90880978, -63.86868947)" class="logoColourChange"/>
+                    <ellipse style="fill: rgba(0, 0, 0, 0); stroke: currentColor; stroke-width: 3px; transform-origin: 256.321px 298.343px 0px;" cx="256.614" cy="113.394" rx="44.545" ry="44.545" transform="matrix(-0.46847099, 0.88347906, -0.88347906, -0.46847099, -41.0225923, -63.87086122)" class="logoColourChange"/>
+                    <ellipse style="fill: rgba(0, 0, 0, 0); stroke: currentColor; stroke-width: 8px; transform-origin: 257.464px 298.344px 0px;" cx="302.84" cy="113.464" rx="44.545" ry="44.545" transform="matrix(-0.46847099, 0.88347906, -0.88347906, -0.46847099, -42.16678187, -63.87313325)" class="logoColourChange"/>
+                    <ellipse style="fill: rgba(0, 0, 0, 0); stroke: currentColor; stroke-width: 8px; transform-origin: 255.766px 297.381px 0px;" cx="234.213" cy="74.505" rx="44.545" ry="44.545" transform="matrix(-0.46847099, 0.88347906, -0.88347906, -0.46847099, -40.46882906, -62.90849921)" class="logoColourChange"/>
+                    <ellipse style="fill: rgba(0, 0, 0, 0); stroke: currentColor; stroke-width: 8px; transform-origin: 256.887px 297.376px 0px;" cx="279.538" cy="74.292" rx="44.545" ry="44.545" transform="matrix(-0.46847099, 0.88347906, -0.88347906, -0.46847099, -41.5899988, -62.90342209)" class="logoColourChange"/>
+                    <ellipse style="fill: rgba(0, 0, 0, 0); stroke: currentColor; stroke-width: 8px; transform-origin: 255.764px 299.32px 0px;" cx="234.14" cy="152.919" rx="44.545" ry="44.545" transform="matrix(-0.46847099, 0.88347906, -0.88347906, -0.46847099, -40.46741017, -64.8479787)" class="logoColourChange"/>
+                    <ellipse style="fill: rgba(0, 0, 0, 0); stroke: currentColor; stroke-width: 8px; transform-origin: 256.892px 299.323px 0px;" cx="279.764" cy="153.013" rx="44.545" ry="44.545" transform="matrix(-0.46847099, 0.88347906, -0.88347906, -0.46847099, -41.59518484, -64.8505402)" class="logoColourChange"/>
+                    <path d="M 261.006 184.924 L 273.929 210.77 L 248.083 210.77 L 261.006 184.924 Z" bx:shape="triangle 248.083 184.924 25.846 25.846 0.5 0 1@3abb82eb" style="stroke: rgb(0, 0, 0); stroke-width: 0px; fill: currentColor; transform-origin: 280.524px 243.282px 0px;" transform="matrix(-0.19606699, -0.98058999, 0.98058999, -0.19606699, -191.43706957, 28.88447359)" class="logoColourChange"/>
+                    <path d="M 261.007 184.924 L 273.93 210.77 L 248.084 210.77 L 261.007 184.924 Z" bx:shape="triangle 248.084 184.924 25.846 25.846 0.5 0 1@ea77e27d" style="stroke: rgb(0, 0, 0); stroke-width: 0px; fill: currentColor; transform-origin: 280.525px 243.284px 0px;" transform="matrix(-0.54731202, -0.83692902, 0.83692902, -0.54731202, -109.06032481, 45.93351996)" class="logoColourChange"/>
+                    <path d="M 261.006 184.924 L 273.929 210.77 L 248.083 210.77 L 261.006 184.924 Z" bx:shape="triangle 248.083 184.924 25.846 25.846 0.5 0 1@3abb82eb" style="stroke: rgb(0, 0, 0); stroke-width: 0px; fill: currentColor; transform-origin: 280.525px 243.284px 0px;" transform="matrix(-0.79824692, -0.60233003, 0.60233003, -0.79824692, -132.35126122, 124.75802965)" class="logoColourChange"/>
+                </svg>
+                <!--BIG SPOOKY SVG-->
+
+            </a>
+            <div class="cmu topTitle">
+                <a href="/index.html" class="deicidiumTitle link1">Deicidium</a>
+            </div>
+        </div>
+        <div class="cmu topBarButtonContainer">
+            <div class="menuDropdown">
+                <div class="dropDownContainerDown">
+                    <a class="navLink1">Orientation</a>
+                    <a href="/pages/miscellaneous/credits.html" class="navLink1">Credits</a>
+                    <a class="navLink1" onclick="openSettings()">Settings</a>
+                </div>
+                <div class="menuIcon" onclick="menuAnimation(this)">
+                    <div class="menuBar1"></div>
+                    <div class="menuBar2"></div>
+                    <div class="menuBar3"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="mainBodyAndSideBar">
+        <div class="sideBarStuff">
+            <div class="sideBarStory focused">
+
+                <div class="sideNavSec">
+                    <a class="sideNavLink">No, not yet.</a>
+                </div>
+
+            </div>
+            
+            <div class="sideBarLore">
+
+                <div class="sideNavSec">
+                    <div class="sideNavHeader" onclick="openSideBarSection(this)">
+                        <div class="sideBarArrow">
+                            <div class="sideBarArrowLine1"></div>
+                            <div class="sideBarArrowLine2"></div>
+                        </div>
+                        <div>Cosmology</div>
+                    </div>
+
+                    <div class="minSideNavSec indentNone">
+                        <div class="sideNavSec">
+
+                            <a href="/pages/worldbuilding/cosmology/dimensionsWB.html" class="sideNavLink indentOne">Dimensionality</a>
+                            <a href="/pages/worldbuilding/cosmology/universeWB.html" class="sideNavLink indentOne">Universe</a>
+                            <a href="/pages/worldbuilding/cosmology/fractalverseWB.html" class="sideNavLink indentOne">Fractalverse</a>
+                            <a href="/pages/pageNotAdded.html" class="sideNavLink indentOne">Energy Incursions</a>
+                            <a href="/pages/worldbuilding/cosmology/noosphereWB.html" class="sideNavLink indentOne">Noosphere</a>
+                            
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sideNavSec">
+                    <div class="sideNavHeader" onclick="openSideBarSection(this)">
+                        <div class="sideBarArrow">
+                            <div class="sideBarArrowLine1"></div>
+                            <div class="sideBarArrowLine2"></div>
+                        </div>
+                        <div>History</div>
+                    </div>
+
+                    <div class="minSideNavSec indentNone">
+                        <div class="sideNavSec">
+
+                            <a href="/pages/pageNotAdded.html" class="sideNavLink indentOne">Humanity</a>
+                            <a href="/pages/worldbuilding/lore/interbranchCommitteeWB.html" class="sideNavLink indentOne">Interbranch Committee</a>
+                            
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sideNavSec">
+
+                    <div class="sideNavHeader" onclick="openSideBarSection(this)">
+                        <div class="sideBarArrow">
+                            <div class="sideBarArrowLine1"></div>
+                            <div class="sideBarArrowLine2"></div>
+                        </div>
+                        <div>Physics</div>
+                    </div>
+
+                    <div class="minSideNavSec indentNone">
+                        <div class="sideNavSec">
+
+                            <a href="/pages/pageNotAdded.html" class="sideNavLink indentOne">Primal Dogma (Faith Complex)</a>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="sideNavSec">
+
+                    <div class="sideNavHeader" onclick="openSideBarSection(this)">
+                        <div class="sideBarArrow">
+                            <div class="sideBarArrowLine1"></div>
+                            <div class="sideBarArrowLine2"></div>
+                        </div>
+                        <div>Politics</div>
+                    </div>
+
+                    <div class="minSideNavSec indentNone">
+
+                        <div class="sideNavSec">
+                            <div class="sideNavHeader indentOne" onclick="openSideBarSection(this)">
+                                <div class="sideBarArrow">
+                                    <div class="sideBarArrowLine1"></div>
+                                    <div class="sideBarArrowLine2"></div>
+                                </div>
+                                <div>Political Theory</div>
+                            </div>
+                            
+                            <div class="minSideNavSec indentTwo">
+                                <div class="sideNavSec">
+                                    <a href="/pages/pageNotAdded.html" class="sideNavLink indentTwo">Governance</a>
+                                    <a href="/pages/pageNotAdded.html" class="sideNavLink indentTwo">Military</a>
+                                    <a href="/pages/pageNotAdded.html" class="sideNavLink indentTwo">Trade</a>
+                                    <a href="/pages/pageNotAdded.html" class="sideNavLink indentTwo">Universes (politics)</a>
+                                    <a href="/pages/pageNotAdded.html" class="sideNavLink indentTwo">Vacuum Space (politics)</a>
+                                </div>
+                                
+                            </div>
+                        </div>
 
 
+                        <div class="sideNavSec">
+                            <div class="sideNavHeader indentOne" onclick="openSideBarSection(this)">
+                                <div class="sideBarArrow">
+                                    <div class="sideBarArrowLine1"></div>
+                                    <div class="sideBarArrowLine2"></div>
+                                </div>
+                                <div>GOIs</div>
+                            </div>
+                            
+                            <div class="minSideNavSec indentTwo">
+                                
+                                <div class="sideNavSec">
+                                    <a href="/pages/pageNotAdded.html" class="sideNavLink indentTwo">Amentic Incorporated</a>
+                                    <a href="/pages/pageNotAdded.html" class="sideNavLink indentTwo">Church of the Akrilith</a>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="sideNavSec">
+
+                    <div class="sideNavHeader" onclick="openSideBarSection(this)">
+                        <div class="sideBarArrow">
+                            <div class="sideBarArrowLine1"></div>
+                            <div class="sideBarArrowLine2"></div>
+                        </div>
+                        <div>Technology</div>
+                    </div>
+
+                    <div class="minSideNavSec indentNone">
+
+                        <div class="sideNavSec">
+                            <a href="/pages/pageNotAdded.html" class="sideNavLink indentOne">Scanning</a>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="sideBarMisc">
+                <a href="/index.html" class="sideNavLink">Home Page</a>
+                <a href="/pages/miscellaneous/credits.html" class="sideNavLink">Credits</a>
+                <a href="/pages/pageNotAdded.html" class="sideNavLink">Orientation</a>
+            </div>
+
+            <div class="sideBarManipulations">
+                <button class="openBarButton" onclick="openSideBar()">
+                    <div class="openBarButtonLine1"></div>
+                    <div class="openBarButtonLine2"></div>
+                </button>
+                <button class="openStoryBarButton opened" onclick="openStorySideBar(this)">
+                    PLOT
+                </button>
+                <button class="openWorldbuildingBarButton" onclick="openWorldbuildingSideBar(this)">
+                    LORE
+                </button>
+                <button class="openMiscBarButton" onclick="openMiscSideBar(this)">
+                    MISC
+                </button>
+            </div>
+        </div>
+
+        <div class="mainBody">
+            <div class="scrollBar">
+                <div class="scrollThumb">
+                    <div class="scrollThumbBar"></div>
+                    <div class="scrollThumbDot"></div>
+                    <div class="scrollThumbBar"></div>
+                </div>
+            </div>
+
+            <div class="gridBackground"></div>
+
+            <div class="pageDocumentCenterer">
+
+                <div class="creditsBody">
+                    
+                    <div class="pageDocTitle">SPOILER SYSTEM</div>
+                    <div class="quoteContainer"><div class="textGoBlue"><strong>"</strong>Spoilers for a plotline that doesn't exist.<strong>"</strong></div></div>
+                    <div class="horizontalLine1"></div>
+
+                    <p>Wow, this is such a good explanation of the spoiler warning system idi0cy! Thank you random stranger on the internet!</p>
+                    <p class="indented">There's text here. There's going to be soooooooooo much text. Just haven't written it yet...</p>
+
+                    <div class="footnoteDivider"></div>
+
+                    <div class="spoilerStatement">
+                        <div class="spoilerHeader">SPOILER GRADE: 1</div>
+                        <div class="horizontalLine2"></div>
+                        <p class="docText">This article contains information pertinent to the plot and general direction of Deicidium. Proceed bearing the risk of spoilers in mind. Spoiler grade is 1/5.<br><br><a class="link1 colour" href="/pages/miscellaneous/spoilers.html">Spoiler Grading System</a></p>
+                    </div>
+
+                    <div class="footnoteDivider"></div>
+
+                </div>
+            </div>
+
+            
+
+            <section class="footer">
+
+                <!--BIG SPOOKY SVG-->
+                <?xml version="1.0" encoding="utf-8"?>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="-75.1978 -75.1413 662.3449 662.367" width="662.3449px" height="662.367px" xmlns:bx="https://boxy-svg.com" color="rgb(67, 247, 233)" class="footerLogo">
+                    <ellipse style="fill: none; paint-order: fill; stroke: currentColor; stroke-width: 24px; transform-origin: 255.276px 209.961px 0px;" cx="256" cy="256" rx="243.83" ry="243.802" transform="matrix(0.48231202, -0.87599897, 0.87599897, 0.48231202, -39.98068603, 24.51028107)" class="logoColourChange"/>
+                    <ellipse style="fill: none; paint-order: fill; stroke: currentColor; stroke-width: 16px; transform-origin: 255.276px 209.961px 0px;" cx="256" cy="256" rx="42.517" ry="42.517" transform="matrix(0.48231202, -0.87599897, 0.87599897, 0.48231202, -39.98076995, 24.51018952)" class="logoColourChange"/>
+                    <path style="fill: none; stroke: currentColor; stroke-width: 16px; transform-origin: 215.296px 234.471px 0px;" d="M 216.048 36.004 L 216.039 237.857" transform="matrix(0.48231101, -0.87599999, 0.87599999, 0.48231101, 5.7e-7, 0.00001252)" class="logoColourChange"/>
+                    <path style="fill: none; stroke: currentColor; stroke-width: 16px; transform-origin: 215.295px 234.472px 0px;" d="M 256.028 299.328 L 257.423 500.355" transform="matrix(0.99979395, -0.020303, 0.020303, 0.99979395, -0.00002374, -0.00004164)" class="logoColourChange"/>
+                    <path d="M 261.007 184.924 L 273.93 210.77 L 248.084 210.77 L 261.007 184.924 Z" bx:shape="triangle 248.084 184.924 25.846 25.846 0.5 0 1@ea77e27d" style="stroke: rgb(0, 0, 0); stroke-width: 0px; fill: currentColor; transform-origin: 280.525px 243.284px 0px;" transform="matrix(-0.96516699, -0.26163599, 0.26163599, -0.96516699, -78.42181534, 131.83637967)" class="logoColourChange"/>
+                    <path style="fill: none; stroke: currentColor; stroke-width: 16px; transform-origin: 215.298px 234.471px 0px;" d="M 175.677 301.758 L 175.669 503.61" transform="matrix(-0.51748002, -0.85569501, 0.85569501, -0.51748002, 0.00000489, 0.00000399)" class="logoColourChange"/>
+                    <path style="fill: none; stroke: currentColor; stroke-width: 12px; transform-origin: 215.296px 234.471px 0px;" d="M 76.264 118.834 L 186.561 250.696" transform="matrix(0.48231101, -0.87599999, 0.87599999, 0.48231101, 5.7e-7, 0.00001252)" class="logoColourChange"/>
+                    <path style="fill: none; stroke: rgb(0, 0, 0); stroke-width: 1px; transform-origin: 215.296px 234.471px 0px;" d="" transform="matrix(0.99980593, -0.01972, 0.01972, 0.99980593, -0.00000299, -0.00001037)" class="logoColourChange"/>
+                    <path style="fill: none; stroke: rgb(0, 0, 0); stroke-width: 1px; transform-origin: 215.296px 234.471px 0px;" d="" transform="matrix(0.99980593, -0.01972, 0.01972, 0.99980593, -0.00000299, -0.00001037)" class="logoColourChange"/>
+                    <path style="fill: none; stroke: rgb(0, 0, 0); stroke-width: 1px; transform-origin: 215.296px 234.471px 0px;" d="" transform="matrix(0.99980593, -0.01972, 0.01972, 0.99980593, -0.00000299, -0.00001037)" class="logoColourChange"/>
+                    <path style="fill: none; stroke: currentColor; stroke-width: 12px; transform-origin: 215.296px 234.471px 0px;" d="M 106.368 223.292 L 177.561 260.939" transform="matrix(0.48231101, -0.87599999, 0.87599999, 0.48231101, 5.7e-7, 0.00001252)" class="logoColourChange"/>
+                    <path style="fill: none; stroke: currentColor; stroke-width: 12px; transform-origin: 215.296px 234.471px 0px;" d="M 45.867 320.476 L 173.591 289.447" transform="matrix(0.48231101, -0.87599999, 0.87599999, 0.48231101, 5.7e-7, 0.00001252)" class="logoColourChange"/>
+                    <path style="fill: none; stroke: currentColor; stroke-width: 12px; transform-origin: 215.296px 234.471px 0px;" d="M 17.719 252.701 L 174.391 275.445" transform="matrix(0.48231101, -0.87599999, 0.87599999, 0.48231101, 5.7e-7, 0.00001252)" class="logoColourChange"/>
+                    <path style="fill: none; stroke: currentColor; stroke-width: 12px; transform-origin: 215.296px 234.471px 0px;" d="M 189.102 208.67 L 200.55 241.995" transform="matrix(0.48231101, -0.87599999, 0.87599999, 0.48231101, 5.7e-7, 0.00001252)" class="logoColourChange"/>
+                    <path d="M 261.007 184.924 L 273.93 210.77 L 248.084 210.77 L 261.007 184.924 Z" bx:shape="triangle 248.084 184.924 25.846 25.846 0.5 0 1@ea77e27d" style="stroke: rgb(0, 0, 0); stroke-width: 0px; fill: currentColor; transform-origin: 280.525px 243.284px 0px;" transform="matrix(0.177651, -0.98409402, 0.98409402, 0.177651, -59.80739426, -11.06858305)" class="logoColourChange"/>
+                    <path style="stroke: rgb(0, 0, 0); stroke-width: 0px; fill: currentColor; transform-origin: 634.605px 492.406px 0px;" transform="matrix(-0.282251, -0.75106198, 0.75106198, -0.282251, -373.15413977, -378.55391833)" d="M 732.3 461.019 A 106.278 106.278 0 0 1 682.344 577.921 L 664.228 546.703 A 70.184 70.184 0 0 0 697.218 469.503 Z" bx:shape="pie 629 486 70.184 106.278 76.405 149.872 1@a56f7088" class="logoColourChange"/>
+                    <rect x="303.92" y="159.902" width="25.435" height="158.489" style="stroke: rgb(0, 0, 0); fill: currentColor; stroke-width: 0px; transform-origin: 338.717px 242.044px 0px;" transform="matrix(0.827613, -0.56129903, 0.56129903, 0.827613, -77.26614959, -128.1920533)" class="logoColourChange"/>
+                    <path d="M 42.726 131.402 L 55.255 155.719 L 42.726 155.719 L 42.726 131.402 Z" bx:shape="triangle 42.726 131.402 12.529 24.317 0 0 1@dafec501" style="stroke: rgb(0, 0, 0); stroke-width: 0px; fill: currentColor; transform-origin: 33.288px 231.957px 0px;" transform="matrix(-0.82700998, 0.56218702, -0.56218702, -0.82700998, 228.16267058, -118.10516573)" class="logoColourChange"/>
+                    <path d="M -48.909 -90.088 L -34.567 -73.415 L -48.909 -73.415 L -48.909 -90.088 Z" bx:shape="triangle -48.909 -90.088 14.342 16.673 0 0 1@13a8d453" style="stroke: rgb(0, 0, 0); stroke-width: 0px; fill: currentColor; transform-origin: -14.998px 3.192px 0px;" transform="matrix(0.83385909, -0.55197698, -0.55197698, -0.83385909, 276.44917023, 110.66049112)" class="logoColourChange"/>
+                    <path d="M 316.028 57.033 L 335.442 73.468 L 274.623 145.305 L 260.106 123.089 L 316.028 57.033 Z M 255.309 168.121 L 240.791 145.905 L 257.911 125.681 L 272.43 147.897 L 255.309 168.121 Z M 233.035 194.429 L 213.625 177.993 L 238.596 148.497 L 253.115 170.712 L 233.035 194.429 Z" style="stroke: rgb(0, 0, 0); fill: currentColor; stroke-width: 0px; transform-origin: 261.449px 113.851px 0px;" transform="matrix(0.99982899, -0.01851, 0.01851, 0.99982899, -0.00000694, 0.00003307)" class="logoColourChange"/>
+                    <path d="M 42.726 131.403 L 55.255 155.721 L 42.726 155.721 L 42.726 131.403 Z" bx:shape="triangle 42.726 131.403 12.529 24.318 0 0 1@4d5ea9c3" style="stroke: rgb(0, 0, 0); stroke-width: 0px; fill: currentColor; transform-origin: 73.023px 235.504px 0px;" transform="matrix(-0.77572399, -0.631073, 0.631073, -0.77572399, 188.42748954, -121.65246357)" class="logoColourChange"/>
+                    <path d="M 48.909 90.088 L 63.251 106.761 L 48.909 106.761 L 48.909 90.088 Z" bx:shape="triangle 48.909 90.088 14.342 16.673 0 0 1@3a8078e7" style="stroke: rgb(0, 0, 0); stroke-width: 0px; fill: currentColor; transform-origin: 43.045px 186.423px 0px;" transform="matrix(0.76790601, 0.64056301, 0.64056301, -0.76790601, 218.4051958, -72.57108795)" class="logoColourChange"/>
+                    <ellipse style="fill: rgba(0, 0, 0, 0); stroke: currentColor; stroke-width: 8px; transform-origin: 255.206px 298.341px 0px;" cx="211.548" cy="113.318" rx="44.545" ry="44.545" transform="matrix(-0.46847099, 0.88347906, -0.88347906, -0.46847099, -39.90880978, -63.86868947)" class="logoColourChange"/>
+                    <ellipse style="fill: rgba(0, 0, 0, 0); stroke: currentColor; stroke-width: 3px; transform-origin: 256.321px 298.343px 0px;" cx="256.614" cy="113.394" rx="44.545" ry="44.545" transform="matrix(-0.46847099, 0.88347906, -0.88347906, -0.46847099, -41.0225923, -63.87086122)" class="logoColourChange"/>
+                    <ellipse style="fill: rgba(0, 0, 0, 0); stroke: currentColor; stroke-width: 8px; transform-origin: 257.464px 298.344px 0px;" cx="302.84" cy="113.464" rx="44.545" ry="44.545" transform="matrix(-0.46847099, 0.88347906, -0.88347906, -0.46847099, -42.16678187, -63.87313325)" class="logoColourChange"/>
+                    <ellipse style="fill: rgba(0, 0, 0, 0); stroke: currentColor; stroke-width: 8px; transform-origin: 255.766px 297.381px 0px;" cx="234.213" cy="74.505" rx="44.545" ry="44.545" transform="matrix(-0.46847099, 0.88347906, -0.88347906, -0.46847099, -40.46882906, -62.90849921)" class="logoColourChange"/>
+                    <ellipse style="fill: rgba(0, 0, 0, 0); stroke: currentColor; stroke-width: 8px; transform-origin: 256.887px 297.376px 0px;" cx="279.538" cy="74.292" rx="44.545" ry="44.545" transform="matrix(-0.46847099, 0.88347906, -0.88347906, -0.46847099, -41.5899988, -62.90342209)" class="logoColourChange"/>
+                    <ellipse style="fill: rgba(0, 0, 0, 0); stroke: currentColor; stroke-width: 8px; transform-origin: 255.764px 299.32px 0px;" cx="234.14" cy="152.919" rx="44.545" ry="44.545" transform="matrix(-0.46847099, 0.88347906, -0.88347906, -0.46847099, -40.46741017, -64.8479787)" class="logoColourChange"/>
+                    <ellipse style="fill: rgba(0, 0, 0, 0); stroke: currentColor; stroke-width: 8px; transform-origin: 256.892px 299.323px 0px;" cx="279.764" cy="153.013" rx="44.545" ry="44.545" transform="matrix(-0.46847099, 0.88347906, -0.88347906, -0.46847099, -41.59518484, -64.8505402)" class="logoColourChange"/>
+                    <path d="M 261.006 184.924 L 273.929 210.77 L 248.083 210.77 L 261.006 184.924 Z" bx:shape="triangle 248.083 184.924 25.846 25.846 0.5 0 1@3abb82eb" style="stroke: rgb(0, 0, 0); stroke-width: 0px; fill: currentColor; transform-origin: 280.524px 243.282px 0px;" transform="matrix(-0.19606699, -0.98058999, 0.98058999, -0.19606699, -191.43706957, 28.88447359)" class="logoColourChange"/>
+                    <path d="M 261.007 184.924 L 273.93 210.77 L 248.084 210.77 L 261.007 184.924 Z" bx:shape="triangle 248.084 184.924 25.846 25.846 0.5 0 1@ea77e27d" style="stroke: rgb(0, 0, 0); stroke-width: 0px; fill: currentColor; transform-origin: 280.525px 243.284px 0px;" transform="matrix(-0.54731202, -0.83692902, 0.83692902, -0.54731202, -109.06032481, 45.93351996)" class="logoColourChange"/>
+                    <path d="M 261.006 184.924 L 273.929 210.77 L 248.083 210.77 L 261.006 184.924 Z" bx:shape="triangle 248.083 184.924 25.846 25.846 0.5 0 1@3abb82eb" style="stroke: rgb(0, 0, 0); stroke-width: 0px; fill: currentColor; transform-origin: 280.525px 243.284px 0px;" transform="matrix(-0.79824692, -0.60233003, 0.60233003, -0.79824692, -132.35126122, 124.75802965)" class="logoColourChange"/>
+                </svg>
+                <!--BIG SPOOKY SVG-->
+
+                <div class="footerText">Deicidium</div>
+            </section>
+        </div>
+    </div>
+
+    <div class="settingsPopup">
+        <div class="settingsTop">
+            <div class="windowTitle">Settings</div>
+            <div class="settingsExitButton" onclick="closeSettings()">
+                <div class="settingsExitBar1"></div>
+                <div class="settingsExitBar2"></div>
+            </div>
+        </div>
+
+        <div class="settingsBody">
+            <div class="settingsHeader">Appearance</div>
+            <div class="settingsBox">
+                <div class="settingLabel">Reset Styles</div>
+                <button id="resetAllStyles" onclick="resetAllStyles()">RESET</button>
+            </div>
+            <div class="settingsBox">
+                <div class="settingLabel">Primary Colour</div>
+                
+                <div class="colorSelectBar">
+                    <label class="colorSelectLabel" for="redSelect">R</label>
+                    <input type="range" min="0" max="255" value="0" id="redSelect" class="ColourSelectSlider">
+                </div>
+                <div class="colorSelectBar">
+                    <label class="colorSelectLabel" for="greenSelect">G</label>
+                    <input type="range" min="0" max="255" value="255" id="greenSelect" class="ColourSelectSlider">
+                </div>
+                <div class="colorSelectBar">
+                    <label class="colorSelectLabel" for="blueSelect">B</label>
+                    <input type="range" min="0" max="255" value="255" id="blueSelect" class="ColourSelectSlider">
+                </div>
+                <div class="colourResult">
+                    <input class="colourOutput" type="text" readonly>
+                    <div class="colourDisplay"></div>
+                </div>
+                <div class="colourButtons">
+                    <button id="copyColour">Copy</button>
+                    <button id="applyPrimaryColourTheme" onclick="applyColourScheme()">Apply</button>
+                </div>
+            </div>
+
+            <div class="settingsBox">
+                <div class="settingLabel">Secondary Colour</div>
+
+                <div class="colourSelectBar">
+                    <label class="colorSelectLabel" for="redSelect2">R</label>
+                    <input type="range" class="colourSelectSliderTwo" id="redSelect2" min="0" max="255" value="255">
+                </div>
+                <div class="colourSelectBar">
+                    <label class="colorSelectLabel" for="greenSelect2">G</label>
+                    <input type="range" class="colourSelectSliderTwo" id="greenSelect2" min="0" max="255" value="255">
+                </div>
+                <div class="colourSelectBar">
+                    <label class="colorSelectLabel" for="blueSelect2">B</label>
+                    <input type="range" class="colourSelectSliderTwo" id="blueSelect2" min="0" max="255" value="255">
+                </div>
+                <div class="colourResult">
+                    <input class="colourOutput2" type="text" readonly>
+                    <div class="colourDisplay2"></div>
+                </div>
+                <div class="colourButtons">
+                    <button id="copyColour2">Copy</button>
+                    <button id="applySecondaryColourTheme" onclick="applySecondaryColour()">Apply</button>
+                </div>
+            </div>
+
+            <div class="settingsBox">
+                <div class="settingLabel">Body Text Font</div>
+
+                <div class="fontScrollAndSearch">
+                    <div class="wheelAndButtons">
+                        <div class="fontScrollWheel1"></div>
+                        <div class="upAndDownButtons">
+                            <div class="upButton first" onclick="wheel1Move('-')">
+                                <div class="upScrollButtonBar1"></div>
+                                <div class="upScrollButtonBar2"></div>
+                            </div>
+                            <div class="downButton first" onclick="wheel1Move('+')">
+                                <div class="downScrollButtonBar1"></div>
+                                <div class="downScrollButtonBar2"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <input id="fontSearch1" type="text" class="fontSearchBar" placeholder="Search"></input>
+                </div>
+
+                <div id="applyBodyTextFont" onclick="applyBodyFont()">Apply</div>
+            </div>
+
+            <div class="settingsBox">
+                <div class="settingLabel">Title Text Font</div>
+
+                <div class="fontScrollAndSearch">
+                    <div class="wheelAndButtons">
+
+                        <div class="fontScrollWheel2"></div>
+
+                        <div class="upAndDownButtons">
+                            <div class="upButton second" onclick="wheel2Move('-')">
+                                <div class="upScrollButtonBar1"></div>
+                                <div class="upScrollButtonBar2"></div>
+                            </div>
+                            <div class="downButton second" onclick="wheel2Move('+')">
+                                <div class="downScrollButtonBar1"></div>
+                                <div class="downScrollButtonBar2"></div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <input id="fontSearch2" type="text" class="fontSearchBar" placeholder="Search"></input>
+                </div>
+
+                <div id="applyTitleTextFont" onclick="applyTitleFont()">Apply</div>
+            </div>
+        </div>
+    </div>
+
+    <!--JAVASCRIPT LINK(s)-->
+    <script src="/scripts/homePageScript.js"></script>
+    <!--JAVASCRIPT LINK(s)-->
 </body>
 </html>
