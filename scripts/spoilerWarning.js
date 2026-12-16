@@ -22,16 +22,20 @@ const spoilerBackgroundReal = document.querySelector('.spoilerAlertBackground')
 
 function closeSpoilerPopup() {
     if (timePassed) {
+        
         spoilerBackgroundReal.style.animation = 'none'
         spoilerBackgroundReal.offsetHeight
         spoilerBackgroundReal.style.animation = null
         spoilerBackgroundReal.style.animationDirection = 'reverse'
+        spoilerBackgroundReal.style.animationPlayState = "running"
 
         spoilerBackgroundReal.classList.remove('open')
-
-        setTimeout(() => {
-            spoilerBackground.remove()
-        }, 1000)
+        if (!spoilerBackground.classList.contains("demo")) {
+            setTimeout(() => {
+                spoilerBackground.remove()
+            }, 1000)
+        }
+        
     }
 }
 
@@ -45,3 +49,12 @@ spoilerBackground.addEventListener('click', function (event) {
         closeSpoilerPopup()
     }
 })
+
+function demoSpoiler() {
+    spoilerBackgroundReal.classList.add('open')
+
+    spoilerBackgroundReal.style.animation = 'none'
+    spoilerBackgroundReal.offsetHeight
+    spoilerBackgroundReal.style.animation = null
+    spoilerBackgroundReal.style.animationDirection = 'normal'
+}

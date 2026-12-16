@@ -1918,7 +1918,12 @@ sup:hover {
     padding-left:8px;
     line-height:32px;
     cursor: pointer;
+    transition: .25s ease;
 }
+.returnHomeInnocent:hover{
+    background-color: var(--sideNavColourTrans);
+}
+
 
 .header1 {
     font-size:clamp(20px, 5vw, 48px);
@@ -2594,7 +2599,9 @@ input::placeholder {
     z-index:25;
     cursor: pointer;
     animation: errorAppear 1s cubic-bezier(.91,.36,.6,.88) both;
+    opacity:0;
     pointer-events:none;
+    animation-play-state: paused;
 }
 
 .spoilerAlertBackground2 {
@@ -2608,6 +2615,7 @@ input::placeholder {
 .spoilerAlertBackground.open {
     opacity:1;
     pointer-events:all;
+    animation-play-state:running;
 }
 
 .spoilerAlertPopup {
