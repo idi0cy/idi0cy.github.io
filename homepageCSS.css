@@ -1952,7 +1952,6 @@ sup:hover {
     transform:rotate(45deg) translateY(0px) translateX(18px)
 }
 
-
 .horizontalLine2 {
     height:2px;
     width:100%;
@@ -1960,8 +1959,9 @@ sup:hover {
     margin-top:8px;
     margin-bottom:8px;
 }
-/* #region | Code for collapsing sections*/
 
+
+/* #region | Code for collapsing sections*/
 
 .foldingSection {
     max-width:100%;

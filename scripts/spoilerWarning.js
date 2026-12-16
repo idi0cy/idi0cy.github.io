@@ -37,7 +37,7 @@ function closeSpoilerPopup() {
 
 checkPermissions()
 
-const spoilerBackground = document.querySelector('.spoilerAlertBackground2')
+const spoilerBackground = document.querySelector('.spoilerAlertBackground')
 
 spoilerBackground.addEventListener('click', function (event) {
     let selection = window.getSelection()
