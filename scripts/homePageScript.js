@@ -428,14 +428,14 @@ const fw2DownButton = document.querySelector(".downButton.second")
 
 //efficiency. automation. unmatched. introducing:
 const availableFonts = [
-  "../fonts/ArialCE.ttf",
-  "../fonts/calibri-regular.ttf",
-  "../fonts/cmuntt.ttf",
-  "../fonts/COMIC.TTF",
-  "../fonts/JetBrainsMono-Regular.ttf",
-  "../fonts/times.ttf",
-  "../fonts/Ubuntu-Regular.ttf",
-  "../fonts/ZenDots-Regular.ttf"
+  "/fonts/ArialCE.ttf",
+  "/fonts/calibri-regular.ttf",
+  "/fonts/cmuntt.ttf",
+  "/fonts/COMIC.TTF",
+  "/fonts/JetBrainsMono-Regular.ttf",
+  "/fonts/times.ttf",
+  "/fonts/Ubuntu-Regular.ttf",
+  "/fonts/ZenDots-Regular.ttf"
 ]
 const fontNames = [
   "Arial",

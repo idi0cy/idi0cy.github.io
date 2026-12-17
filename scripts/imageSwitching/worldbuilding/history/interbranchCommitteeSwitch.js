@@ -2,10 +2,10 @@
 // #region | image and text sets
 
 const firstImageSet = [
-    '../../../images/worldbuilding/cosmology/dimensionality/soySauceBucket.png',
-    '../../../images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg',
-    '../../../images/worldbuilding/cosmology/dimensionality/soySauceBucket.png',
-    '../../../images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg',
+    '/images/worldbuilding/cosmology/dimensionality/soySauceBucket.png',
+    '/images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg',
+    '/images/worldbuilding/cosmology/dimensionality/soySauceBucket.png',
+    '/images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg',
 ]
 const firstTextSet = [
     'Emblem of the State Collective',

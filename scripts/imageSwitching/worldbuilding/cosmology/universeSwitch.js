@@ -2,9 +2,9 @@
 
 // #region | image and text sets
 const firstImageSet = [
-    "../../../images/worldbuilding/cosmology/dimensionality/soySauceBucket.png",
-    "../../../images/deicidiumLogo.svg",
-    "../../../images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg"
+    "/images/worldbuilding/cosmology/dimensionality/soySauceBucket.png",
+    "/images/deicidiumLogo.svg",
+    "/images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg"
 ]
 const firstTextSet = ["this is description one",
     "will my new code actually work all of a sudden?",
@@ -12,9 +12,9 @@ const firstTextSet = ["this is description one",
 ]
 
 const secondImageSet = [
-    "../../../images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg",
-    "../../../images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg",
-    "../../../images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg"
+    "/images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg",
+    "/images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg",
+    "/images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg"
 ]
 const secondTextSet = [
     "This is the second text set",
@@ -23,8 +23,8 @@ const secondTextSet = [
 ]
 
 const thirdImageSet = [
-    "../../../images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg",
-    "../../../images/worldbuilding/cosmology/dimensionality/soySauceBucket.png",
+    "/images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg",
+    "/images/worldbuilding/cosmology/dimensionality/soySauceBucket.png",
 ]
 const thirdTextSet = [
     "Oh my god they made it a trio", 
