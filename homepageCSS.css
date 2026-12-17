@@ -2111,7 +2111,7 @@ input::placeholder {
     border-width:2px 0 2px 0;
     border-style:solid;
     border-color:var(--tertiaryColour);
-    cursor:move; /* Let's see if we can find a better one for this */
+    cursor:ns-resize;
     left:0px;
     transition:.1s ease, gap .25s ease;
     z-index:28;
