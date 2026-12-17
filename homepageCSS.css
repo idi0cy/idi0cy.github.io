@@ -470,6 +470,7 @@ a:hover {
         background-color 0.3s ease,
         transform 0.3s ease;
     left:0;
+    top:92px;
     position:fixed;
     z-index:0;
     transform:translateX(-300px);
