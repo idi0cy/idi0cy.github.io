@@ -4,6 +4,7 @@
 const imageSlide1 = document.querySelector('.docImage.firstImage')
 const firstImageIndexDisplays = document.getElementsByClassName('displayIndicatorFirst')
 const imageDesc1 = document.querySelector('.imgDesc1')
+//needs to include figures that properly depict dimensionality
 const firstTextSet = ["(1) The almighty soy sauce bucket.", "(2) Watch how the image box size changes smoooothly", "(3) Weird logo that I made."]
 const firstImageSet = ['/images/worldbuilding/cosmology/dimensionality/soySauceBucket.png', '/images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg', '/images/deicidiumLogo.svg']
 var firstIndex = 0

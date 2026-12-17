@@ -2059,7 +2059,7 @@ sup:hover {
     transform:rotate(-45deg) translateX(-1px) translateY(15px);
 }
 .foldingArrowContainer.open > .foldArrow2 {
-    transform:rotate(45deg) translateX(8px) translateY(4px);
+    transform:rotate(45deg) translateX(8px) translateY(5px);
 }
 
 /* #endregion */
@@ -2741,8 +2741,6 @@ input::placeholder {
     width:100%;
     background-color:var(--secondBaseColour);
     margin-top:4px;
-
-    
 }
 
 /* #endregion */
