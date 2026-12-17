@@ -94,9 +94,10 @@ function openSideBar() {
 
     sideBarManipulations[0].classList.add('sideBarOpened')
 
-    if (window.innerWidth > 800) {
+    /* if (window.innerWidth > 800) {
       mainBody[0].classList.add('shrunk')
-    }
+    } */
+    mainBody[0].classList.add('shrunk')
   } else {
     isSideBarOpen = false
     openBarButtonLine1[0].classList.remove('sideBarOpened')

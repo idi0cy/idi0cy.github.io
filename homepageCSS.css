@@ -671,9 +671,11 @@ a:hover {
 
 }
 
-.mainBody.shrunk {
-    width:calc(100% - 290px);
-    margin-left:290px;
+@media only screen and (min-width: 800px) {
+    .mainBody.shrunk {
+        width:calc(100% - 290px);
+        margin-left:290px;
+    }
 }
 
 @keyframes appearGrid {
