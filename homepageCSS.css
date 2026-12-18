@@ -1490,7 +1490,7 @@ input[type=text]::selection {
     pointer-events:all;
 }
 
-@media only screen and (max-width: 600px) {
+@media only screen and (max-width: 800px) {
     .docImage {
         pointer-events:none;
     }

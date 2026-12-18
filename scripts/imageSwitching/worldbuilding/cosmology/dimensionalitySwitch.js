@@ -5,7 +5,7 @@ const imageSlide1 = document.querySelector('.docImage.firstImage')
 const firstImageIndexDisplays = document.getElementsByClassName('displayIndicatorFirst')
 const imageDesc1 = document.querySelector('.imgDesc1')
 //needs to include figures that properly depict dimensionality
-const firstTextSet = ["(1) The almighty soy sauce bucket.", "(2) Watch how the image box size changes smoooothly", "(3) Weird logo that I made."]
+const firstTextSet = ["(1) Demonstrative of the different dimensions and their forms.", "(2) Figure depicts the progression of dimensional complexity in spatial terms", "(3) Figure provides the intuitive theory behind intersecting dimensions"]
 const firstImageSet = ['/images/worldbuilding/cosmology/dimensionality/soySauceBucket.png', '/images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg', '/images/deicidiumLogo.svg']
 var firstIndex = 0
 
@@ -18,7 +18,6 @@ function switchFirstImageForward() {
     for (let i = 0; i < (firstImageIndexDisplays.length); i++) {
         firstImageIndexDisplays[i].classList.remove('selected')
     }
-    
     if (firstIndex === (firstTextSet.length - 1)) {
         firstIndex = 0
     } else {
@@ -57,7 +56,6 @@ function switchFirstImageBack() {
 }
 
 
-//this function ensures that all the heights are calculated after the image is finished loading.
 imageSlide1.onload = function() {
     imageSlide1.parentNode.setAttribute('style', `height:${imageSlide1.offsetHeight + 3}px;`)
 
@@ -71,7 +69,7 @@ imageSlide1.onload = function() {
 const imageSlide2 = document.querySelector('.docImage.secondImage')
 const secondImageIndexDisplays = document.getElementsByClassName('displayIndicatorSecond')
 const imageDesc2 = document.querySelector('.imgDesc2')
-const secondTextSet = ["(1) This individual is NOT breaking their chains. File name lied.", "(2) Check out this terrible logo I made!"]
+const secondTextSet = ["(1) Depicts the relationship between a standard unit of time and the amount of state change in an object", "(2) Shows advanced theory in temporal mechanics"]
 const secondImageSet = ['/images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg', '/images/deicidiumLogo.svg']
 var secondIndex = 0
 
