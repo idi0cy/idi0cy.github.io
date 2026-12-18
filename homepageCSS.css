@@ -1458,6 +1458,8 @@ input[type=text]::selection {
     border-color:var(--secondaryColour);
     margin-bottom:24px;
     width:clamp(192px, 75vw, 384px);
+
+    position:relative;
 }
 
 .imgWrapper {
@@ -1489,6 +1491,64 @@ input[type=text]::selection {
     height:auto;
     pointer-events:all;
 }
+
+/* #region | Expand image styling */
+
+.expandImageButton {
+    position:absolute;
+    top:24px;
+    left:24px;
+
+    width:24px;
+    height:24px;
+    background-color:var(--sideNavColourTrans);
+    box-sizing:border-box;
+    border: 2px solid var(--tertiaryColour);
+
+    transition: .25s ease;
+    cursor:pointer;
+}
+.expandImageButton:hover {
+    width:32px;
+    height:32px;
+
+    background-color:var(--sideNavColourTrans);
+    border-color: var(--secondaryColour)
+}
+
+.extraFilter {
+    position:absolute;
+    top:0;
+    left:0;
+    transition:.25s ease;
+    width:100%;
+    height:100%;
+}
+.expandImageButton:hover > .extraFilter {
+    background-color: var(--sideNavColourTrans)
+}
+
+
+.testingStyles {
+    position:fixed;
+    top:90px;
+    left:0;
+    width:100vw;
+    height:calc(100vh - 90px);
+    background-color: var(--sideNavColourTrans);
+    z-index:25;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction
+}
+
+.ohMyGodTestImage {
+    
+}
+
+/* #endregion */
 
 @media only screen and (max-width: 800px) {
     .docImage {
@@ -2744,3 +2804,6 @@ input::placeholder {
 }
 
 /* #endregion */
+
+
+
