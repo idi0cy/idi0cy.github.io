@@ -5,8 +5,8 @@ const imageSlide1 = document.querySelector('.docImage.firstImage')
 const firstImageIndexDisplays = document.getElementsByClassName('displayIndicatorFirst')
 const imageDesc1 = document.querySelector('.imgDesc1')
 //needs to include figures that properly depict dimensionality
-const firstTextSet = ["(1) Demonstrative of the different dimensions and their forms.", "(2) Figure depicts the progression of dimensional complexity in spatial terms", "(3) Figure provides the intuitive theory behind intersecting dimensions"]
-const firstImageSet = ['/images/worldbuilding/cosmology/dimensionality/soySauceBucket.png', '/images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg', '/images/deicidiumLogo.svg']
+const firstTextSet = ["(1) Demonstrative of the different dimensions and their forms.", "(2) Figure depicts the progression of dimensional complexity in space. Legend of which aspects of the structure are in which direction is on the bottom right.", "(3) Figure provides the intuitive theory behind spatial dimension perception for higher dimensional objects."]
+const firstImageSet = ['/images/worldbuilding/cosmology/dimensionality/figure_1-1.jpg', '/images/worldbuilding/cosmology/dimensionality/figure_1-2.jpg', '/images/deicidiumLogo.svg']
 var firstIndex = 0
 
 
