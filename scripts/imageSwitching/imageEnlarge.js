@@ -4,10 +4,10 @@ const EIcomplex = document.querySelector(".enlargeImageComplex")
 function enlargeImage(index) {
     var imageInQuestion = document.querySelector(`.docImage.${index}Image`)
 
-    console.log(imageInQuestion.offsetHeight)
-    console.log(imageInQuestion.offsetWidth)
+    /* console.log(imageInQuestion.offsetHeight)
+    console.log(imageInQuestion.offsetWidth) */
 
-    EIcomplex.classList.add('shown')
+    /* EIcomplex.classList.add('shown') */
 
     var imageHeight = imageInQuestion.offsetHeight
     var imageWidth = imageInQuestion.offsetWidth
@@ -29,7 +29,6 @@ function enlargeImage(index) {
         }
 
     } */
-    
 }
 
 function minimizeImage() {
@@ -46,3 +45,55 @@ function organize() {
 
 window.addEventListener('resize', organize)
 
+var dragging1 = false
+var dragging2 = false
+
+const firstDraggable = document.querySelector(".expandImageButton.first")
+
+const firstImage = document.querySelector(".docImage.firstImage")
+
+firstDraggable.onmousedown = function() {
+    dragging1 = true
+    firstDraggable.classList.add('expanded')
+}
+document.body.onmouseup = function() {
+    dragging1 = false
+    firstDraggable.classList.remove('expanded')
+}
+
+function drag(e) {
+    if (dragging1) {
+        let rect = firstImage.parentNode.getBoundingClientRect()
+        let x = e.clientX - rect.left
+        let y = e.clientY - rect.top
+
+        if (x > (firstImage.offsetWidth - (firstDraggable.offsetWidth / 2.0))) {
+            x = (firstImage.offsetWidth - (firstDraggable.offsetWidth / 2.0))
+        }
+        if (y > (firstImage.offsetHeight - (firstDraggable.offsetHeight / 2.0))) {
+            y = firstImage.offsetHeight - (firstDraggable.offsetHeight / 2.0)
+        }
+
+        if (x < 12) {
+            x = 12
+        }
+        if (y < 12) {
+            y = 12
+        }
+
+        firstDraggable.style.top = y + "px"
+        firstDraggable.style.left = x + "px"
+
+        if (window.getSelection) {
+            if (window.getSelection().empty) {
+                window.getSelection().empty();
+            } else if (window.getSelection().removeAllRanges) {
+                window.getSelection().removeAllRanges();
+            }
+        } else if (document.selection) {
+            document.selection.empty();
+        }
+    }
+}
+
+firstImage.parentNode.addEventListener('mousemove', (e) => drag(e))
