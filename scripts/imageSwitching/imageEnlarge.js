@@ -7,6 +7,8 @@ function enlargeImage(index) {
     console.log(imageInQuestion.offsetHeight)
     console.log(imageInQuestion.offsetWidth)
 
+    EIcomplex.classList.add('shown')
+
     var imageHeight = imageInQuestion.offsetHeight
     var imageWidth = imageInQuestion.offsetWidth
 
@@ -27,8 +29,20 @@ function enlargeImage(index) {
         }
 
     } */
-
-
-
     
 }
+
+function minimizeImage() {
+    console.log("should be minimizing")
+}
+
+function organize() {
+    if (window.innerHeight > window.innerWidth) {
+        console.log("A")
+    } else {
+        console.log("B")
+    }
+}
+
+window.addEventListener('resize', organize)
+

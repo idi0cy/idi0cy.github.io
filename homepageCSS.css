@@ -1542,7 +1542,7 @@ input[type=text]::selection {
     justify-content:center;
     align-items:center;
     gap:32px;
-    flex-direction:row;
+    flex-direction:column;
     transition: 1s ease;
 
     opacity:0;
@@ -1557,9 +1557,18 @@ input[type=text]::selection {
 .enlargedImage {
     border: 4px solid var(--secondaryColour);
     transition:.25s ease;
+    object-fit:scale-down;
 }
 .enlargedImage:hover {
     border-color:var(--baseColour);
+}
+
+.enlargedImageWrapper {
+    width:85%;
+    height:85%;
+    display:flex;
+    justify-content: center;
+    align-items:center;
 }
 
 .expandedDescBox {
