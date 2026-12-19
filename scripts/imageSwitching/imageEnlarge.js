@@ -1,8 +1,8 @@
 
+const EIcomplex = document.querySelector(".enlargeImageComplex")
 
 function enlargeImage(index) {
     var imageInQuestion = document.querySelector(`.docImage.${index}Image`)
 
-    console.log(imageInQuestion)
+    EIcomplex.classList.add('shown')
 }
-

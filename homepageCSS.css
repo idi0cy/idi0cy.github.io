@@ -1529,23 +1529,54 @@ input[type=text]::selection {
 }
 
 
-.testingStyles {
+.enlargeImageComplex {
     position:fixed;
     top:90px;
     left:0;
     width:100vw;
     height:calc(100vh - 90px);
     background-color: var(--sideNavColourTrans);
-    z-index:25;
+    z-index:35;
 
     display:flex;
     justify-content:center;
     align-items:center;
-    flex-direction
+    gap:32px;
+    flex-direction:row;
+    transition: 1s ease;
+
+    opacity:0;
+
+    pointer-events:none;
+}
+.enlargeImageComplex.shown {
+    opacity:1;
+    pointer-events:all;
 }
 
-.ohMyGodTestImage {
-    
+.enlargedImage {
+    border: 4px solid var(--secondaryColour);
+    transition:.25s ease;
+}
+.enlargedImage:hover {
+    border-color:var(--baseColour);
+}
+
+.expandedDescBox {
+    width:256px;
+    height:50vh;
+    border:4px solid var(--secondaryColour);
+    background-color: var(--quaternaryColour);
+}
+
+.extraFilter2 {
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background-color:var(--sideNavColourTrans);
+    z-index:-1;
 }
 
 /* #endregion */
