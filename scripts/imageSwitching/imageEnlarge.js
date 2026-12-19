@@ -53,13 +53,16 @@ const firstMagnifying = document.querySelector(".magnifyBox.first")
 
 const firstImage = document.querySelector(".docImage.firstImage")
 
-var zoomLevel = 0.314159
+/* var zoomLevel = 0.314159 */
+var zoomLevel = 2.96875
+console.log(firstImage.offsetWidth / firstMagnifying.offsetWidth)
 
 firstDraggable.onmousedown = function() {
     dragging1 = true
     firstDraggable.classList.add('expanded')
 
     firstMagnifying.style.backgroundImage = `url('${firstImage.src}')`
+    firstMagnifying.style.backgroundSize = `${firstImage.offsetWidth * zoomLevel}px ${firstImage.offsetHeight * zoomLevel}px`
     firstMagnifying.classList.add('seeing')
 }
 document.body.onmouseup = function() {
@@ -81,17 +84,17 @@ function drag(e) {
             y = firstImage.offsetHeight - (firstDraggable.offsetHeight / 2.0)
         }
 
-        if (x < 12) {
-            x = 12
+        if (x < (firstDraggable.offsetWidth / 2)) {
+            x = (firstDraggable.offsetWidth / 2)
         }
-        if (y < 12) {
-            y = 12
+        if (y < (firstDraggable.offsetHeight / 2)) {
+            y = (firstDraggable.offsetHeight / 2)
         }
 
         firstDraggable.style.top = y + "px"
         firstDraggable.style.left = x + "px"
 
-        firstMagnifying.style.backgroundPosition = "-" + (((x * zoomLevel) - (firstDraggable.offsetWidth / 2) + 3) * firstMagnifying.offsetWidth / firstDraggable.offsetWidth) + "px -" + (((y * zoomLevel) - (firstDraggable.offsetHeight / 2) + 3) * firstMagnifying.offsetHeight / firstDraggable.offsetHeight) + "px"
+        firstMagnifying.style.backgroundPosition = "-" + ((x * zoomLevel) - (firstDraggable.offsetWidth / 2) + 3) + "px -" + ((y * zoomLevel) - (firstDraggable.offsetHeight / 2) + 3) + "px"
 
         if (window.getSelection) {
             if (window.getSelection().empty) {
