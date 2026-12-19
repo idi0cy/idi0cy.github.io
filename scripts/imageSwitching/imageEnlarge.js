@@ -54,7 +54,7 @@ const firstMagnifying = document.querySelector(".magnifyBox.first")
 const firstImage = document.querySelector(".docImage.firstImage")
 
 /* var zoomLevel = 0.314159 */
-var zoomLevel = 2.96875
+var zoomLevel = /* 2.96875 */ firstImage.offsetWidth / firstDraggable.offsetWidth / 2
 console.log(firstImage.offsetWidth / firstMagnifying.offsetWidth)
 
 firstDraggable.onmousedown = function() {
@@ -63,6 +63,11 @@ firstDraggable.onmousedown = function() {
 
     firstMagnifying.style.backgroundImage = `url('${firstImage.src}')`
     firstMagnifying.style.backgroundSize = `${firstImage.offsetWidth * zoomLevel}px ${firstImage.offsetHeight * zoomLevel}px`
+
+    firstMagnifying.style.width = `${firstDraggable.offsetWidth * zoomLevel}px`
+    firstMagnifying.style.height = `${firstDraggable.offsetHeight * zoomLevel}px`
+    
+    
     firstMagnifying.classList.add('seeing')
 }
 document.body.onmouseup = function() {

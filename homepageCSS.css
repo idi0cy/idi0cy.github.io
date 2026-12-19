@@ -1499,8 +1499,8 @@ input[type=text]::selection {
     top:24px;
     left:24px;
 
-    width:48px;
-    height:48px;
+    width:24px;
+    height:24px;
     background-color:var(--sideNavColourTrans);
     box-sizing:border-box;
     border: 2px solid var(--tertiaryColour);
