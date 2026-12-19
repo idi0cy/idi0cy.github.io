@@ -49,16 +49,23 @@ var dragging1 = false
 var dragging2 = false
 
 const firstDraggable = document.querySelector(".expandImageButton.first")
+const firstMagnifying = document.querySelector(".magnifyBox.first")
 
 const firstImage = document.querySelector(".docImage.firstImage")
+
+var zoomLevel = 2.5
 
 firstDraggable.onmousedown = function() {
     dragging1 = true
     firstDraggable.classList.add('expanded')
+
+    firstMagnifying.style.backgroundImage = `url('${firstImage.src}')`
+    firstMagnifying.classList.add('seeing')
 }
 document.body.onmouseup = function() {
     dragging1 = false
     firstDraggable.classList.remove('expanded')
+    firstMagnifying.classList.remove('seeing')
 }
 
 function drag(e) {
