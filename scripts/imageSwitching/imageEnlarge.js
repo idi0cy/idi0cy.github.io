@@ -53,7 +53,7 @@ const firstMagnifying = document.querySelector(".magnifyBox.first")
 
 const firstImage = document.querySelector(".docImage.firstImage")
 
-var zoomLevel = 4
+var zoomLevel = 0.314159
 
 firstDraggable.onmousedown = function() {
     dragging1 = true
@@ -91,7 +91,7 @@ function drag(e) {
         firstDraggable.style.top = y + "px"
         firstDraggable.style.left = x + "px"
 
-        firstMagnifying.style.backgroundPosition = "-" + ((x * zoomLevel) - (firstDraggable.offsetWidth / 2) + 3) + "px -" + ((y * zoomLevel) - (firstDraggable.offsetHeight / 2) + 3) + "px"
+        firstMagnifying.style.backgroundPosition = "-" + (((x * zoomLevel) - (firstDraggable.offsetWidth / 2) + 3) * firstMagnifying.offsetWidth / firstDraggable.offsetWidth) + "px -" + (((y * zoomLevel) - (firstDraggable.offsetHeight / 2) + 3) * firstMagnifying.offsetHeight / firstDraggable.offsetHeight) + "px"
 
         if (window.getSelection) {
             if (window.getSelection().empty) {
