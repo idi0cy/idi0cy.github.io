@@ -117,3 +117,28 @@ function drag(e) {
 }
 
 firstImage.parentNode.addEventListener('mousemove', (e) => drag(e))
+
+function changeZoom(upOrDown) {
+    if (upOrDown === "+") {
+        if (firstDraggable.offsetWidth < 96) {
+            firstDraggable.style.width = `${firstDraggable.offsetWidth + 8}px`
+            firstDraggable.style.height = `${firstDraggable.offsetHeight + 8}px`
+        }
+    } else {
+        if (firstDraggable.offsetWidth > 24) {
+            firstDraggable.style.width = `${firstDraggable.offsetWidth - 8}px`
+            firstDraggable.style.height = `${firstDraggable.offsetHeight - 8}px`
+        }
+    }
+
+    zoomLevel = firstImage.offsetWidth / firstDraggable.offsetWidth / 2
+
+    firstMagnifying.style.top = `${firstDraggable.offsetHeight + 16}px`
+    firstMagnifying.style.left = `-${(128 - firstDraggable.offsetWidth)/2 + 32}px`
+
+    firstMagnifying.style.backgroundImage = `url('${firstImage.src}')`
+    firstMagnifying.style.backgroundSize = `${firstImage.offsetWidth * zoomLevel}px ${firstImage.offsetHeight * zoomLevel}px`
+
+    firstMagnifying.style.width = `${firstDraggable.offsetWidth * zoomLevel}px`
+    firstMagnifying.style.height = `${firstDraggable.offsetHeight * zoomLevel}px`
+}
