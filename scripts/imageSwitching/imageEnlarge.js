@@ -83,11 +83,11 @@ function drag(e) {
         x -= firstDraggable.offsetWidth / 2
         y -= firstDraggable.offsetHeight / 2
 
-        if (x > (firstImage.offsetWidth - firstDraggable.offsetWidth + 4)) {
-            x = (firstImage.offsetWidth - firstDraggable.offsetWidth + 4)
+        if (x > (firstImage.offsetWidth - firstDraggable.offsetWidth + 2)) {
+            x = (firstImage.offsetWidth - firstDraggable.offsetWidth + 2)
         }
-        if (y > (firstImage.offsetHeight - (firstDraggable.offsetHeight))) {
-            y = firstImage.offsetHeight - (firstDraggable.offsetHeight)
+        if (y > (firstImage.offsetHeight - firstDraggable.offsetHeight + 2)) {
+            y = firstImage.offsetHeight - (firstDraggable.offsetHeight) + 2
         }
 
         if (x < 0) {

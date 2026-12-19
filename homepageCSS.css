@@ -1505,7 +1505,6 @@ input[type=text]::selection {
     box-sizing:border-box;
     border: 2px solid var(--tertiaryColour);
 
-    /* transition: .25s ease; */
     cursor:pointer;
     pointer-events:all;
 }
@@ -1520,7 +1519,7 @@ input[type=text]::selection {
     left:-40px;
     width:128px;
     height:128px;
-    /* box-sizing:border-box; */
+    box-sizing:border-box;
     border:2px var(--baseColour) solid;
 
     box-shadow: 0px 0px 24px 0px var(--baseColour);
@@ -1530,6 +1529,8 @@ input[type=text]::selection {
 
     scale:0;
     transition:scale .25s ease;
+
+    z-index:35;
 }
 .magnifyBox.seeing {
     scale:1;
@@ -1675,6 +1676,7 @@ input[type=text]::selection {
     display:flex;
     flex-direction:column;
     justify-content:center;
+    z-index:15;
 }
 
 .imageSwitchButtonOne {
