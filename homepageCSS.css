@@ -1499,8 +1499,8 @@ input[type=text]::selection {
     top:24px;
     left:24px;
 
-    width:24px;
-    height:24px;
+    width:64px;
+    height:64px;
     background-color:var(--sideNavColourTrans);
     box-sizing:border-box;
     border: 2px solid var(--tertiaryColour);
@@ -1520,12 +1520,13 @@ input[type=text]::selection {
     left:-40px;
     width:128px;
     height:128px;
-    box-sizing:border-box;
+    /* box-sizing:border-box; */
     border:2px var(--baseColour) solid;
 
-    box-shadow: 0px 0px 8px 0px var(--baseColour);
+    box-shadow: 0px 0px 24px 0px var(--baseColour);
 
     background-repeat:no-repeat;
+    background-color:var(--quinaryColour);
 
     scale:0;
     transition:scale .25s ease;

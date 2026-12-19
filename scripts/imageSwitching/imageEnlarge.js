@@ -42,8 +42,8 @@ function organize() {
         console.log("B")
     }
 }
-
 window.addEventListener('resize', organize)
+
 
 var dragging1 = false
 var dragging2 = false
@@ -53,9 +53,7 @@ const firstMagnifying = document.querySelector(".magnifyBox.first")
 
 const firstImage = document.querySelector(".docImage.firstImage")
 
-/* var zoomLevel = 0.314159 */
-var zoomLevel = /* 2.96875 */ firstImage.offsetWidth / firstDraggable.offsetWidth / 2
-console.log(firstImage.offsetWidth / firstMagnifying.offsetWidth)
+var zoomLevel = firstImage.offsetWidth / firstDraggable.offsetWidth / 2
 
 firstDraggable.onmousedown = function() {
     dragging1 = true
@@ -82,24 +80,29 @@ function drag(e) {
         let x = e.clientX - rect.left
         let y = e.clientY - rect.top
 
-        if (x > (firstImage.offsetWidth - (firstDraggable.offsetWidth / 2.0))) {
-            x = (firstImage.offsetWidth - (firstDraggable.offsetWidth / 2.0))
+        x -= firstDraggable.offsetWidth / 2
+        y -= firstDraggable.offsetHeight / 2
+
+        if (x > (firstImage.offsetWidth - firstDraggable.offsetWidth + 4)) {
+            x = (firstImage.offsetWidth - firstDraggable.offsetWidth + 4)
         }
-        if (y > (firstImage.offsetHeight - (firstDraggable.offsetHeight / 2.0))) {
-            y = firstImage.offsetHeight - (firstDraggable.offsetHeight / 2.0)
+        if (y > (firstImage.offsetHeight - (firstDraggable.offsetHeight))) {
+            y = firstImage.offsetHeight - (firstDraggable.offsetHeight)
         }
 
-        if (x < (firstDraggable.offsetWidth / 2)) {
-            x = (firstDraggable.offsetWidth / 2)
+        if (x < 0) {
+            x = 0
         }
-        if (y < (firstDraggable.offsetHeight / 2)) {
-            y = (firstDraggable.offsetHeight / 2)
+        if (y < 0) {
+            y = 0
         }
 
-        firstDraggable.style.top = y + "px"
-        firstDraggable.style.left = x + "px"
+        /* console.log(`${x} | ${y}`) */
 
-        firstMagnifying.style.backgroundPosition = "-" + ((x * zoomLevel) - (firstDraggable.offsetWidth / 2) + 3) + "px -" + ((y * zoomLevel) - (firstDraggable.offsetHeight / 2) + 3) + "px"
+        firstDraggable.style.top = (y + 12) + "px"
+        firstDraggable.style.left = (x + 12) + "px"
+
+        firstMagnifying.style.backgroundPosition = "-" + (x * zoomLevel) + "px -" + (y * zoomLevel) + "px"
 
         if (window.getSelection) {
             if (window.getSelection().empty) {
