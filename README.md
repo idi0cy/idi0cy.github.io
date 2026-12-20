@@ -10,7 +10,7 @@ Before that, below I will attach an image of the website running if you are skep
   
 If you want all the features of the website, there are two things you can do. Before these steps, ensure that you have a browser installed, as you will not be able to browse the internet to use the website if you do not have an internet browser. Number one is to access the website directly by visiting the link:
   
-https://idi0cy.github.io/deicidiumPage/
+https://idi0cy.github.io/
   
 This link will lead directly to the github.io page that I have set up specifically so you can access the entire website in one link. This link will indeed run the website on your browser, provided you possess an internet connection.  
   
@@ -23,7 +23,7 @@ Keep in mind that these steps are completely optional, and the link provided wil
 3. Download the deicidium page folder, with all the stuff in it. Navigate to the github repository, and hit the big green "code" button. Then, select "download ZIP." Rename the zip file to whatever you want. After extracting, rename the folder inside of the zip file title "deicidiumPage-main" to just "deicidiumPage." You can rename files in the file explorer.
 4. Run the below command in your command terminal, from any location (if you've added python from the PATH)
   
-`python -m http.server 8000 --directory C:\your\path\here\deicidiumPage\ --bind 127.0.0.1`
+`python -m http.server 8000 --directory C:\your\path\here\theActualRepoYouDownloaded\ --bind 127.0.0.1`
   
 5. Be absolutely sure that you are using python. The -m might not be necessary depending on your operating system. You should be locally hosting the file that contains the website, that is the "deicidiumPage" folder you named. If you are not locally hosting the file that contains the website, you will not be locally hosting the website, and the website will not run on your locally hosted web server because you have not locally hosted the file containing the website. The last argument --bind is optional, and it makes the web server only accessible from your device, not anyone on the wifi network.  
 6. After all of these steps, visit the locally hosted website at the below link:  
@@ -31,13 +31,13 @@ Keep in mind that these steps are completely optional, and the link provided wil
 `http://localhost:8000/`
   
 7. You now have access to the website. It should work now.
-8. If you don't want the file to be named deicidiumPage, then change the deicidiumPage-main file name to whatever you want, and just use that pathway instead in the command.
+8. If you don't want the file to be named idi0cy.github.io, then change the downlaoded repo file name to whatever you want, and just use that pathway instead in the command.
   
 If you are still confused, and require me to further explain how you can run a website on your web browser by visiting the website, I can help just a little bit more.  
   
-I'm assuming you followed the local host example. If you didn't, remember that you have to download the folder deicidiumPage so you have the folder on your machine. If you can't download and extract code from github... that's rough buddy. Just search it up, and make sure to extract the files.  
+I'm assuming you followed the local host example. If you didn't, remember that you have to download the folder deicidiumPage so you have the folder on your machine. If you can't download and extract code from github... Just search it up, and make sure to extract the files.  
   
-If you have a default browser set, double click the index.html file under the deicidiumPage-main file (or deicidiumPage, if you renamed it that). This will open it in your browser. This version will be severely lacking in features. No absolute links will work, and your website customizations will not function.  
+If you have a default browser set, double click the index.html file under the deicidiumPage-main file (or deicidiumPage, if you renamed it that). This will open it in your browser. This version will be severely lacking in features. No links will work as I used absolute links. User preferences in the settings menu will not be saved. Don't blame me for that.
   
 If you are reviewing this project and wish to run it some other way, or believe that I have not provided enough information pertaining to the running of this project, the below statement is here to clarify.  
   
@@ -64,6 +64,6 @@ So uhh, what else do you need to know other than the elevator pitch?
   
 Right, How Do You Use This Project?
   
-It's a website. Just go to https://idi0cy.github.io/deicidiumPage/ to visit the website on your web browser. If you want to click on the buttons, use your mouse to do that. You can also hover on them. You'll probably have to press and hold on the phone, and while I tried to make everything as space compatible, all the hover transitions might be missed out on, so who really knows. I haven't tested it on the phone yet.  
+It's a website. Just go to https://idi0cy.github.io/ to visit the website on your web browser. If you want to click on the buttons, use your mouse to do that. You can also hover on them. You'll probably have to press and hold on the phone, and while I tried to make everything as space compatible, all the hover transitions might be missed out on, so who really knows. I haven't tested it on the phone yet.  
   
 You can automatically change the colour scheme if you want. That's a nice feature I added, and you can find it in the menu tab under "settings". Very cool stuff. Remember that this is an unpolished medium to express shotty worldbuilding so far, so take everything you read lore-wise with a drop of alcohol. If you're of legal drinking age. Don't sue me.

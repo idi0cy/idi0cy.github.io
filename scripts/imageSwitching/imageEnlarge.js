@@ -99,8 +99,6 @@ function drag(e) {
             y = 0
         }
 
-        /* console.log(`${x} | ${y}`) */
-
         firstDraggable.style.top = (y + 12) + "px"
         firstDraggable.style.left = (x + 12) + "px"
 
