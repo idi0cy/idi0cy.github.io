@@ -1490,6 +1490,8 @@ input[type=text]::selection {
     transition:.1s;
     height:auto;
     pointer-events:all;
+
+    image-rendering:smooth;
 }
 
 /* #region | Expand image styling */
@@ -1503,7 +1505,7 @@ input[type=text]::selection {
     height:64px;
     background-color:var(--sideNavColourTrans);
     box-sizing:border-box;
-    border: 2px solid var(--tertiaryColour);
+    border: 2px dotted var(--tertiaryColour);
 
     cursor:pointer;
     pointer-events:all;
@@ -1530,7 +1532,8 @@ input[type=text]::selection {
     scale:0;
     transition:scale .25s ease;
 
-    z-index:35;
+    z-index:50;
+    image-rendering:smooth;
 }
 .magnifyBox.seeing {
     scale:1;

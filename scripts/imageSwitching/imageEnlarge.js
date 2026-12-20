@@ -113,6 +113,8 @@ function drag(e) {
         } else if (document.selection) {
             document.selection.empty();
         }
+
+        /* lens1Observer.observe(firstMagnifying) */
     }
 }
 
@@ -142,3 +144,19 @@ function changeZoom(upOrDown) {
     firstMagnifying.style.width = `${firstDraggable.offsetWidth * zoomLevel}px`
     firstMagnifying.style.height = `${firstDraggable.offsetHeight * zoomLevel}px`
 }
+
+const lens1Observer = new IntersectionObserver(
+    (lens) => {
+        if (lens.isIntersecting) {
+            console.log("wow, its intersecting")
+        } else {
+            console.log("NOT intersecting")
+        }
+    },
+
+    {
+        threshold: 1
+    }
+)
+
+lens1Observer.observe(firstMagnifying)
