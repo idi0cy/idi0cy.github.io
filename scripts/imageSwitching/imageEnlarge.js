@@ -113,8 +113,6 @@ function drag(e) {
         } else if (document.selection) {
             document.selection.empty();
         }
-
-        /* lens1Observer.observe(firstMagnifying) */
     }
 }
 
@@ -147,11 +145,13 @@ function changeZoom(upOrDown) {
 
 const lens1Observer = new IntersectionObserver(
     (lens) => {
-        if (lens.isIntersecting) {
-            console.log("wow, its intersecting")
-        } else {
-            console.log("NOT intersecting")
-        }
+        lens.forEach((thing) => {
+            if (thing.isIntersecting) {
+                console.log("intersecting")
+            } else {
+                console.log("wow, its NOT intersecting")
+            }
+        })
     },
 
     {
