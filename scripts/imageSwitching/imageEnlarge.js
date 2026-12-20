@@ -131,7 +131,7 @@ function changeZoom(upOrDown) {
         }
     }
 
-    zoomLevel = firstImage.offsetWidth / firstDraggable.offsetWidth / 2
+    /* zoomLevel = firstImage.offsetWidth / firstDraggable.offsetWidth / 2
 
     firstMagnifying.style.top = `${firstDraggable.offsetHeight + 16}px`
     firstMagnifying.style.left = `-${(128 - firstDraggable.offsetWidth)/2 + 32}px`
@@ -140,16 +140,51 @@ function changeZoom(upOrDown) {
     firstMagnifying.style.backgroundSize = `${firstImage.offsetWidth * zoomLevel}px ${firstImage.offsetHeight * zoomLevel}px`
 
     firstMagnifying.style.width = `${firstDraggable.offsetWidth * zoomLevel}px`
+    firstMagnifying.style.height = `${firstDraggable.offsetHeight * zoomLevel}px` */
+    relocate()
+}
+
+function relocate() {
+    zoomLevel = firstImage.offsetWidth / firstDraggable.offsetWidth / 2
+    if (position === 5) { //Bottom center
+        firstMagnifying.style.top = `${firstDraggable.offsetHeight + 16}px`
+        firstMagnifying.style.left = `-${(128 - firstDraggable.offsetWidth)/2 + 32}px`
+    } else if (position === 1) { // bottom right
+        firstMagnifying.style.top = `${firstDraggable.offsetHeight + 16}px`
+        firstMagnifying.style.left = `${firstDraggable.offsetWidth + 16}px`
+    } else if (position === 3) { //Bottom left
+        firstMagnifying.style.top = `${firstDraggable.offsetHeight + 16}px`
+        firstMagnifying.style.left = `-${190 + 16}px`
+    } else if (position === 0) { //Top right
+        firstMagnifying.style.top = `-${190 + 16}px`
+        firstMagnifying.style.left = `${firstDraggable.offsetWidth + 16}px`
+    } else if (position === 2) { //Top left
+        firstMagnifying.style.top = `-${190 + 16}px`
+        firstMagnifying.style.left = `-${190 + 16}px`
+    } else if (position === 4) { //Top center
+        firstMagnifying.style.top = `-${190 + 16}px`
+        firstMagnifying.style.left = `-${(128 - firstDraggable.offsetWidth)/2 + 32}px`
+    }
+
+    firstMagnifying.style.backgroundImage = `url('${firstImage.src}')`
+    firstMagnifying.style.backgroundSize = `${firstImage.offsetWidth * zoomLevel}px ${firstImage.offsetHeight * zoomLevel}px`
+
+    firstMagnifying.style.width = `${firstDraggable.offsetWidth * zoomLevel}px`
     firstMagnifying.style.height = `${firstDraggable.offsetHeight * zoomLevel}px`
 }
+
+var position = 0
 
 const lens1Observer = new IntersectionObserver(
     (lens) => {
         lens.forEach((thing) => {
             if (thing.isIntersecting) {
-                console.log("intersecting")
+                /* console.log("intersecting") */
             } else {
-                console.log("wow, its NOT intersecting")
+                if (position < 5) {
+                    position += 1
+                }
+                relocate()
             }
         })
     },
