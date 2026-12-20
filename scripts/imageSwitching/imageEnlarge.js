@@ -67,6 +67,8 @@ firstDraggable.onmousedown = function() {
     
     
     firstMagnifying.classList.add('seeing')
+    position = 0
+    relocate()
 }
 document.body.onmouseup = function() {
     dragging1 = false
@@ -145,6 +147,7 @@ function changeZoom(upOrDown) {
 }
 
 function relocate() {
+    console.log(position)
     zoomLevel = firstImage.offsetWidth / firstDraggable.offsetWidth / 2
     if (position === 5) { //Bottom center
         firstMagnifying.style.top = `${firstDraggable.offsetHeight + 16}px`
@@ -171,6 +174,9 @@ function relocate() {
 
     firstMagnifying.style.width = `${firstDraggable.offsetWidth * zoomLevel}px`
     firstMagnifying.style.height = `${firstDraggable.offsetHeight * zoomLevel}px`
+
+    lens1Observer.unobserve(firstMagnifying)
+    lens1Observer.observe(firstMagnifying)
 }
 
 var position = 0
@@ -178,13 +184,15 @@ var position = 0
 const lens1Observer = new IntersectionObserver(
     (lens) => {
         lens.forEach((thing) => {
-            if (thing.isIntersecting) {
+            if (!thing.isIntersecting) {
                 /* console.log("intersecting") */
-            } else {
                 if (position < 5) {
                     position += 1
                 }
+                console.log(position)
                 relocate()
+            } else {
+                
             }
         })
     },
