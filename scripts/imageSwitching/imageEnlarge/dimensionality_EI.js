@@ -42,7 +42,7 @@ secondDraggable.onmousedown = function() {
 
     secondMagnifying.classList.add('seeing')
 
-    //firstPosition variable settting or whatever
+    secondPosition = 0
     relocate('second')
 }
 
@@ -97,7 +97,12 @@ function drag(e) {
         targetDraggable.style.top = (y + 12) + "px"
         targetDraggable.style.left = (x + 12) + "px"
 
-        targetMagnifying.style.backgroundfirstPosition = "-" + (x * zoom1) + "px -" + (y * zoom1) + "px"
+        if (dragging1) {
+            targetMagnifying.style.backgroundPosition = "-" + (x * zoom1) + "px -" + (y * zoom1) + "px"
+        } else if (dragging2) {
+            targetMagnifying.style.backgroundPosition = "-" + (x * zoom2) + "px -" + (y * zoom2) + "px"
+        }
+        
 
         if (window.getSelection) {
             if (window.getSelection().empty) {
@@ -178,7 +183,7 @@ function relocate(index) {
         lens1Observer.unobserve(firstMagnifying)
         lens1Observer.observe(firstMagnifying)
     } else if (index === "second") {
-        lens2Observer.unobserver(secondMagnifying)
+        lens2Observer.unobserve(secondMagnifying)
         lens2Observer.observe(secondMagnifying)
     }
     
