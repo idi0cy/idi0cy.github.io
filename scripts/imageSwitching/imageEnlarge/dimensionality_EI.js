@@ -10,7 +10,7 @@ var zoom1 = firstImage.offsetWidth / firstDraggable.offsetWidth / 2
 
 const secondDraggable = document.querySelector(".expandImageButton.second")
 const secondMagnifying = document.querySelector(".magnifyBox.second")
-const secondImage = document.querySelector(".docImage.firstImage")
+const secondImage = document.querySelector(".docImage.secondImage")
 var dragging2 = false
 var zoom2 = secondImage.offsetWidth / secondDraggable.offsetWidth / 2
 
@@ -27,8 +27,8 @@ firstDraggable.onmousedown = function() {
     firstMagnifying.style.height = `${firstDraggable.offsetHeight * zoom1}px`
     
     firstMagnifying.classList.add('seeing')
-    position = 0
-    relocate()
+    firstPosition = 0
+    relocate('first')
 }
 secondDraggable.onmousedown = function() {
     dragging2 = true
@@ -42,8 +42,8 @@ secondDraggable.onmousedown = function() {
 
     secondMagnifying.classList.add('seeing')
 
-    //position variable settting or whatever
-    //relocation function still hasn't been changed btw
+    //firstPosition variable settting or whatever
+    relocate('second')
 }
 
 document.body.onmouseup = function() {
@@ -57,19 +57,34 @@ document.body.onmouseup = function() {
 }
 
 function drag(e) {
+    let index
+    let imageSelector
     if (dragging1) {
-        let rect = firstImage.parentNode.getBoundingClientRect()
+        index = 'first'
+        imageSelector = 'firstImage'
+    } else if (dragging2) {
+        index = 'second'
+        imageSelector = 'secondImage'
+    }
+
+    let targetImage = document.querySelector(`.docImage.${imageSelector}`)
+    let targetDraggable = document.querySelector(`.expandImageButton.${index}`)
+    let targetMagnifying = document.querySelector(`.magnifyBox.${index}`)
+
+
+    if (dragging1 || dragging2) {
+        let rect = targetImage.parentNode.getBoundingClientRect()
         let x = e.clientX - rect.left
         let y = e.clientY - rect.top
 
-        x -= firstDraggable.offsetWidth / 2
-        y -= firstDraggable.offsetHeight / 2
+        x -= targetDraggable.offsetWidth / 2
+        y -= targetDraggable.offsetHeight / 2
 
-        if (x > (firstImage.offsetWidth - firstDraggable.offsetWidth + 2)) {
-            x = (firstImage.offsetWidth - firstDraggable.offsetWidth + 2)
+        if (x > (targetImage.offsetWidth - targetDraggable.offsetWidth + 2)) {
+            x = (targetImage.offsetWidth - targetDraggable.offsetWidth + 2)
         }
-        if (y > (firstImage.offsetHeight - firstDraggable.offsetHeight + 2)) {
-            y = firstImage.offsetHeight - (firstDraggable.offsetHeight) + 2
+        if (y > (targetImage.offsetHeight - targetDraggable.offsetHeight + 2)) {
+            y = targetImage.offsetHeight - (targetDraggable.offsetHeight) + 2
         }
 
         if (x < 0) {
@@ -79,10 +94,10 @@ function drag(e) {
             y = 0
         }
 
-        firstDraggable.style.top = (y + 12) + "px"
-        firstDraggable.style.left = (x + 12) + "px"
+        targetDraggable.style.top = (y + 12) + "px"
+        targetDraggable.style.left = (x + 12) + "px"
 
-        firstMagnifying.style.backgroundPosition = "-" + (x * zoom1) + "px -" + (y * zoom1) + "px"
+        targetMagnifying.style.backgroundfirstPosition = "-" + (x * zoom1) + "px -" + (y * zoom1) + "px"
 
         if (window.getSelection) {
             if (window.getSelection().empty) {
@@ -97,69 +112,89 @@ function drag(e) {
 }
 
 firstImage.parentNode.addEventListener('mousemove', (e) => drag(e))
+secondImage.parentNode.addEventListener('mousemove', (e) => drag(e))
 
-function changeZoom(upOrDown) {
+function changeZoom(upOrDown, index) {
+    let targetDraggable = document.querySelector(`.expandImageButton.${index}`)
+
     if (upOrDown === "+") {
-        if (firstDraggable.offsetWidth < 96) {
-            firstDraggable.style.width = `${firstDraggable.offsetWidth + 8}px`
-            firstDraggable.style.height = `${firstDraggable.offsetHeight + 8}px`
+        if (targetDraggable.offsetWidth < 96) {
+            targetDraggable.style.width = `${targetDraggable.offsetWidth + 8}px`
+            targetDraggable.style.height = `${targetDraggable.offsetHeight + 8}px`
         }
     } else {
-        if (firstDraggable.offsetWidth > 24) {
-            firstDraggable.style.width = `${firstDraggable.offsetWidth - 8}px`
-            firstDraggable.style.height = `${firstDraggable.offsetHeight - 8}px`
+        if (targetDraggable.offsetWidth > 24) {
+            targetDraggable.style.width = `${targetDraggable.offsetWidth - 8}px`
+            targetDraggable.style.height = `${targetDraggable.offsetHeight - 8}px`
         }
     }
 
-    relocate()
+    relocate(index)
 }
 
-function relocate() {
-    console.log(position)
-    zoom1 = firstImage.offsetWidth / firstDraggable.offsetWidth / 2
-    if (position === 5) { //Bottom center
-        firstMagnifying.style.top = `${firstDraggable.offsetHeight + 16}px`
-        firstMagnifying.style.left = `-${(128 - firstDraggable.offsetWidth)/2 + 32}px`
-    } else if (position === 1) { // bottom right
-        firstMagnifying.style.top = `${firstDraggable.offsetHeight + 16}px`
-        firstMagnifying.style.left = `${firstDraggable.offsetWidth + 16}px`
-    } else if (position === 3) { //Bottom left
-        firstMagnifying.style.top = `${firstDraggable.offsetHeight + 16}px`
-        firstMagnifying.style.left = `-${190 + 16}px`
-    } else if (position === 0) { //Top right
-        firstMagnifying.style.top = `-${190 + 16}px`
-        firstMagnifying.style.left = `${firstDraggable.offsetWidth + 16}px`
-    } else if (position === 2) { //Top left
-        firstMagnifying.style.top = `-${190 + 16}px`
-        firstMagnifying.style.left = `-${190 + 16}px`
-    } else if (position === 4) { //Top center
-        firstMagnifying.style.top = `-${190 + 16}px`
-        firstMagnifying.style.left = `-${(128 - firstDraggable.offsetWidth)/2 + 32}px`
+function relocate(index) {
+    let targetImage
+    let targetMagnifying = document.querySelector(`.magnifyBox.${index}`)
+    let targetDraggable = document.querySelector(`.expandImageButton.${index}`)
+    let pertinentPosition
+
+    if (index === 'first') {
+        targetImage = firstImage
+        pertinentPosition = firstPosition
+        zoom1 = firstImage.offsetWidth / targetDraggable.offsetWidth / 2
+    } else if (index === 'second') {
+        targetImage = secondImage
+        pertinentPosition = secondPosition
+        zoom2 = secondImage.offsetWidth / targetDraggable.offsetWidth / 2
     }
 
-    firstMagnifying.style.backgroundImage = `url('${firstImage.src}')`
-    firstMagnifying.style.backgroundSize = `${firstImage.offsetWidth * zoom1}px ${firstImage.offsetHeight * zoom1}px`
+    if (pertinentPosition === 5) { //Bottom center
+        targetMagnifying.style.top = `${targetDraggable.offsetHeight + 16}px`
+        targetMagnifying.style.left = `-${(128 - targetDraggable.offsetWidth)/2 + 32}px`
+    } else if (pertinentPosition === 1) { // bottom right
+        targetMagnifying.style.top = `${targetDraggable.offsetHeight + 16}px`
+        targetMagnifying.style.left = `${targetDraggable.offsetWidth + 16}px`
+    } else if (pertinentPosition === 3) { //Bottom left
+        targetMagnifying.style.top = `${targetDraggable.offsetHeight + 16}px`
+        targetMagnifying.style.left = `-${190 + 16}px`
+    } else if (pertinentPosition === 0) { //Top right
+        targetMagnifying.style.top = `-${190 + 16}px`
+        targetMagnifying.style.left = `${targetDraggable.offsetWidth + 16}px`
+    } else if (pertinentPosition === 2) { //Top left
+        targetMagnifying.style.top = `-${190 + 16}px`
+        targetMagnifying.style.left = `-${190 + 16}px`
+    } else if (pertinentPosition === 4) { //Top center
+        targetMagnifying.style.top = `-${190 + 16}px`
+        targetMagnifying.style.left = `-${(128 - targetDraggable.offsetWidth)/2 + 32}px`
+    }
 
-    firstMagnifying.style.width = `${firstDraggable.offsetWidth * zoom1}px`
-    firstMagnifying.style.height = `${firstDraggable.offsetHeight * zoom1}px`
+    targetMagnifying.style.backgroundImage = `url('${targetImage.src}')`
+    targetMagnifying.style.backgroundSize = `${targetImage.offsetWidth * zoom1}px ${targetImage.offsetHeight * zoom1}px`
 
-    lens1Observer.unobserve(firstMagnifying)
-    lens1Observer.observe(firstMagnifying)
+    targetMagnifying.style.width = `${targetDraggable.offsetWidth * zoom1}px`
+    targetMagnifying.style.height = `${targetDraggable.offsetHeight * zoom1}px`
+
+    if (index === "first") {
+        lens1Observer.unobserve(firstMagnifying)
+        lens1Observer.observe(firstMagnifying)
+    } else if (index === "second") {
+        lens2Observer.unobserver(secondMagnifying)
+        lens2Observer.observe(secondMagnifying)
+    }
+    
 }
 
-var position = 0
+var firstPosition = 0
+var secondPosition
 
 const lens1Observer = new IntersectionObserver(
     (lens) => {
         lens.forEach((thing) => {
             if (!thing.isIntersecting) {
-                if (position < 5) {
-                    position += 1
+                if (firstPosition < 5) {
+                    firstPosition += 1
                 }
-                console.log(position)
-                relocate()
-            } else {
-                
+                relocate('first')
             }
         })
     },
@@ -168,3 +203,20 @@ const lens1Observer = new IntersectionObserver(
     }
 )
 lens1Observer.observe(firstMagnifying)
+
+const lens2Observer = new IntersectionObserver(
+    (lens) => {
+        lens.forEach((thing) => {
+            if (!thing.isIntersecting) {
+                if (secondPosition < 5) {
+                    secondPosition += 1
+                }
+                relocate('second')
+            }
+        })
+    },
+    {
+        threshold: 1
+    }
+)
+lens2Observer.observe(secondMagnifying)
