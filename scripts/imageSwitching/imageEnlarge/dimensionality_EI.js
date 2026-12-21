@@ -174,19 +174,19 @@ function relocate(index) {
     }
 
     targetMagnifying.style.backgroundImage = `url('${targetImage.src}')`
-    targetMagnifying.style.backgroundSize = `${targetImage.offsetWidth * zoom1}px ${targetImage.offsetHeight * zoom1}px`
-
-    targetMagnifying.style.width = `${targetDraggable.offsetWidth * zoom1}px`
-    targetMagnifying.style.height = `${targetDraggable.offsetHeight * zoom1}px`
+    
+    /* targetMagnifying.style.width = `${targetDraggable.offsetWidth * zoom1}px`
+    targetMagnifying.style.height = `${targetDraggable.offsetHeight * zoom1}px` */
 
     if (index === "first") {
+        targetMagnifying.style.backgroundSize = `${targetImage.offsetWidth * zoom1}px ${targetImage.offsetHeight * zoom1}px`
         lens1Observer.unobserve(firstMagnifying)
         lens1Observer.observe(firstMagnifying)
     } else if (index === "second") {
+        targetMagnifying.style.backgroundSize = `${targetImage.offsetWidth * zoom2}px ${targetImage.offsetHeight * zoom2}px`
         lens2Observer.unobserve(secondMagnifying)
         lens2Observer.observe(secondMagnifying)
     }
-    
 }
 
 var firstPosition = 0

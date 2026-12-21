@@ -1498,8 +1498,8 @@ input[type=text]::selection {
 
 .expandImageButton {
     position:absolute;
-    top:24px;
-    left:24px;
+    top:12px;
+    left:12px;
 
     width:64px;
     height:64px;
