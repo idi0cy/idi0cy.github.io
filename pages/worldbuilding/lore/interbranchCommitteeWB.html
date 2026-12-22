@@ -275,6 +275,13 @@
                             <div class="docImageContainer right">
                                 <div class="imgWrapper firstImage">
                                     <img class="docImage firstImage">
+
+                                    <div class="expandImageButton first">
+                                        <div class="extraFilter"></div>
+                                        <div class="extraFilter"></div>
+
+                                        <div class="magnifyBox first" ref="{inViewRef}"></div>
+                                    </div>
                                 </div>
 
                                 <div class="imageSwitchBar">
@@ -296,6 +303,24 @@
                                         <div class="imgSwitchArrow">
                                             <div class="imageSwitchBar1"></div>
                                             <div class="imageSwitchBar2"></div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="zoomSwitchBar">
+                                    <div class="imageSwitchButtonOne" onclick="changeZoom('-', 'first')">
+                                        <div class="imgSwitchArrow">
+                                            <p>Less</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="imageIndexDisplay">
+                                        <p>Zoom Level</p>
+                                    </div>
+
+                                    <div class="imageSwitchButtonTwo" onclick="changeZoom('+', 'first')">
+                                        <div class="imgSwitchArrow">
+                                            <p>More</p>
                                         </div>
                                     </div>
                                 </div>
@@ -642,6 +667,7 @@
     <script src="/scripts/footnoteScroll.js"></script>
     <script src="/scripts/collapsableSections.js"></script>
     <script src="/scripts/imageSwitching/worldbuilding/history/interbranchCommitteeSwitch.js"></script>
+    <script src="/scripts/imageSwitching/imageEnlarge/oneLens_EI.js"></script>
     <!--JAVASCRIPT LINK-->
 </body>
 </html>
