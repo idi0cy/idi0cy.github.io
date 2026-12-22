@@ -84,14 +84,21 @@ function closeDropdown() {
 // #region | Side bar functionality
 function initialSideBarCheck() {
   var sideBarState
-
+  var sideBarLoadTab
   if (localStorage.getItem("sideBarState_stored")) {
     sideBarState = localStorage.getItem("sideBarState_stored")
+    sideBarLoadTab = localStorage.getItem("sideBarTabState_stored")
   } else {
-    localStorage.setItem("sideBarState_stored", false)
+    localStorage.setItem("sideBarState_stored", "false")
+    localStorage.setItem("sideBarTabState_stored", "plot") //cycle between plot, lore, and misc
+    sideBarState = false
+    sideBarLoadTab = "plot"
+  }
+
+  if (sideBarState === "true") {
+    openSideBar()
   }
 }
-
 initialSideBarCheck()
 
 function openSideBar() {
@@ -107,6 +114,8 @@ function openSideBar() {
     sideBarManipulations[0].classList.add('sideBarOpened')
 
     mainBody[0].classList.add('shrunk')
+
+    localStorage.setItem("sideBarState_stored", true)
   } else {
     isSideBarOpen = false
     openBarButtonLine1[0].classList.remove('sideBarOpened')
@@ -118,8 +127,10 @@ function openSideBar() {
     
     sideBarManipulations[0].classList.remove('sideBarOpened')
     mainBody[0].classList.remove('shrunk')
+
+    localStorage.setItem("sideBarState_stored", false)
+    console.log("code is running")
   }
-  
 };
 
 
@@ -153,6 +164,8 @@ function openStorySideBar(x) {
   sideBarStory[0].classList.add('focused')
   sideBarLore[0].classList.remove('focused')
   sideBarMisc[0].classList.remove('focused')
+
+  localStorage.setItem("sideBarTabState_stored", "plot")
 };
 
 function openWorldbuildingSideBar(x) {
@@ -165,6 +178,8 @@ function openWorldbuildingSideBar(x) {
   sideBarLore[0].classList.add('focused')
   sideBarStory[0].classList.remove('focused')
   sideBarMisc[0].classList.remove('focused')
+
+  localStorage.setItem("sideBarTabState_stored", "lore")
 };
 
 function openMiscSideBar(x) {
@@ -177,6 +192,8 @@ function openMiscSideBar(x) {
   sideBarMisc[0].classList.add('focused')
   sideBarLore[0].classList.remove('focused')
   sideBarStory[0].classList.remove('focused')
+
+  localStorage.setItem("sideBarTabState_stored", "misc")
 };
 //#endregion
 
