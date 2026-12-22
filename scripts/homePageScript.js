@@ -82,6 +82,18 @@ function closeDropdown() {
 //#endregion
 
 // #region | Side bar functionality
+function initialSideBarCheck() {
+  var sideBarState
+
+  if (localStorage.getItem("sideBarState_stored")) {
+    sideBarState = localStorage.getItem("sideBarState_stored")
+  } else {
+    localStorage.setItem("sideBarState_stored", false)
+  }
+}
+
+initialSideBarCheck()
+
 function openSideBar() {
   if (isSideBarOpen === false) {
     isSideBarOpen = true
