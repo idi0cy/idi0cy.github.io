@@ -95,8 +95,18 @@ function initialSideBarCheck() {
     sideBarLoadTab = "plot"
   }
 
+  console.log(sideBarLoadTab)
+
   if (sideBarState === "true") {
     openSideBar()
+  }
+
+  if (sideBarLoadTab === "plot") {
+    openStorySideBar(document.querySelector(".openStoryBarButton"))
+  } else if (sideBarLoadTab === "lore") {
+    openWorldbuildingSideBar(document.querySelector(".openWorldbuildingBarButton"))
+  } else if (sideBarLoadTab === "misc") {
+    openMiscSideBar(document.querySelector(".openMiscBarButton"))
   }
 }
 initialSideBarCheck()
