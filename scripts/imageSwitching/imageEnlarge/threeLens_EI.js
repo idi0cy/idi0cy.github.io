@@ -1,4 +1,6 @@
 
+//This should hypothetically work
+
 /* #region | Setting up variables */
 
 const firstDraggable = document.querySelector(".expandImageButton.first")
@@ -96,8 +98,9 @@ function drag(e) {
     let targetDraggable = document.querySelector(`.expandImageButton.${index}`)
     let targetMagnifying = document.querySelector(`.magnifyBox.${index}`)
 
-
     if (dragging1 || dragging2 || dragging3) {
+        
+
         let rect = targetImage.parentNode.getBoundingClientRect()
         let x = e.clientX - rect.left
         let y = e.clientY - rect.top
@@ -145,6 +148,7 @@ function drag(e) {
 
 firstImage.parentNode.addEventListener('mousemove', (e) => drag(e))
 secondImage.parentNode.addEventListener('mousemove', (e) => drag(e))
+thirdImage.parentNode.addEventListener('mousemove', (e) => drag(e))
 
 function changeZoom(upOrDown, index) {
     let targetDraggable = document.querySelector(`.expandImageButton.${index}`)
@@ -216,6 +220,8 @@ function relocate(index) {
         lens2Observer.observe(secondMagnifying)
     } else if (index === "third") {
         targetMagnifying.style.backgroundSize = `${targetImage.offsetWidth * zoom3}px ${targetImage.offsetHeight * zoom3}px`
+        lens3Observer.unobserve(thirdMagnifying)
+        lens3Observer.observe(thirdMagnifying)
     }
 }
 
@@ -256,3 +262,20 @@ const lens2Observer = new IntersectionObserver(
     }
 )
 lens2Observer.observe(secondMagnifying)
+
+const lens3Observer = new IntersectionObserver(
+    (lens) => {
+        lens.forEach((thing) => {
+            if (!thing.isIntersecting) {
+                if (thirdPosition < 5) {
+                    thirdPosition += 1
+                }
+                relocate("third")
+            }
+        })
+    },
+    {
+        threshold: 1
+    }
+)
+lens3Observer.observe(thirdMagnifying)

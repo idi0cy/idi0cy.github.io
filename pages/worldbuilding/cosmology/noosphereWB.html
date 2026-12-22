@@ -271,6 +271,13 @@
                             <div class="docImageContainer right">
                                 <div class="imgWrapper firstImage">
                                     <img class="docImage firstImage">
+
+                                    <div class="expandImageButton first">
+                                        <div class="extraFilter"></div>
+                                        <div class="extraFilter"></div>
+
+                                        <div class="magnifyBox first" ref="{inViewRef}"></div>
+                                    </div>
                                 </div>
                                 
                                 <div class="imageSwitchBar">
@@ -294,6 +301,24 @@
                                     </div>
                                 </div>
 
+                                <div class="zoomSwitchBar">
+                                    <div class="imageSwitchButtonOne" onclick="changeZoom('-', 'first')">
+                                        <div class="imgSwitchArrow">
+                                            <p>Less</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="imageIndexDisplay">
+                                        <p>Zoom Level</p>
+                                    </div>
+
+                                    <div class="imageSwitchButtonTwo" onclick="changeZoom('+', 'first')">
+                                        <div class="imgSwitchArrow">
+                                            <p>More</p>
+                                        </div>
+                                    </div>
+                                </div>
+
                                 <p class="imgDesc1"></p>
                             </div>
 
@@ -307,6 +332,13 @@
                             <div class="docImageContainer left">
                                 <div class="imgWrapper secondImage">
                                     <img class="docImage secondImage">
+
+                                    <div class="expandImageButton second">
+                                        <div class="extraFilter"></div>
+                                        <div class="extraFilter"></div>
+
+                                        <div class="magnifyBox second" ref="{inViewRef}"></div>
+                                    </div>
                                 </div>
 
                                 <div class="imageSwitchBar">
@@ -330,6 +362,24 @@
                                     </div>
                                 </div>
 
+                                <div class="zoomSwitchBar">
+                                    <div class="imageSwitchButtonOne" onclick="changeZoom('-', 'second')">
+                                        <div class="imgSwitchArrow">
+                                            <p>Less</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="imageIndexDisplay">
+                                        <p>Zoom Level</p>
+                                    </div>
+
+                                    <div class="imageSwitchButtonTwo" onclick="changeZoom('+', 'second')">
+                                        <div class="imgSwitchArrow">
+                                            <p>More</p>
+                                        </div>
+                                    </div>
+                                </div>
+
                                 <p class="imgDesc2"></p>
                             </div>
 
@@ -344,6 +394,13 @@
                             <div class="docImageContainer right">
                                 <div class="imgWrapper thirdImage">
                                     <img class="docImage thirdImage">
+
+                                    <div class="expandImageButton third">
+                                        <div class="extraFilter"></div>
+                                        <div class="extraFilter"></div>
+
+                                        <div class="magnifyBox third" ref="{inViewRef}"></div>
+                                    </div>
                                 </div>
 
                                 <div class="imageSwitchBar">
@@ -364,6 +421,24 @@
                                         <div class="imgSwitchArrow">
                                             <div class="imageSwitchBar1"></div>
                                             <div class="imageSwitchBar2"></div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="zoomSwitchBar">
+                                    <div class="imageSwitchButtonOne" onclick="changeZoom('-', 'third')">
+                                        <div class="imgSwitchArrow">
+                                            <p>Less</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="imageIndexDisplay">
+                                        <p>Zoom Level</p>
+                                    </div>
+
+                                    <div class="imageSwitchButtonTwo" onclick="changeZoom('+', 'third')">
+                                        <div class="imgSwitchArrow">
+                                            <p>More</p>
                                         </div>
                                     </div>
                                 </div>
@@ -623,7 +698,7 @@
     <script src="/scripts/homePageScript.js"></script>
     <script src="/scripts/imageSwitching/worldbuilding/cosmology/noosphereSwitch.js"></script>
     <script src="/scripts/footnoteScroll.js"></script>
-    <!-- <script src="/scripts/imageSwitching/imageEnlarge/"></script> -->
+    <script src="/scripts/imageSwitching/imageEnlarge/threeLens_EI.js"></script> 
     <!--JAVASCRIPT LINK-->
 </body>
 </html>
