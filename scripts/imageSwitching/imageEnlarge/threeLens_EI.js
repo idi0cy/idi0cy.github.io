@@ -59,8 +59,8 @@ thirdDraggable.onmousedown = function() {
     thirdMagnifying.style.backgroundImage = `url('${thirdImage.src}')`
     thirdMagnifying.style.backgroundSize = `${thirdImage.offsetWidth * zoom3}px ${thirdImage.offsetHeight * zoom3}px`
 
-    thirdMagnifying.style.width = `${thirdDraggable.offsetWidth * zoom3}`
-    thirdMagnifying.style.height = `${thirdDraggable.offsetHeight * zoom3}`
+    thirdMagnifying.style.width = `${thirdDraggable.offsetWidth * zoom3}px`
+    thirdMagnifying.style.height = `${thirdDraggable.offsetHeight * zoom3}px`
 
     thirdMagnifying.classList.add('seeing')
     thirdPosition = 0
