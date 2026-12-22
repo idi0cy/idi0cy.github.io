@@ -7,13 +7,6 @@ const firstImage = document.querySelector(".docImage.firstImage")
 var dragging1 = false
 var zoom1 = firstImage.offsetWidth / firstDraggable.offsetWidth / 2
 
-
-const secondDraggable = document.querySelector(".expandImageButton.second")
-const secondMagnifying = document.querySelector(".magnifyBox.second")
-const secondImage = document.querySelector(".docImage.secondImage")
-var dragging2 = false
-var zoom2 = secondImage.offsetWidth / secondDraggable.offsetWidth / 2
-
 /* #endregion */
 
 firstDraggable.onmousedown = function() {
@@ -30,21 +23,6 @@ firstDraggable.onmousedown = function() {
     firstPosition = 0
     relocate('first')
 }
-secondDraggable.onmousedown = function() {
-    dragging2 = true
-    secondDraggable.classList.add('expanded')
-
-    secondMagnifying.style.backgroundImage = `url('${secondImage.src}')`
-    secondMagnifying.style.backgroundSize = `${secondImage.offsetWidth * zoom2}px ${secondImage.offsetHeight * zoom2}px`
-
-    secondMagnifying.style.width = `${secondDraggable.offsetWidth * zoom2}px`
-    secondMagnifying.style.height = `${secondDraggable.offsetHeight * zoom2}px`
-
-    secondMagnifying.classList.add('seeing')
-
-    secondPosition = 0
-    relocate('second')
-}
 
 document.body.onmouseup = function() {
     dragging1 = false
@@ -52,8 +30,6 @@ document.body.onmouseup = function() {
 
     firstDraggable.classList.remove('expanded')
     firstMagnifying.classList.remove('seeing')
-    secondDraggable.classList.remove('expanded')
-    secondMagnifying.classList.remove('seeing')
 }
 
 function drag(e) {
@@ -62,9 +38,6 @@ function drag(e) {
     if (dragging1) {
         index = 'first'
         imageSelector = 'firstImage'
-    } else if (dragging2) {
-        index = 'second'
-        imageSelector = 'secondImage'
     }
 
     let targetImage = document.querySelector(`.docImage.${imageSelector}`)
@@ -99,8 +72,6 @@ function drag(e) {
 
         if (dragging1) {
             targetMagnifying.style.backgroundPosition = "-" + (x * zoom1) + "px -" + (y * zoom1) + "px"
-        } else if (dragging2) {
-            targetMagnifying.style.backgroundPosition = "-" + (x * zoom2) + "px -" + (y * zoom2) + "px"
         }
         
 
@@ -117,7 +88,6 @@ function drag(e) {
 }
 
 firstImage.parentNode.addEventListener('mousemove', (e) => drag(e))
-secondImage.parentNode.addEventListener('mousemove', (e) => drag(e))
 
 function changeZoom(upOrDown, index) {
     let targetDraggable = document.querySelector(`.expandImageButton.${index}`)
@@ -147,10 +117,6 @@ function relocate(index) {
         targetImage = firstImage
         pertinentPosition = firstPosition
         zoom1 = firstImage.offsetWidth / targetDraggable.offsetWidth / 2
-    } else if (index === 'second') {
-        targetImage = secondImage
-        pertinentPosition = secondPosition
-        zoom2 = secondImage.offsetWidth / targetDraggable.offsetWidth / 2
     }
 
     if (pertinentPosition === 5) { //Bottom center
@@ -174,23 +140,15 @@ function relocate(index) {
     }
 
     targetMagnifying.style.backgroundImage = `url('${targetImage.src}')`
-    
-    /* targetMagnifying.style.width = `${targetDraggable.offsetWidth * zoom1}px`
-    targetMagnifying.style.height = `${targetDraggable.offsetHeight * zoom1}px` */
 
     if (index === "first") {
         targetMagnifying.style.backgroundSize = `${targetImage.offsetWidth * zoom1}px ${targetImage.offsetHeight * zoom1}px`
         lens1Observer.unobserve(firstMagnifying)
         lens1Observer.observe(firstMagnifying)
-    } else if (index === "second") {
-        targetMagnifying.style.backgroundSize = `${targetImage.offsetWidth * zoom2}px ${targetImage.offsetHeight * zoom2}px`
-        lens2Observer.unobserve(secondMagnifying)
-        lens2Observer.observe(secondMagnifying)
     }
 }
 
 var firstPosition = 0
-var secondPosition
 
 const lens1Observer = new IntersectionObserver(
     (lens) => {
@@ -208,20 +166,3 @@ const lens1Observer = new IntersectionObserver(
     }
 )
 lens1Observer.observe(firstMagnifying)
-
-const lens2Observer = new IntersectionObserver(
-    (lens) => {
-        lens.forEach((thing) => {
-            if (!thing.isIntersecting) {
-                if (secondPosition < 5) {
-                    secondPosition += 1
-                }
-                relocate('second')
-            }
-        })
-    },
-    {
-        threshold: 1
-    }
-)
-lens2Observer.observe(secondMagnifying)
