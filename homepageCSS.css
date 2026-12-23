@@ -2902,10 +2902,34 @@ input::placeholder {
     background-color:var(--quinaryColour);
 
     padding:16px;
+    position:relative;
 
     transition: .25s ease;
-} .nexusGridItem2:hover {
+}/*  .nexusGridItem2:hover {
     background-color: var(--quaternaryColour);
+} */
+.nexusGridItem2::after {
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+
+    content:"Quote of the Update";
+    font-family: var(--titleFont);
+    align-content:center;
+    text-align:center;
+
+    background-color:var(--sideNavColourTrans);
+    opacity:0;
+    transition:.25s ease;
+}.nexusGridItem2:hover::after {
+    opacity:1;
+}
+
+.logQuoteHeader {
+    /* font-family: var(--titleFont); */
+
 }
 
 .nexusGridItem3 {
