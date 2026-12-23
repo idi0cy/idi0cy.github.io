@@ -95,8 +95,6 @@ function initialSideBarCheck() {
     sideBarLoadTab = "plot"
   }
 
-  console.log(sideBarLoadTab)
-
   if (sideBarState === "true") {
     openSideBar()
   }
@@ -139,7 +137,6 @@ function openSideBar() {
     mainBody[0].classList.remove('shrunk')
 
     localStorage.setItem("sideBarState_stored", false)
-    console.log("code is running")
   }
 };
 

@@ -2921,10 +2921,10 @@ input::placeholder {
     backdrop-filter:blur(2px);
 
     background-color:var(--sideNavColourTrans);
-    opacity:0;
+    opacity:1;
     transition:.25s ease;
 }.nexusGridItem2:hover::after {
-    opacity:1;
+    opacity:0;
 }
 
 .nexusGridItem3 {
@@ -2959,10 +2959,11 @@ input::placeholder {
     backdrop-filter:blur(2px);
 
     background-color:var(--sideNavColourTrans);
-    opacity:0;
+    opacity:1;
     transition:.25s ease;
 }.nexusGridItem3:hover::after {
-    opacity:1;
+    opacity:0;
+    pointer-events:none;
 }
 
 @media only screen and (max-width: 768px) {
@@ -3015,6 +3016,16 @@ input::placeholder {
 .nexusLogSerial {
     font-family:var(--titleFont);
     font-size:28px;
+}
+
+.contributerListSection {
+    background-color:var(--quaternaryColour);
+    min-height: 48px;
+    font-size:28px;
+    padding:12px;
+
+    line-height:48px;
+    cursor:pointer;
 }
 
 
