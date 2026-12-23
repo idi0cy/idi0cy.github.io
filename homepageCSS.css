@@ -1628,7 +1628,6 @@ input[type=text]::selection {
 }
 
 .textGoBlue {
-    /* why does this specifically not work for bolded text??? */
     color:transparent;
     background-image: linear-gradient(90deg, var(--secondBaseColour) 50%, var(--secondaryColour) 50%);
     background-position:200%;
@@ -1833,14 +1832,9 @@ input[type=text]::selection {
     pointer-events:none;
 
     overflow:hidden;
-    /* background: linear-gradient(to bottom, transparent 5%, var(--secondBaseColour) 50%, transparent 95%);
-    color:transparent;
-    background-clip:text;
-        -webkit-background-clip:text; */
 }
 .becomeTrans {
     color:var(--tertiaryColour);
-    /* color:transparent; */
 }
 
 .selectedFont1, .selectedFont2 {
@@ -2881,4 +2875,11 @@ input::placeholder {
 /* #endregion */
 
 
+/* #region | Image enlargement... again */
 
+.expandedImage {
+    
+}
+
+
+/* #endregion */
