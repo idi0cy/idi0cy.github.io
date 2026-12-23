@@ -6,9 +6,10 @@ const firstImageSet = [
     "/images/deicidiumLogo.svg",
     "/images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg"
 ]
-const firstTextSet = ["this is description one",
-    "will my new code actually work all of a sudden?",
-    "Lorum ipsum that's the only part I know"
+const firstTextSet = [
+    "(1) Depicts the anatomical structure of a universe (slice view).",
+    "(2) Shows the universal firmament from the exterior (human vision)",
+    "(3) Depicts typical fluctuations in the universal firmament"
 ]
 
 const secondImageSet = [
@@ -17,12 +18,12 @@ const secondImageSet = [
     "/images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg"
 ]
 const secondTextSet = [
-    "This is the second text set",
-    "I hope the system is actually scalable",
-    "third text option!"
+    "(1) Shows the dimensional composition of the universal membrane.",
+    "(2) Portrays the nonlinear relationship a scatterplot describes between thickness of the universal firmament and amount of multicellular species.",
+    "(3) Illustrates the universe in different phases (birth, stability, and death)."
 ]
 
-const thirdImageSet = [
+const thirdImageSet = [ //Uhh kind of vestigial rn, we'll have to add an image section specifically for the technology part of crossing universe membranes
     "/images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg",
     "/images/worldbuilding/cosmology/dimensionality/soySauceBucket.png",
 ]

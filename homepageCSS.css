@@ -1659,7 +1659,7 @@ input[type=text]::selection {
     box-sizing:border-box;
 }
 .zoomSwitchBar {
-    margin-top:8px;
+    margin-top: 12px;
 }
 
 .imageSwitchButtonOne, .imageSwitchButtonTwo {
