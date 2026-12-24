@@ -2938,10 +2938,12 @@ input::placeholder {
     position:relative;
 
     min-height:256px;
+
+    overflow-y:hidden;
 }
-.nexusGridItem3::after { /* Oh I've got ambitious plans for this thing */
+.nexusGridItem3::after { /* Oh I've got ambitious plans for this thing... that might have to be cancelled because there are some annoying issues with this */
     position:absolute;
-    top:0;
+    bottom:0;
     left:0;
     width:100%;
     height:100%;
@@ -2954,8 +2956,6 @@ input::placeholder {
     align-content:center;
     text-align:center;
 
-    overflow:scroll;
-
     backdrop-filter:blur(2px);
 
     background-color:var(--sideNavColourTrans);
@@ -2965,6 +2965,8 @@ input::placeholder {
     opacity:0;
     pointer-events:none;
 }
+
+/* Try to make this a CSS animation with a display :none snuck in at the very end of the animation so that it isn't completely cooked */
 
 @media only screen and (max-width: 768px) {
     .nexusLogGrid {
@@ -3026,7 +3028,16 @@ input::placeholder {
 
     line-height:48px;
     cursor:pointer;
+
+    background-image: linear-gradient(90deg, var(--sideNavColourTrans) 50%, var(--quaternaryColour) 50%);
+    background-position:100%;
+    background-size:200% 100%;
+    transition:background-position 0.3s;
 }
+.contributerListSection:hover {
+    background-position: 0%;
+}
+
 
 
 /* #endregion */
