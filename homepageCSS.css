@@ -3117,7 +3117,7 @@ input::placeholder {
     text-align:center;
 }
 .featuredDisplayTextMain {
-    animation: featuredDisplayTextSwap 5s linear infinite both
+    animation: featuredDisplayTextSwap 2s cubic-bezier(.8,0,.2,1) infinite both;
 }
 
 @keyframes featuredDisplayTextSwap {
