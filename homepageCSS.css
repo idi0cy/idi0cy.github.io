@@ -3071,7 +3071,6 @@ input::placeholder {
 }
 
 .switchingStatesBox {
-    background-color: var(--quinaryColour);
     height:64px;
     width:calc(100% - 32px);
     position:absolute;
@@ -3083,16 +3082,61 @@ input::placeholder {
 
     align-items:center;
 }
-
+/* Very weird animation I've created somehow... but it works! */
 .featuredSwitchArrow1 {
     height:32px;
     width:32px;
-    border: 2px solid var(--baseColour);
+
+    transition:.25s ease;
 }
 .featuredSwitchArrow2 {
     height:32px;
     width:32px;
+
+    transition:.25s ease;
+}
+.switchingStatesBox:hover > div {
     border: 2px solid var(--baseColour);
+    background-color: var(--sideNavColourTrans);
+    backdrop-filter: blur(4px);
+}
+
+.featuredStateDisplay {
+    height:100%;
+    width:100%;
+
+}
+.featuredDisplayTextAbove {
+    font-size:24px;
+    text-align:center;
+    margin-top:12px;
+}
+.featuredDisplayTextMain {
+    font-size:36px;
+    font-family:var(--titleFont);
+    text-align:center;
+}
+.featuredDisplayTextMain {
+    animation: featuredDisplayTextSwap 5s linear infinite both
+}
+
+@keyframes featuredDisplayTextSwap {
+    0% {
+        transform: translateX(0%);
+        opacity:1;
+    }
+    49.9% {
+        transform: translateX(100%);
+        opacity:0;
+    }
+    50% {
+        transform: translateX(-100%);
+        opacity:0;
+    }
+    100% {
+        transform:translateX(0%);
+        opacity:1;
+    }
 }
 
 .featuredGrid {
