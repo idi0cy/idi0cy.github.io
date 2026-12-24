@@ -2854,7 +2854,7 @@ input::placeholder {
     left:32px;
 }
 
-.updateLogSection {
+.updateLogSection, .featuredArticlesSection {
     width:100%;
 }
 
@@ -2874,7 +2874,7 @@ input::placeholder {
 
 .nexusLogGrid {
     width:calc(100% - 32px);
-
+    box-sizing:border-box;
     display:grid;
     grid-template-columns: 33% 25% 42%;
     grid-template-rows:40% 30% 30%;
@@ -2939,7 +2939,7 @@ input::placeholder {
 
     min-height:256px;
 
-    overflow-y:hidden;
+    /* overflow-y:hidden; */
 }
 .nexusGridItem3::after { /* Oh I've got ambitious plans for this thing... that might have to be cancelled because there are some annoying issues with this */
     position:absolute;
@@ -3043,6 +3043,7 @@ input::placeholder {
 .updateLogPoint {
     display:flex;
     gap:12px;
+    margin-bottom:16px;
 }
 .bulletPoint1 {
     width:12px;
@@ -3052,6 +3053,9 @@ input::placeholder {
     flex-shrink:0;
 }
 
+.footnoteDivider.specialException {
+    margin-top:80px;
+}
 
 /* #endregion */
 
