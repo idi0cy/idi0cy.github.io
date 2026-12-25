@@ -3048,10 +3048,10 @@ input::placeholder {
     margin-bottom:16px;
 }
 .bulletPoint1 {
-    width:12px;
-    height:12px;
+    width:8px;
+    height:8px;
     background-color:var(--secondaryColour);
-    margin-top:6px;
+    margin-top:8px;
     flex-shrink:0;
 }
 
@@ -3088,12 +3088,14 @@ input::placeholder {
     width:32px;
 
     transition:.25s ease;
+    cursor: pointer;
 }
 .featuredSwitchArrow2 {
     height:32px;
     width:32px;
 
     transition:.25s ease;
+    cursor:pointer;
 }
 .switchingStatesBox:hover > div {
     border: 2px solid var(--baseColour);
@@ -3104,7 +3106,7 @@ input::placeholder {
 .featuredStateDisplay {
     height:100%;
     width:100%;
-
+    pointer-events:none;
 }
 .featuredDisplayTextAbove {
     font-size:24px;
@@ -3117,7 +3119,7 @@ input::placeholder {
     text-align:center;
 }
 .featuredDisplayTextMain {
-    animation: featuredDisplayTextSwap 2s cubic-bezier(.8,0,.2,1) infinite both;
+    animation: featuredDisplayTextSwap 2s cubic-bezier(.8,0,.2,1) both;
 }
 
 @keyframes featuredDisplayTextSwap {
@@ -3137,6 +3139,27 @@ input::placeholder {
         transform:translateX(0%);
         opacity:1;
     }
+}
+
+.featuredIndices {
+    width:100%;
+    height:24px;
+
+    position:absolute;
+    bottom:4px;
+
+    display:flex;
+    justify-content:center;
+    gap:8px;
+    align-items:center;
+}
+.featuredDisplayIndicator {
+    height:8px;
+    width:8px;
+    border-radius:48px;
+    /* background-color: var(--secondBaseColour); */
+
+    border:4px solid var(--secondBaseColour);
 }
 
 .featuredGrid {

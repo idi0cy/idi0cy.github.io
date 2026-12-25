@@ -275,7 +275,6 @@
 
                     <section class="updateLogSection">
                         <div class="nexusLogHeader">Update 0.1.1</div>
-                        
 
                         <div class="nexusLogGrid">
                             <div class="nexusGridItem1"> <!-- Update log main stuff -->
@@ -296,11 +295,11 @@
                             </div>
 
                             <div class="nexusGridItem3">
-                                <div class="contributerListSection" onclick="inquireContributor(this)">1. idi0cy</div>
-                                <div class="contributerListSection" onclick="inquireContributor(this)">2. idi2cy</div>
-                                <div class="contributerListSection" onclick="inquireContributor(this)">3. idi3cy</div>
-                                <div class="contributerListSection" onclick="inquireContributor(this)">4. idi4cy</div>
-                                <div class="contributerListSection" onclick="inquireContributor(this)">5. idi5cy</div>
+                                <div class="contributerListSection">1. idi0cy</div>
+                                <div class="contributerListSection">2. idi2cy</div>
+                                <div class="contributerListSection">3. idi3cy</div>
+                                <div class="contributerListSection">4. idi4cy</div>
+                                <div class="contributerListSection">5. idi5cy</div>
                                 <div class="contributerListSection"><a href="/pages/pageNotAdded.html">Full List</a></div>
                             </div>
                         </div>
@@ -315,13 +314,19 @@
 
                         <div class="featuredGridControls">
                             <div class="switchingStatesBox">
-                                <div class="featuredSwitchArrow1"></div>
-                                <div class="featuredSwitchArrow2"></div>
+                                <div class="featuredSwitchArrow1" onclick="switchFeatureDisplay('-')"></div>
+                                <div class="featuredSwitchArrow2" onclick="switchFeatureDisplay('+')"></div>
                             </div>
 
                             <div class="featuredStateDisplay">
                                 <div class="featuredDisplayTextAbove">Now Featuring</div>
                                 <div class="featuredDisplayTextMain">WORLDBUILDING</div>
+
+                                <div class="featuredIndices">
+                                    <div class="featuredDisplayIndicator"></div>
+                                    <div class="featuredDisplayIndicator"></div>
+                                    <div class="featuredDisplayIndicator"></div>
+                                </div>
                             </div>
                         </div>
 
