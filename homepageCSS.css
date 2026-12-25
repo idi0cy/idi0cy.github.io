@@ -3279,6 +3279,39 @@ input::placeholder {
     background-color:var(--sideNavColourTrans);
 }
 
+.featuredItemFlyby {
+    overflow-x:scroll;
+    height:32px;
+    line-height:32px;
+    width:100%;
+    font-size:24px;
+    white-space:nowrap;
+
+    background-color:var(--sideNavColourTrans);
+    border: 2px solid var(--secondaryColour);
+    border-left-width:0;
+    border-right-width:0;
+    opacity:1;
+
+    backdrop-filter:blur(4px);
+
+    position:relative;
+}
+
+.featuredItemFlyby > span {
+    display:inline-block;
+    animation: textFlyby linear 15s infinite both
+}
+
+@keyframes textFlyby {
+    0% {
+        transform:translateX(0%);
+    }
+    100% {
+        transform:translateX(-100%);
+    }
+}
+
 @keyframes fizzleSwitch {
     0% {
         background-color:transparent;
