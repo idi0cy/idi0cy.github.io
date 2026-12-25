@@ -2873,11 +2873,11 @@ input::placeholder {
 }
 
 .nexusLogGrid {
-    width:calc(100% - 32px);
+    width:100%;
     box-sizing:border-box;
     display:grid;
-    grid-template-columns: 33% 25% 42%;
-    grid-template-rows:40% 30% 30%;
+    grid-template-columns: 33fr 25fr 42fr;
+    grid-template-rows:4fr 3fr 3fr;
     gap:16px;
 }
 
@@ -2970,7 +2970,7 @@ input::placeholder {
 
 @media only screen and (max-width: 768px) {
     .nexusLogGrid {
-        grid-template-columns:60% 40%;
+        grid-template-columns:6fr 4fr;
         grid-template-rows:auto auto auto;
     }
     .nexusGridItem1 {
@@ -2993,8 +2993,6 @@ input::placeholder {
     .nexusLogGrid {
         grid-template-columns:auto;
         grid-template-rows:auto auto auto;
-
-        width:100%;
 
         gap:0;
         column-gap:0;
@@ -3053,10 +3051,6 @@ input::placeholder {
     background-color:var(--secondaryColour);
     margin-top:8px;
     flex-shrink:0;
-}
-
-.footnoteDivider.specialException {
-    margin-top:80px;
 }
 
 .featuredGridControls {
@@ -3157,7 +3151,6 @@ input::placeholder {
     height:8px;
     width:8px;
     border-radius:48px;
-    /* background-color: var(--secondBaseColour); */
 
     border:4px solid var(--secondBaseColour);
 }
@@ -3166,7 +3159,7 @@ input::placeholder {
     display:grid;
     width:100%;
 
-    height: 768px;
+    min-height: 768px; /* Not sure if this will be that necessary but whatever */
 
     gap:16px;
     grid-template-rows: 1fr 1fr 1fr 2fr;
@@ -3221,6 +3214,45 @@ input::placeholder {
     grid-row-end:4;
     grid-column-start:2;
     grid-column-end:4;
+}
+
+@media only screen and (max-width: 700px) {
+
+    .featuredGrid {
+        grid-template-rows: 2fr 3fr 1.5fr 1.5fr;
+        grid-template-columns: 4fr 3fr;
+    }
+    .featuredGridItem1 {
+        grid-row-start:2;
+        grid-row-end:2;
+        grid-column-start:1;
+        grid-column-end:3;
+    }
+    .featuredGridItem2 {
+        grid-row-start:1;
+        grid-row-end:1;
+        grid-column-start:1;
+        grid-column-end:1;
+    }
+    .featuredGridItem3  {
+        grid-row-start:1;
+        grid-row-end:1;
+        grid-column-start:2;
+        grid-column-end:2;
+    }
+    .featuredGridItem4 {
+        grid-row-start:3;
+        grid-row-end:3;
+        grid-column-start:1;
+        grid-column-end:3;
+    }
+    .featuredGridItem5 {
+        grid-row-start:4;
+        grid-row-end:4;
+        grid-column-start:1;
+        grid-column-end:3;
+    }
+
 }
 
 /* #endregion */
