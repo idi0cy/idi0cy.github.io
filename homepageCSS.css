@@ -3299,8 +3299,12 @@ input::placeholder {
 }
 
 .featuredItemFlyby > span {
+    margin:0;
     display:inline-block;
-    animation: textFlyby linear 15s infinite both
+    animation: textFlyby linear 15s infinite;
+}
+.featuredItemFlyby > span.backward {
+    animation-direction:reverse;
 }
 
 @keyframes textFlyby {
