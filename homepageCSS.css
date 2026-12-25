@@ -3108,7 +3108,7 @@ input::placeholder {
     margin-top:12px;
 }
 .featuredDisplayTextMain {
-    font-size:36px;
+    font-size:clamp(20px, 4vw, 36px);
     font-family:var(--titleFont);
     text-align:center;
 }
@@ -3172,52 +3172,40 @@ input::placeholder {
     grid-template-columns: 4fr 2fr 4fr;
 }
 
-.featuredGridItem1 {
+.featuredGridItem1, .featuredGridItem2, .featuredGridItem3, .featuredGridItem4, .featuredGridItem5 {
     border:4px solid var(--secondaryColour);
     background-color:var(--quinaryColour);
 
     position:relative;
 
+    cursor: pointer;
+}
+
+.featuredGridItem1 {
     grid-row-start:1;
     grid-row-end:4;
     grid-column-start:1;
     grid-column-end:3;
 }
-
 .featuredGridItem2 {
-    border:4px solid var(--secondaryColour);
-    background-color:var(--quinaryColour);
-
     grid-row-start:1;
     grid-row-end:3;
     grid-column-start:3;
     grid-column-end:4;
 }
-
 .featuredGridItem3 {
-    border:4px solid var(--secondaryColour);
-    background-color:var(--quinaryColour);
-
     grid-row-start:3;
     grid-row-end:4;
     grid-column-start:3;
     grid-column-end:4;
 }
-
 .featuredGridItem4 {
-    border:4px solid var(--secondaryColour);
-    background-color:var(--quinaryColour);
-
     grid-row-start:4;
     grid-row-end:4;
     grid-column-start:1;
     grid-column-end:1;
 }
-
 .featuredGridItem5 {
-    border:4px solid var(--secondaryColour);
-    background-color:var(--quinaryColour);
-
     grid-row-start:4;
     grid-row-end:4;
     grid-column-start:2;
@@ -3225,18 +3213,24 @@ input::placeholder {
 }
 
 .featuredItemOverlay1 {
+    background-image:url('/images/worldbuilding/cosmology/dimensionality/soySauceBucket.png');
+}.featuredItemOverlay2 {
+    background-image:url('/images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg');
+}
+
+.featuredItemOverlay1, .featuredItemOverlay2 {
     position:absolute;
     top:0;
     left:0;
     width:100%;
     height:100%;
-    background-image:url('/images/worldbuilding/cosmology/dimensionality/soySauceBucket.png');
+
     background-size: 100% 100%;
 
     opacity:0.33;
     transition:.25s ease;
 }
-.featuredGridItem1:hover > .featuredItemOverlay1 { /* It works yet again! */
+.featuredGridItem1:hover > .featuredItemOverlay1, .featuredGridItem2:hover > .featuredItemOverlay2, .featuredGridItem3:hover > .featuredItemOverlay3, .featuredGridItem4:hover > .featuredItemOverlay4, .featuredGridItem5:hover > .featuredItemOverlay5 { /* It works yet again! */
     opacity:0;
     pointer-events:none;
 }
@@ -3255,7 +3249,7 @@ input::placeholder {
 
     transition:.25s ease;
 }
-.featuredGridItem1:hover > .featuredItemOverlayText {
+.featuredGridItem1:hover > .featuredItemOverlayText, .featuredGridItem2:hover > .featuredItemOverlayText, .featuredGridItem3:hover > .featuredItemOverlayText, .featuredGridItem4:hover > .featuredItemOverlayText, .featuredGridItem5:hover > .featuredItemOverlayText {
     opacity:0;
     pointer-events:none;
 }
