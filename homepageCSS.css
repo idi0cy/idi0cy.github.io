@@ -3234,7 +3234,7 @@ input::placeholder {
     background-size: 100% 100%;
 
     opacity:0.33;
-    transition:.25s;
+    transition:.25s ease;
 }
 .featuredGridItem1:hover > .featuredItemOverlay1 { /* It works yet again! */
     opacity:0;
@@ -3252,6 +3252,12 @@ input::placeholder {
     display:flex;
     flex-direction:column;
     justify-content:space-around;
+
+    transition:.25s ease;
+}
+.featuredGridItem1:hover > .featuredItemOverlayText {
+    opacity:0;
+    pointer-events:none;
 }
 
 .featuredItemHeader {
