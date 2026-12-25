@@ -3264,10 +3264,19 @@ input::placeholder {
     border-left-width:0;
     border-right-width:0;
     opacity:1;
-    
+
+    backdrop-filter:blur(4px);
+
     position:relative;
 }.featuredItemHeader::after {
+    content:'';
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
 
+    background-color:var(--sideNavColourTrans);
 }
 
 @keyframes fizzleSwitch {
