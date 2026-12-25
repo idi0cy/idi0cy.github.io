@@ -2841,7 +2841,7 @@ input::placeholder {
 }
 
 .nexusTitle {
-    font-size:48px;
+    font-size:42px;
     font-family:var(--titleFont);
     padding-top:0px;
 }
@@ -3176,6 +3176,8 @@ input::placeholder {
     border:4px solid var(--secondaryColour);
     background-color:var(--quinaryColour);
 
+    position:relative;
+
     grid-row-start:1;
     grid-row-end:4;
     grid-column-start:1;
@@ -3222,7 +3224,37 @@ input::placeholder {
     grid-column-end:4;
 }
 
+.featuredItemOverlay1 {
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background-image:url('/images/worldbuilding/cosmology/dimensionality/soySauceBucket.png');
+    background-size: 100% 100%;
+    opacity:0.5;
 
+    transition:.25s;
+}
+.featuredGridItem1:hover > .featuredItemOverlay1 {
+    opacity:0;
+    pointer-events:none;
+}
+
+@keyframes fizzleSwitch {
+    0% {
+        background-color:transparent;
+        backdrop-filter:blur(0px);
+    }
+    50% {
+        background-color:var(--sideNavColourTrans);
+        backdrop-filter:blur(8px);
+    }
+    100% {
+        background-color:transparent;
+        backdrop-filter:blur(8px);
+    }
+}
 
 @media only screen and (max-width: 700px) {
 
