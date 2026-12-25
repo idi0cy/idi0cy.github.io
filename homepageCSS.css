@@ -3232,13 +3232,42 @@ input::placeholder {
     height:100%;
     background-image:url('/images/worldbuilding/cosmology/dimensionality/soySauceBucket.png');
     background-size: 100% 100%;
-    opacity:0.5;
 
+    opacity:0.33;
     transition:.25s;
 }
-.featuredGridItem1:hover > .featuredItemOverlay1 {
+.featuredGridItem1:hover > .featuredItemOverlay1 { /* It works yet again! */
     opacity:0;
     pointer-events:none;
+}
+
+
+.featuredItemOverlayText {
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:space-around;
+}
+
+.featuredItemHeader {
+    text-align:center;
+    font-family:var(--titleFont);
+    font-size:32px;
+
+    background-color:var(--sideNavColourTrans);
+    border: 2px solid var(--secondaryColour);
+    border-left-width:0;
+    border-right-width:0;
+    opacity:1;
+    
+    position:relative;
+}.featuredItemHeader::after {
+
 }
 
 @keyframes fizzleSwitch {
