@@ -3306,9 +3306,7 @@ input::placeholder {
     opacity:1;
 
     backdrop-filter:blur(4px);
-
     position:relative;
-
     pointer-events:none;
 }
 
