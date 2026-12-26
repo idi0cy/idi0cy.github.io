@@ -3372,6 +3372,36 @@ div:hover > .featuredItemDescWrap {
     text-overflow:ellipsis; */
 }
 
+.fizzleFilter {
+    position:absolute;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+
+    animation: fizzleSwitch 2s cubic-bezier(0,.6,1,.4);
+}
+.fizzleFilterExtra {
+    position:absolute;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+
+    animation: fizzleSwitchExtras 2s cubic-bezier(0,.6,1,.4);
+}
+
+@keyframes fizzleSwitchExtras {
+    0% {
+        background-color:transparent;
+    }
+    50% {
+        background-color:var(--sideNavColourTrans);
+    }
+    100% {
+        background-color:transparent;
+    }
+}
 @keyframes fizzleSwitch {
     0% {
         background-color:transparent;
@@ -3379,11 +3409,11 @@ div:hover > .featuredItemDescWrap {
     }
     50% {
         background-color:var(--sideNavColourTrans);
-        backdrop-filter:blur(8px);
+        backdrop-filter:blur(24px);
     }
     100% {
         background-color:transparent;
-        backdrop-filter:blur(8px);
+        backdrop-filter:blur(0px);
     }
 }
 

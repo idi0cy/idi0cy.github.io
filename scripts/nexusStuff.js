@@ -32,7 +32,7 @@ var featureDisplayIndex = 0
 const featuredDisplayTextMain = document.querySelector(".featuredDisplayTextMain")
 const featuredIndices = document.querySelectorAll(".featuredDisplayIndicator")
 
-const featuredGridItems = document.querySelector(".featuredGrid").childNodes
+const featuredGridItems = document.querySelector(".featuredGrid").children
 console.log(featuredGridItems)
 
 /* #endregion */
@@ -102,7 +102,37 @@ function switchFeatureDisplay(orientation) {
             targetTextSet = featuredMusicTextSet
         }
 
-        
+        for (let i = 0; i < 5; i++) {
+            setTimeout(() => {
+                
+                console.log(featuredGridItems[i].children[3])
+
+                featuredGridItems[i].children[3].style.animation = "none"
+                featuredGridItems[i].children[3].offsetHeight
+                featuredGridItems[i].children[3].style.animation = null
+                featuredGridItems[i].children[3].style.animationPlayState = "running"
+                
+                featuredGridItems[i].children[4].style.animation = "none"
+                featuredGridItems[i].children[4].offsetHeight
+                featuredGridItems[i].children[4].style.animation = null
+                featuredGridItems[i].children[4].style.animationPlayState = "running"
+
+                featuredGridItems[i].children[5].style.animation = "none"
+                featuredGridItems[i].children[5].offsetHeight
+                featuredGridItems[i].children[5].style.animation = null
+                featuredGridItems[i].children[5].style.animationPlayState = "running"
+
+                featuredGridItems[i].children[6].style.animation = "none"
+                featuredGridItems[i].children[6].offsetHeight
+                featuredGridItems[i].children[6].style.animation = null
+                featuredGridItems[i].children[6].style.animationPlayState = "running"
+
+                setTimeout(() => {
+                    
+                }, 1000)
+
+            }, Math.floor(Math.random() * 1000))
+        }
     }
 }
 
