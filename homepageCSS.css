@@ -3233,6 +3233,8 @@ input::placeholder {
     width:100%;
     height:100%;
 
+    backdrop-filter:blur(12px);
+
     background-size: 100% 100%;
 
     opacity:0.33;
@@ -3248,15 +3250,16 @@ input::placeholder {
     top:0;
     left:0;
     width:100%;
-    height:100%;
+    height:calc(100% + 4px);
+    margin-top:-2px;
 
     display:flex;
     flex-direction:column;
-    justify-content:space-around;
+    justify-content:space-between;
 
     transition:.25s ease;
 }
-.featuredGridItem1:hover > .featuredItemOverlayText, .featuredGridItem2:hover > .featuredItemOverlayText, .featuredGridItem3:hover > .featuredItemOverlayText, .featuredGridItem4:hover > .featuredItemOverlayText, .featuredGridItem5:hover > .featuredItemOverlayText {
+.featuredGridItem1:hover > .featuredItemOverlayText > .featuredItemHeader, .featuredGridItem2:hover > .featuredItemOverlayText > .featuredItemHeader, .featuredGridItem3:hover > .featuredItemOverlayText > .featuredItemHeader, .featuredGridItem4:hover > .featuredItemOverlayText > .featuredItemHeader, .featuredGridItem5:hover > .featuredItemOverlayText > .featuredItemHeader {
     opacity:0;
     pointer-events:none;
 }
@@ -3305,12 +3308,14 @@ input::placeholder {
     backdrop-filter:blur(4px);
 
     position:relative;
+
+    pointer-events:none;
 }
 
 .featuredItemFlyby > span {
     margin:0;
     display:inline-block;
-    animation: textFlyby linear 15s infinite;
+    animation: textFlyby linear 20s infinite;
 }
 .featuredItemFlyby > span.backward {
     animation-direction:reverse;
@@ -3323,6 +3328,45 @@ input::placeholder {
     100% {
         transform:translateX(-100%);
     }
+}
+
+.featuredItemDescWrap {
+    position:absolute;
+    top:0;
+    left:0;
+    width:calc(100% - 32px);
+    height:calc(100% - 96px);
+
+    padding:16px;
+    padding-top:48px;
+    padding-bottom:48px;
+
+    display:flex;
+    align-items:center;
+    flex-direction:column;
+    gap:16px;
+
+    opacity:0;
+    transition: .25s ease;
+}
+div:hover > .featuredItemDescWrap {
+    opacity:1;
+}
+
+.featuredItemDescQuote {
+    text-align:center;
+    font-size:24px;
+    font-weight:700;
+}
+
+.featuredItemDesc {
+    text-align:center;
+    font-size:20px;
+    height:100%;
+    width:100%;
+
+    /* overflow:hidden;
+    text-overflow:ellipsis; */
 }
 
 @keyframes fizzleSwitch {
