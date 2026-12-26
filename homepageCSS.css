@@ -3156,9 +3156,14 @@ input::placeholder {
 .featuredDisplayIndicator {
     height:8px;
     width:8px;
-    border-radius:48px;
-
+    border-radius:8px;
     border:4px solid var(--secondBaseColour);
+    transition:2s ease;
+}
+.featuredDisplayIndicator.active {
+    border-radius:0;
+    border-color: var(--baseColour);
+    background-color:var(--secondBaseColour);
 }
 
 .featuredGrid {
