@@ -3168,7 +3168,7 @@ input::placeholder {
     min-height: 768px; /* Not sure if this will be that necessary but whatever */
 
     gap:16px;
-    grid-template-rows: 1fr 1fr 1fr 2fr;
+    grid-template-rows: 1fr 1fr 2fr 2fr;
     grid-template-columns: 4fr 2fr 4fr;
 }
 
@@ -3179,6 +3179,8 @@ input::placeholder {
     position:relative;
 
     cursor: pointer;
+
+    min-height:200px;
 }
 
 .featuredGridItem1 {
@@ -3216,9 +3218,15 @@ input::placeholder {
     background-image:url('/images/worldbuilding/cosmology/dimensionality/soySauceBucket.png');
 }.featuredItemOverlay2 {
     background-image:url('/images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg');
+}.featuredItemOverlay3 {
+    background-image:url('/images/deicidiumLogo.svg')
+}.featuredItemOverlay4 {
+    background-image:url('/images/deicidiumLogo.svg')
+}.featuredItemOverlay5 {
+    background-image:url('/images/worldbuilding/cosmology/dimensionality/figure_1-2.jpg');
 }
 
-.featuredItemOverlay1, .featuredItemOverlay2 {
+.featuredItemOverlay1, .featuredItemOverlay2, .featuredItemOverlay3, .featuredItemOverlay4, .featuredItemOverlay5 {
     position:absolute;
     top:0;
     left:0;
@@ -3234,7 +3242,6 @@ input::placeholder {
     opacity:0;
     pointer-events:none;
 }
-
 
 .featuredItemOverlayText {
     position:absolute;
@@ -3259,12 +3266,14 @@ input::placeholder {
     font-family:var(--titleFont);
     font-size:32px;
 
+    overflow:hidden;
+    text-overflow:ellipsis;
+
     background-color:var(--sideNavColourTrans);
     border: 2px solid var(--secondaryColour);
     border-left-width:0;
     border-right-width:0;
     opacity:1;
-
     backdrop-filter:blur(4px);
 
     position:relative;
