@@ -210,21 +210,6 @@ function switchFeatureDisplay(orientation) {
                 featuredGridItems[i].children[3].offsetHeight
                 featuredGridItems[i].children[3].style.animation = null
                 featuredGridItems[i].children[3].style.animationPlayState = "running"
-                
-                /* featuredGridItems[i].children[4].style.animation = "none"
-                featuredGridItems[i].children[4].offsetHeight
-                featuredGridItems[i].children[4].style.animation = null
-                featuredGridItems[i].children[4].style.animationPlayState = "running"
-
-                featuredGridItems[i].children[5].style.animation = "none"
-                featuredGridItems[i].children[5].offsetHeight
-                featuredGridItems[i].children[5].style.animation = null
-                featuredGridItems[i].children[5].style.animationPlayState = "running"
-
-                featuredGridItems[i].children[6].style.animation = "none"
-                featuredGridItems[i].children[6].offsetHeight
-                featuredGridItems[i].children[6].style.animation = null
-                featuredGridItems[i].children[6].style.animationPlayState = "running" */
 
                 setTimeout(() => {
                     featuredGridItems[i].children[1].style.backgroundImage = `url('${targetImageSet[i]}')`
