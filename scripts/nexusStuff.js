@@ -211,7 +211,7 @@ function switchFeatureDisplay(orientation) {
                 featuredGridItems[i].children[3].style.animation = null
                 featuredGridItems[i].children[3].style.animationPlayState = "running"
                 
-                featuredGridItems[i].children[4].style.animation = "none"
+                /* featuredGridItems[i].children[4].style.animation = "none"
                 featuredGridItems[i].children[4].offsetHeight
                 featuredGridItems[i].children[4].style.animation = null
                 featuredGridItems[i].children[4].style.animationPlayState = "running"
@@ -224,12 +224,13 @@ function switchFeatureDisplay(orientation) {
                 featuredGridItems[i].children[6].style.animation = "none"
                 featuredGridItems[i].children[6].offsetHeight
                 featuredGridItems[i].children[6].style.animation = null
-                featuredGridItems[i].children[6].style.animationPlayState = "running"
+                featuredGridItems[i].children[6].style.animationPlayState = "running" */
 
                 setTimeout(() => {
                     featuredGridItems[i].children[1].style.backgroundImage = `url('${targetImageSet[i]}')`
                     featuredGridItems[i].children[2].children[1].innerText = targetTitleSet[i]
-                    featuredGridItems[i].children[0]
+                    featuredGridItems[i].children[0].children[0].innerText = `"${targetQuoteSet[i]}"`
+                    featuredGridItems[i].children[0].children[1].innerText = `"${targetTextSet[i]}"`
                 }, 1000)
 
             }, Math.floor(Math.random() * 1000))
