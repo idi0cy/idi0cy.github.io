@@ -3381,27 +3381,7 @@ div:hover > .featuredItemDescWrap {
 
     animation: fizzleSwitch 2s cubic-bezier(0,.6,1,.4);
 }
-.fizzleFilterExtra {
-    position:absolute;
-    width:100%;
-    height:100%;
-    top:0;
-    left:0;
 
-    animation: fizzleSwitchExtras 2s cubic-bezier(0,.6,1,.4);
-}
-
-@keyframes fizzleSwitchExtras {
-    0% {
-        background-color:transparent;
-    }
-    50% {
-        background-color:var(--sideNavColourTrans);
-    }
-    100% {
-        background-color:transparent;
-    }
-}
 @keyframes fizzleSwitch {
     0% {
         background-color:transparent;

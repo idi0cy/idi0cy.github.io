@@ -60,6 +60,7 @@ const featuredMusicQuoteSet = [
     "The second quote example for testing"
 ]
 
+// text sets are just another way of saying descriptions
 const featuredLoreTextSet = [
     "Wow its some random debug text I'm mkaing up on the spot for the first set",
     "Wow its some random debug text I'm mkaing up on the spot for the first set",
@@ -118,6 +119,35 @@ const featuredMusicTitleSet = [
     "Second Title"
 ]
 
+const featuredLoreFlybySet = [
+    "Generic Flyby Text| - |This is the first one!| - |Please Save Me From Whitespace| - |",
+    "Generic Flyby Text| - |This is the first one!| - |Please Save Me From Whitespace| - |",
+    "Generic Flyby Text| - |This is the first one!| - |Please Save Me From Whitespace| - |",
+    "Generic Flyby Text| - |This is the first one!| - |Please Save Me From Whitespace| - |",
+    "Generic Flyby Text| - |This is the first one!| - |Please Save Me From Whitespace| - |"
+]
+const featuredStoriesFlybySet = [
+    "Sequential Flyby Text| - |What Comes After First?| - | That's Right! Second!| - | I'm Totally Not Patronizing You| - |",
+    "Sequential Flyby Text| - |What Comes After First?| - | That's Right! Second!| - | I'm Totally Not Patronizing You| - |",
+    "Sequential Flyby Text| - |What Comes After First?| - | That's Right! Second!| - | I'm Totally Not Patronizing You| - |",
+    "Sequential Flyby Text| - |What Comes After First?| - | That's Right! Second!| - | I'm Totally Not Patronizing You| - |",
+    "Sequential Flyby Text| - |What Comes After First?| - | That's Right! Second!| - | I'm Totally Not Patronizing You| - |"
+]
+const featuredArtFlybySet = [
+    "Generic Flyby Text| - |This is the first one!| - |Please Save Me From Whitespace| - |",
+    "Generic Flyby Text| - |This is the first one!| - |Please Save Me From Whitespace| - |",
+    "Generic Flyby Text| - |This is the first one!| - |Please Save Me From Whitespace| - |",
+    "Generic Flyby Text| - |This is the first one!| - |Please Save Me From Whitespace| - |",
+    "Generic Flyby Text| - |This is the first one!| - |Please Save Me From Whitespace| - |"
+]
+const featuredMusicFlybySet = [
+    "Sequential Flyby Text| - |What Comes After First?| - | That's Right! Second!| - | I'm Totally Not Patronizing You| - |",
+    "Sequential Flyby Text| - |What Comes After First?| - | That's Right! Second!| - | I'm Totally Not Patronizing You| - |",
+    "Sequential Flyby Text| - |What Comes After First?| - | That's Right! Second!| - | I'm Totally Not Patronizing You| - |",
+    "Sequential Flyby Text| - |What Comes After First?| - | That's Right! Second!| - | I'm Totally Not Patronizing You| - |",
+    "Sequential Flyby Text| - |What Comes After First?| - | That's Right! Second!| - | I'm Totally Not Patronizing You| - |"
+]
+
 /* #endregion */
 
 /* #region | All the other stuff */
@@ -133,9 +163,7 @@ console.log(featuredGridItems)
 
 /* #endregion */
 
-function switchFeatureDisplay(orientation) {    
-    /* Need to sequentially start applying a blur filter over all of the grid items and stuff */
-
+function switchFeatureDisplay(orientation) {
     if (notTransitioning) {
         notTransitioning = false
         setTimeout(()=> {
@@ -181,27 +209,34 @@ function switchFeatureDisplay(orientation) {
         let targetQuoteSet
         let targetTextSet
         let targetTitleSet
+        let targetFlybySet
         if (featureDisplayIndex === 0) {
             targetImageSet = featuredLoreImageSet
             targetQuoteSet = featuredLoreQuoteSet
             targetTextSet = featuredLoreTextSet
             targetTitleSet = featuredLoreTitleSet
+            targetFlybySet = featuredLoreFlybySet
         } else if (featureDisplayIndex === 1) {
             targetImageSet = featuredStoriesImageSet
             targetQuoteSet = featuredStoriesQuoteSet
             targetTextSet = featuredStoriesTextSet
             targetTitleSet = featuredStoriesTitleSet
+            targetFlybySet = featuredStoriesFlybySet
         } else if (featureDisplayIndex === 2) {
             targetImageSet = featuredArtImageSet
             targetQuoteSet = featuredArtQuoteSet
             targetTextSet = featuredArtTextSet
             targetTitleSet = featuredArtTitleSet
+            targetFlybySet = featuredArtFlybySet
         } else if (featureDisplayIndex === 3) {
             targetImageSet = featuredMusicImageSet
             targetQuoteSet = featuredMusicQuoteSet
             targetTextSet = featuredMusicTextSet
             targetTitleSet = featuredMusicTitleSet
+            targetFlybySet = featuredMusicFlybySet
         }
+
+        let order = scramble([0,1,2,3,4])
 
         for (let i = 0; i < 5; i++) {
             setTimeout(() => {
@@ -216,10 +251,28 @@ function switchFeatureDisplay(orientation) {
                     featuredGridItems[i].children[2].children[1].innerText = targetTitleSet[i]
                     featuredGridItems[i].children[0].children[0].innerText = `"${targetQuoteSet[i]}"`
                     featuredGridItems[i].children[0].children[1].innerText = `"${targetTextSet[i]}"`
+                    featuredGridItems[i].children[2].children[0].children[0].innerText = `${targetFlybySet[i]}`
+                    featuredGridItems[i].children[2].children[0].children[1].innerText = `${targetFlybySet[i]}`
+                    featuredGridItems[i].children[2].children[2].children[0].innerText = `${targetFlybySet[i]}`
+                    featuredGridItems[i].children[2].children[2].children[1].innerText = `${targetFlybySet[i]}`
                 }, 1000)
 
-            }, Math.floor(Math.random() * 1000))
+            }, (order[i] * 300))
         }
     }
+}
+
+function scramble(list) {
+    let output = list
+
+    for (let i = output.length - 1; i > 0; i--) { //iterates for each item in the list
+        var random = Math.floor(Math.random() * (i+1)) //generates a random index based on how much iterations are left
+        var placeholder = output[i] //holds the value of the original list at the randomly generated iteration
+        output[i] = output[random] // changes the old list's last index to the randomly outputted one from the old list
+        output[random] = placeholder // replaces the randomly made one with the saved position to effectively switch them
+    } //overall the algorithm picks random items to swap places with each index in descending order
+    //result is a randomized list from the original
+
+    return output
 }
 
