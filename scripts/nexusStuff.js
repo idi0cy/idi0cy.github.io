@@ -1,4 +1,3 @@
-
 /* #region | Setting up actual content to feature */
 const allFeaturedSetTitles = ['WORLD BUILDING', "STORIES", "VISUAL ARTS", "MUSIC"]
 
@@ -240,7 +239,6 @@ function switchFeatureDisplay(orientation) {
 
         for (let i = 0; i < 5; i++) {
             setTimeout(() => {
-
                 featuredGridItems[i].children[3].style.animation = "none"
                 featuredGridItems[i].children[3].offsetHeight
                 featuredGridItems[i].children[3].style.animation = null
@@ -256,7 +254,6 @@ function switchFeatureDisplay(orientation) {
                     featuredGridItems[i].children[2].children[2].children[0].innerText = `${targetFlybySet[i]}`
                     featuredGridItems[i].children[2].children[2].children[1].innerText = `${targetFlybySet[i]}`
                 }, 1000)
-
             }, (order[i] * 300))
         }
     }
@@ -264,7 +261,6 @@ function switchFeatureDisplay(orientation) {
 
 function scramble(list) {
     let output = list
-
     for (let i = output.length - 1; i > 0; i--) { //iterates for each item in the list
         var random = Math.floor(Math.random() * (i+1)) //generates a random index based on how much iterations are left
         var placeholder = output[i] //holds the value of the original list at the randomly generated iteration
@@ -272,7 +268,6 @@ function scramble(list) {
         output[random] = placeholder // replaces the randomly made one with the saved position to effectively switch them
     } //overall the algorithm picks random items to swap places with each index in descending order
     //result is a randomized list from the original
-
     return output
 }
 

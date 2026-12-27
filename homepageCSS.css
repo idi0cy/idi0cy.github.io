@@ -2941,7 +2941,7 @@ input::placeholder {
 
     /* overflow-y:hidden; */
 }
-.nexusGridItem3::after { /* Oh I've got ambitious plans for this thing... that might have to be cancelled because there are some annoying issues with this */
+.nexusGridItem3::after {
     position:absolute;
     bottom:0;
     left:0;
@@ -3239,7 +3239,6 @@ input::placeholder {
     height:100%;
 
     backdrop-filter:blur(12px);
-
     background-size: 100% 100%;
 
     opacity:0.33;
@@ -3263,6 +3262,7 @@ input::placeholder {
     justify-content:space-between;
 
     transition:.25s ease;
+    pointer-events:none;
 }
 .featuredGridItem1:hover > .featuredItemOverlayText > .featuredItemHeader, .featuredGridItem2:hover > .featuredItemOverlayText > .featuredItemHeader, .featuredGridItem3:hover > .featuredItemOverlayText > .featuredItemHeader, .featuredGridItem4:hover > .featuredItemOverlayText > .featuredItemHeader, .featuredGridItem5:hover > .featuredItemOverlayText > .featuredItemHeader {
     opacity:0;
@@ -3338,11 +3338,11 @@ input::placeholder {
     top:0;
     left:0;
     width:calc(100% - 32px);
-    height:calc(100% - 96px);
+    height:calc(100% - 96px - 24px);
 
     padding:16px;
     padding-top:48px;
-    padding-bottom:48px;
+    padding-bottom:32px;
 
     display:flex;
     align-items:center;
@@ -3351,9 +3351,11 @@ input::placeholder {
 
     opacity:0;
     transition: .25s ease;
+    overflow:hidden;
 }
 div:hover > .featuredItemDescWrap {
     opacity:1;
+    overflow:scroll;
 }
 
 .featuredItemDescQuote {
@@ -3378,6 +3380,7 @@ div:hover > .featuredItemDescWrap {
     height:100%;
     top:0;
     left:0;
+    pointer-events:none;
 
     animation: fizzleSwitch 2s cubic-bezier(0,.6,1,.4);
 }
