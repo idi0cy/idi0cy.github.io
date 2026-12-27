@@ -2,25 +2,121 @@
 /* #region | Setting up actual content to feature */
 const allFeaturedSetTitles = ['WORLD BUILDING', "STORIES", "VISUAL ARTS", "MUSIC"]
 
-const featuredLoreImageSet = []
-const featuredStoriesImageSet = []
-const featuredArtImageSet = []
-const featuredMusicImageSet = []
+const featuredLoreImageSet = [
+    '/images/worldbuilding/cosmology/dimensionality/soySauceBucket.png',
+    '/images/worldbuilding/cosmology/dimensionality/soySauceBucket.png',
+    '/images/worldbuilding/cosmology/dimensionality/soySauceBucket.png',
+    '/images/worldbuilding/cosmology/dimensionality/soySauceBucket.png',
+    '/images/worldbuilding/cosmology/dimensionality/soySauceBucket.png'
+]
+const featuredStoriesImageSet = [
+    '/images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg',
+    '/images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg',
+    '/images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg',
+    '/images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg',
+    '/images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg'
+]
+const featuredArtImageSet = [
+    '/images/worldbuilding/cosmology/dimensionality/soySauceBucket.png',
+    '/images/worldbuilding/cosmology/dimensionality/soySauceBucket.png',
+    '/images/worldbuilding/cosmology/dimensionality/soySauceBucket.png',
+    '/images/worldbuilding/cosmology/dimensionality/soySauceBucket.png',
+    '/images/worldbuilding/cosmology/dimensionality/soySauceBucket.png'
+]
+const featuredMusicImageSet = [
+    '/images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg',
+    '/images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg',
+    '/images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg',
+    '/images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg',
+    '/images/worldbuilding/cosmology/dimensionality/manBreaksChains.jpg'
+]
 
-const featuredLoreQuoteSet = []
-const featuredStoriesQuoteSet = []
-const featuredArtQuoteSet = []
-const featuredMusicQuoteSet = []
+const featuredLoreQuoteSet = [
+    "Quote example for testing 1",
+    "Quote example for testing 1",
+    "Quote example for testing 1",
+    "Quote example for testing 1",
+    "Quote example for testing 1"
+]
+const featuredStoriesQuoteSet = [
+    "The second quote example for testing",
+    "The second quote example for testing",
+    "The second quote example for testing",
+    "The second quote example for testing",
+    "The second quote example for testing"
+]
+const featuredArtQuoteSet = [
+    "Quote example for testing 1",
+    "Quote example for testing 1",
+    "Quote example for testing 1",
+    "Quote example for testing 1",
+    "Quote example for testing 1"
+]
+const featuredMusicQuoteSet = [
+    "The second quote example for testing",
+    "The second quote example for testing",
+    "The second quote example for testing",
+    "The second quote example for testing",
+    "The second quote example for testing"
+]
 
-const featuredLoreTextSet = []
-const featuredStoriesTextSet = []
-const featuredArtTextSet = []
-const featuredMusicTextSet = []
+const featuredLoreTextSet = [
+    "Wow its some random debug text I'm mkaing up on the spot for the first set",
+    "Wow its some random debug text I'm mkaing up on the spot for the first set",
+    "Wow its some random debug text I'm mkaing up on the spot for the first set",
+    "Wow its some random debug text I'm mkaing up on the spot for the first set",
+    "Wow its some random debug text I'm mkaing up on the spot for the first set"
+]
+const featuredStoriesTextSet = [
+    "It's crazy how ALL of these are the exact same",
+    "It's crazy how ALL of these are the exact same",
+    "It's crazy how ALL of these are the exact same",
+    "It's crazy how ALL of these are the exact same",
+    "It's crazy how ALL of these are the exact same"
+]
+const featuredArtTextSet = [
+    "Wow its some random debug text I'm mkaing up on the spot for the first set",
+    "Wow its some random debug text I'm mkaing up on the spot for the first set",
+    "Wow its some random debug text I'm mkaing up on the spot for the first set",
+    "Wow its some random debug text I'm mkaing up on the spot for the first set",
+    "Wow its some random debug text I'm mkaing up on the spot for the first set"
+]
+const featuredMusicTextSet = [
+    "It's crazy how ALL of these are the exact same",
+    "It's crazy how ALL of these are the exact same",
+    "It's crazy how ALL of these are the exact same",
+    "It's crazy how ALL of these are the exact same",
+    "It's crazy how ALL of these are the exact same"
+]
 
-const featuredLoreTitleSet = []
-const featuredStoriesTitleSet = []
-const featuredArtTitleSet  = []
-const featuredMusicTitleSet = []
+const featuredLoreTitleSet = [
+    "First Title",
+    "First Title",
+    "First Title",
+    "First Title",
+    "First Title"
+]
+const featuredStoriesTitleSet = [
+    "Second Title",
+    "Second Title",
+    "Second Title",
+    "Second Title",
+    "Second Title"
+]
+const featuredArtTitleSet  = [
+    "First Title",
+    "First Title",
+    "First Title",
+    "First Title",
+    "First Title"
+]
+const featuredMusicTitleSet = [
+    "Second Title",
+    "Second Title",
+    "Second Title",
+    "Second Title",
+    "Second Title"
+]
 
 /* #endregion */
 
@@ -84,28 +180,31 @@ function switchFeatureDisplay(orientation) {
         let targetImageSet
         let targetQuoteSet
         let targetTextSet
+        let targetTitleSet
         if (featureDisplayIndex === 0) {
             targetImageSet = featuredLoreImageSet
             targetQuoteSet = featuredLoreQuoteSet
             targetTextSet = featuredLoreTextSet
+            targetTitleSet = featuredLoreTitleSet
         } else if (featureDisplayIndex === 1) {
             targetImageSet = featuredStoriesImageSet
             targetQuoteSet = featuredStoriesQuoteSet
             targetTextSet = featuredStoriesTextSet
+            targetTitleSet = featuredStoriesTitleSet
         } else if (featureDisplayIndex === 2) {
             targetImageSet = featuredArtImageSet
             targetQuoteSet = featuredArtQuoteSet
             targetTextSet = featuredArtTextSet
+            targetTitleSet = featuredArtTitleSet
         } else if (featureDisplayIndex === 3) {
             targetImageSet = featuredMusicImageSet
             targetQuoteSet = featuredMusicQuoteSet
             targetTextSet = featuredMusicTextSet
+            targetTitleSet = featuredMusicTitleSet
         }
 
         for (let i = 0; i < 5; i++) {
             setTimeout(() => {
-                
-                console.log(featuredGridItems[i].children[3])
 
                 featuredGridItems[i].children[3].style.animation = "none"
                 featuredGridItems[i].children[3].offsetHeight
@@ -128,7 +227,9 @@ function switchFeatureDisplay(orientation) {
                 featuredGridItems[i].children[6].style.animationPlayState = "running"
 
                 setTimeout(() => {
-                    
+                    featuredGridItems[i].children[1].style.backgroundImage = `url('${targetImageSet[i]}')`
+                    featuredGridItems[i].children[2].children[1].innerText = targetTitleSet[i]
+                    featuredGridItems[i].children[0]
                 }, 1000)
 
             }, Math.floor(Math.random() * 1000))
