@@ -526,10 +526,6 @@ a:hover {
     border-style:solid;
     border-color:var(--tertiaryColour);
     background-color:var(--dullColour);
-    border-top-right-radius: 16px;
-    border-bottom-right-radius: 16px;
-    border-top-left-radius: 0px;
-    border-bottom-left-radius: 0px;
     transition:.3s ease;
     transform:translateX(-2px);
 }
@@ -541,10 +537,6 @@ a:hover {
     border-style:solid;
     border-color:var(--tertiaryColour);
     background-color:var(--dullColour);
-    border-top-right-radius: 16px;
-    border-bottom-right-radius: 16px;
-    border-top-left-radius: 0px;
-    border-bottom-left-radius: 0px;
     transition:.3s ease;
     transform:translateX(-2px);
     writing-mode:vertical-rl;
@@ -571,10 +563,6 @@ a:hover {
     border-style:solid;
     border-color:var(--tertiaryColour);
     background-color:var(--dullColour);
-    border-top-right-radius: 16px;
-    border-bottom-right-radius: 16px;
-    border-top-left-radius: 0px;
-    border-bottom-left-radius: 0px;
     transition:.3s ease;
     transform:translateX(-2px);
     writing-mode:vertical-rl;
@@ -601,10 +589,6 @@ a:hover {
     border-style:solid;
     border-color:var(--tertiaryColour);
     background-color:var(--dullColour);
-    border-top-right-radius: 16px;
-    border-bottom-right-radius: 16px;
-    border-top-left-radius: 0px;
-    border-bottom-left-radius: 0px;
     transition:.3s ease;
     transform:translateX(-2px);
     writing-mode:vertical-rl;
@@ -719,36 +703,13 @@ a:hover {
     padding:clamp(32px, 8vw, 64px);
     height:fit-content;
 }
-.sectionOne::before {
-    content: "";
-    position:absolute;
-    z-index: -5;
-    width:calc(100% + 128px);
-    height: 150%;
-    top:-64px;
-    left:-128px;
-    background-size: 64px 64px;
-    background-image:linear-gradient(to right, var(--sideNavColourTrans) 1px, transparent 1px),
-        linear-gradient(to bottom, var(--sideNavColourTrans) 1px, transparent 1px);
-    background-repeat:repeat;
-    animation: moveGrid 2s linear infinite both,
-        appearGrid 1.5s linear both;
-        -webkit-animation: moveGrid 2s linear infinite both,
-            appearGrid 1.5s linear both;
-}
 
 .secOneHeader {
     width: 100%;
     margin:0px;
     font-family:var(--titleFont);
     font-size: clamp(24px, 5vw, 5vw);
-    color:transparent;
-    background-image: linear-gradient(90deg, var(--secondaryColour) 50%, var(--secondBaseColour) 50%);
-    background-position:100%;
-    background-size:200% 100%;
-    background-clip:text;
-    -webkit-background-clip: text;
-    transition: background-position .5s ease;
+    color:var(--secondBaseColour);
     position:relative;
 }
 .secOneHeader::after {
@@ -759,13 +720,10 @@ a:hover {
     bottom:0;
     left:0;
     color:transparent;
-    background-image: linear-gradient(90deg, var(--secondBaseColour) 50%, var(--secondaryColour) 50%);
+    background-image: linear-gradient(90deg, var(--baseColour) 50%, var(--secondaryColour) 50%);
     background-position:-100%;
     background-size:200% 100%;
     transition: background-position .5s ease;
-}
-.secOneHeader:hover {
-    background-position:0;
 }
 .secOneHeader:hover::after {
     background-position:0;
@@ -970,24 +928,6 @@ a:hover {
     padding:clamp(32px, 8vw, 64px);
     height:fit-content;
     position:relative;
-}
-
-.sectionThree::before {
-    content: "";
-    position:absolute;
-    z-index: -5;
-    width:calc(100% + 128px);
-    height: 150%;
-    top:-64px;
-    left:-128px;
-    background-size: 64px 64px;
-    background-image:linear-gradient(to right, var(--sideNavColourTrans) 1px, transparent 1px),
-        linear-gradient(to bottom, var(--sideNavColourTrans) 1px, transparent 1px);
-    background-repeat:repeat;
-    animation: moveGrid 2s linear infinite both,
-        appearGrid 1.5s linear both;
-        -webkit-animation: moveGrid 2s linear infinite both,
-            appearGrid 1.5s linear both;
 }
 
 .creditsHeader {
