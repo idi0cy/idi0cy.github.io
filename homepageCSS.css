@@ -697,6 +697,52 @@ a:hover {
     }
 }
 
+.scrollHighlightWrapper {
+    padding: clamp(4px, 2vw, 12px);
+    padding-top:24px;
+    padding-bottom:2px;
+    box-sizing:border-box;
+    margin-bottom:32px;
+
+    animation: homepageBoxFocus 1s ease;
+    animation-trigger: view();
+    animation-timeline: view();
+    animation-range: entry 50% cover 100%;
+}
+
+@keyframes homepageBoxFocus {
+    0% {
+        background-color:transparent;
+        backdrop-filter: blur(0px);
+        padding:0;
+        padding-top:24px;
+        padding-bottom:2px;
+    }
+    25% {
+        border:2px dashed var(--tertiaryColour);
+    }
+    50% {
+        background-color:var(--sideNavColourTrans);
+        backdrop-filter:blur(2px);
+        padding: clamp(4px, 2vw, 24px);
+        padding-top:24px;
+        padding-bottom:2px;
+    }
+    74% {
+        border:2px dashed var(--tertiaryColour);
+    }
+    75% {
+        border:none;
+    }
+    100% {
+        background-color:transparent;
+        backdrop-filter: blur(0px);
+        padding:0;
+        padding-top:24px;
+        padding-bottom:2px;
+    }
+}
+
 .sectionOne {
     box-sizing:border-box;
     margin:0px;
@@ -708,7 +754,7 @@ a:hover {
     width: 100%;
     margin:0px;
     font-family:var(--titleFont);
-    font-size: clamp(24px, 5vw, 5vw);
+    font-size: clamp(24px, 6vw, 5vw);
     color:var(--secondBaseColour);
     position:relative;
 }
@@ -730,7 +776,7 @@ a:hover {
 }
 
 .secOneText {
-    width: 66%;
+    max-width: 768px;
     font-size: clamp(18px, 2vw, 2vw);
     text-shadow:2px 2px 0px black;
 }
@@ -798,11 +844,6 @@ a:hover {
     background-position:0;
 }
 
-.secOneText2 {
-    width: 66%;
-    font-size: 24px;
-}
-
 .flexAlign {
     display:flex;
     justify-content:flex-end;
@@ -841,7 +882,7 @@ a:hover {
 .sectionTwo {
     height: fit-content;
     box-sizing:border-box;
-    background: var(--quaternaryColour);
+    background: var(--sideNavColourTrans);
     padding:clamp(32px, 8vw, 64px);
     z-index:-2;
     position:relative;
@@ -972,7 +1013,7 @@ a:hover {
 .sectionFour {
     height: fit-content;
     box-sizing:border-box;
-    background: var(--quaternaryColour);
+    background: var(--sideNavColourTrans);
     padding:clamp(32px, 8vw, 64px);
     z-index:-2;
     position:relative;
