@@ -3081,6 +3081,10 @@ input::placeholder {
     height:32px;
     width:32px;
 
+    position:relative;
+    border:solid 2px var(--secondBaseColour);
+
+    opacity:0;
     transition:.25s ease;
     cursor: pointer;
 }
@@ -3088,13 +3092,34 @@ input::placeholder {
     height:32px;
     width:32px;
 
+    position:relative;
+    border: solid 2px var(--secondBaseColour);
+
+    opacity:0;
     transition:.25s ease;
     cursor:pointer;
+
+    transform:scaleX(-1);
 }
 .switchingStatesBox:hover > div {
+    opacity:1;
     border: 2px solid var(--baseColour);
     background-color: var(--sideNavColourTrans);
-    backdrop-filter: blur(4px);
+    backdrop-filter: blur(8px);
+}
+
+.featuredSwitchArrowBar1 {
+    width:16px;
+    height:2px;
+    background-color:var(--baseColour);
+
+    transform: translateX(7px) translateY(10px) rotate(-45deg);
+}.featuredSwitchArrowBar2 {
+    width:16px;
+    height:2px;
+    background-color:var(--baseColour);
+
+    transform: translateX(7px) translateY(18px) rotate(45deg);
 }
 
 .featuredStateDisplay {
@@ -3440,7 +3465,6 @@ div:hover > .featuredItemDescWrap {
 }
 
 /* #endregion */
-
 
 /* #region | Image enlargement... again... or not because i'm legitimately thinking of bailing on it again, I mean they already have the lens */
 

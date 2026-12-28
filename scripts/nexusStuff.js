@@ -1,5 +1,5 @@
 /* #region | Setting up actual content to feature */
-const allFeaturedSetTitles = ['WORLD BUILDING', "STORIES", "VISUAL ARTS", "MUSIC"]
+const allFeaturedSetTitles = ['WORLD BUILDING', "STORIES", "VISUAL ARTS", "SOUND DESIGN"]
 
 const featuredLoreImageSet = [
     '/images/worldbuilding/cosmology/dimensionality/soySauceBucket.png',
@@ -147,6 +147,35 @@ const featuredMusicFlybySet = [
     "Sequential Flyby Text| - |What Comes After First?| - | That's Right! Second!| - | I'm Totally Not Patronizing You| - |"
 ]
 
+const actualLoreLinks = [
+    "/pages/worldbuilding/lore/interbranchCommitteeWB.html",
+    "/pages/worldbuilding/lore/interbranchCommitteeWB.html",
+    "/pages/worldbuilding/lore/interbranchCommitteeWB.html",
+    "/pages/worldbuilding/lore/interbranchCommitteeWB.html",
+    "/pages/worldbuilding/lore/interbranchCommitteeWB.html"
+]
+const actualStoriesLinks = [
+    "/pages/worldbuilding/cosmology/noosphereWB.html",
+    "/pages/worldbuilding/cosmology/noosphereWB.html",
+    "/pages/worldbuilding/cosmology/noosphereWB.html",
+    "/pages/worldbuilding/cosmology/noosphereWB.html",
+    "/pages/worldbuilding/cosmology/noosphereWB.html"
+]
+const actualArtLinks = [
+    "/pages/worldbuilding/lore/interbranchCommitteeWB.html",
+    "/pages/worldbuilding/lore/interbranchCommitteeWB.html",
+    "/pages/worldbuilding/lore/interbranchCommitteeWB.html",
+    "/pages/worldbuilding/lore/interbranchCommitteeWB.html",
+    "/pages/worldbuilding/lore/interbranchCommitteeWB.html",
+]
+const actualMusicLinks = [
+    "/pages/worldbuilding/cosmology/noosphereWB.html",
+    "/pages/worldbuilding/cosmology/noosphereWB.html",
+    "/pages/worldbuilding/cosmology/noosphereWB.html",
+    "/pages/worldbuilding/cosmology/noosphereWB.html",
+    "/pages/worldbuilding/cosmology/noosphereWB.html"
+]
+
 /* #endregion */
 
 /* #region | All the other stuff */
@@ -158,7 +187,6 @@ const featuredDisplayTextMain = document.querySelector(".featuredDisplayTextMain
 const featuredIndices = document.querySelectorAll(".featuredDisplayIndicator")
 
 const featuredGridItems = document.querySelector(".featuredGrid").children
-console.log(featuredGridItems)
 
 /* #endregion */
 
@@ -243,7 +271,6 @@ function switchFeatureDisplay(orientation) {
                 featuredGridItems[i].children[3].offsetHeight
                 featuredGridItems[i].children[3].style.animation = null
                 featuredGridItems[i].children[3].style.animationPlayState = "running"
-
                 setTimeout(() => {
                     featuredGridItems[i].children[1].style.backgroundImage = `url('${targetImageSet[i]}')`
                     featuredGridItems[i].children[2].children[1].innerText = targetTitleSet[i]
@@ -271,3 +298,16 @@ function scramble(list) {
     return output
 }
 
+function moveElsewhere(index) {
+    let targetLinkSet
+    if (featureDisplayIndex === 0) {
+        targetLinkSet = actualLoreLinks
+    } else if (featureDisplayIndex === 1) {
+        targetLinkSet = actualStoriesLinks
+    } else if (featureDisplayIndex === 2) {
+        targetLinkSet = actualArtLinks
+    } else if (featureDisplayIndex === 3) {
+        targetLinkSet = actualMusicLinks
+    }
+    window.location.href = targetLinkSet[index]
+}
