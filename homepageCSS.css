@@ -3112,13 +3112,11 @@ input::placeholder {
     width:16px;
     height:2px;
     background-color:var(--baseColour);
-
     transform: translateX(7px) translateY(10px) rotate(-45deg);
 }.featuredSwitchArrowBar2 {
     width:16px;
     height:2px;
     background-color:var(--baseColour);
-
     transform: translateX(7px) translateY(18px) rotate(45deg);
 }
 

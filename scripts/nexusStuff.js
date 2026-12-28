@@ -181,6 +181,7 @@ const actualMusicLinks = [
 /* #region | All the other stuff */
 
 var notTransitioning = true
+var randomOneTimeThingThatWillBeUsedOneTime = true
 var featureDisplayIndex = 0
 
 const featuredDisplayTextMain = document.querySelector(".featuredDisplayTextMain")
@@ -190,7 +191,10 @@ const featuredGridItems = document.querySelector(".featuredGrid").children
 
 /* #endregion */
 
-function switchFeatureDisplay(orientation) {
+function switchFeatureDisplay(orientation, autoPlay) {
+    if (!autoPlay) {
+        randomOneTimeThingThatWillBeUsedOneTime = false
+    }
     if (notTransitioning) {
         notTransitioning = false
         setTimeout(()=> {
@@ -221,6 +225,12 @@ function switchFeatureDisplay(orientation) {
             } else {
                 featureDisplayIndex = 3
             }
+        } else {
+            featuredDisplayTextMain.style.animation = "none"
+            featuredDisplayTextMain.offsetHeight
+            featuredDisplayTextMain.style.animation = null
+            featuredDisplayTextMain.style.animationDirection = "normal"
+            featuredDisplayTextMain.style.animationPlayState = "running"
         }
 
         setTimeout(() => {
@@ -286,6 +296,16 @@ function switchFeatureDisplay(orientation) {
     }
 }
 
+function weirdRhythmThing() {
+    if (randomOneTimeThingThatWillBeUsedOneTime) {
+        setTimeout(() => {
+            switchFeatureDisplay("+", true)
+            weirdRhythmThing()
+        }, 10000)
+    }
+}
+weirdRhythmThing()
+
 function scramble(list) {
     let output = list
     for (let i = output.length - 1; i > 0; i--) { //iterates for each item in the list
@@ -311,3 +331,5 @@ function moveElsewhere(index) {
     }
     window.location.href = targetLinkSet[index]
 }
+
+switchFeatureDisplay("hahahahalmao you can't interpret this", true)
