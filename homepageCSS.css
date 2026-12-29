@@ -722,6 +722,22 @@ a:hover {
     animation-range: 15% 100%;
 }.scrollHighlightWrapper.shrunk2 > p {
     margin:0px;
+}.scrollHighlightWrapper.shrunk3 {
+    padding-top:0;
+    padding-bottom:0;
+    animation: homepageBoxFocusCreditProfile 5s ease;
+}.scrollHighlightWrapper.flyinRight {
+    animation: homepageBoxFocusCreditProfile 5s ease,
+        flyInAnimation2 5s ease;
+    animation-trigger: view();
+    animation-timeline: view();
+    animation-range: entry 0% cover 50%;
+}.scrollHighlightWrapper.flyinLeft {
+    animation: homepageBoxFocusCreditProfile 5s ease,
+        flyInAnimation 5s ease;
+    animation-trigger: view();
+    animation-timeline: view();
+    animation-range: entry 0% cover 50%;
 }
 
 @keyframes homepageBoxFocusThin {
@@ -789,6 +805,20 @@ a:hover {
         padding:0;
         padding-top:24px;
         padding-bottom:24px;
+    }
+}
+@keyframes homepageBoxFocusCreditProfile {
+    0% {
+        background-color:transparent;
+        backdrop-filter: blur(0px);
+    }
+    25% {
+        border:2px dashed var(--tertiaryColour);
+    }
+    100% {
+        border:2px dashed var(--tertiaryColour);
+        background-color:var(--sideNavColourTrans);
+        backdrop-filter:blur(2px);
     }
 }
 
@@ -975,15 +1005,8 @@ a:hover {
     -webkit-background-clip: text;
     transition: background-position .5s ease;
     position:relative;
-
     text-decoration: none;
-}
-
-.noUnderline {
-    text-decoration: none;
-}
-
-.creditsHeader::after {
+}.creditsHeader::after {
     background:var(--secondBaseColour);
     position:absolute;
     width:100%;
@@ -1002,6 +1025,10 @@ a:hover {
     transform-origin:bottom center;
 }
 
+.noUnderline {
+    text-decoration: none;
+}
+
 .twoProfileWrapper {
     width:100%;
     margin-top:32px;
@@ -1015,15 +1042,20 @@ a:hover {
     width:512px;
     padding:12px;
 
-    border:2px solid var(--tertiaryColour);
     display:flex;
     gap:12px;
 }
 .verticalProfileHeader {
     width:24px;
+    max-width:24px;
     margin:0;
     flex-shrink:0;
-    border:2px solid var(--tertiaryColour);
+    font-size:20px;
+    line-height:24px;
+
+    color:var(--baseColour);
+    writing-mode: vertical-lr;
+    text-orientation:mixed;
 }
 
 .pictureBoxAndStuff {
