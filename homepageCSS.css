@@ -882,6 +882,7 @@ a:hover {
 .sectionDivider {
     width:100%;
     height:32px;
+
     border-top-width:1px;
     border-bottom-width:1px;
     border-left-width:0px;
@@ -892,14 +893,18 @@ a:hover {
 
     overflow-x:scroll;
     white-space: nowrap;
+
+    pointer-events:none;
 }.sectionDivider > span {
     font-size:24px;
     font-weight:750;
     line-height:32px;
     
     display:inline-block;
-    animation: textFlyby linear 30s infinite;
+    animation: textFlyby linear 60s infinite;
     margin:0;
+}.sectionDivider.reverse > span {
+    animation-direction: reverse;
 }
 
 .sectionTwo {
@@ -970,6 +975,12 @@ a:hover {
     -webkit-background-clip: text;
     transition: background-position .5s ease;
     position:relative;
+
+    text-decoration: none;
+}
+
+.noUnderline {
+    text-decoration: none;
 }
 
 .creditsHeader::after {
@@ -984,15 +995,50 @@ a:hover {
     transition: transform 0.5s ease;
     transform-origin: bottom center;
     z-index: -1;
-}
-
-.creditsHeader:hover {
+}.creditsHeader:hover {
     background-position:0;
-}
-
-.creditsHeader:hover::after {
+}.creditsHeader:hover::after {
     transform:scaleX(1);
     transform-origin:bottom center;
+}
+
+.twoProfileWrapper {
+    width:100%;
+    margin-top:32px;
+
+    display:flex;
+    justify-content:center;
+    gap:32px;
+}
+.profileBoxCredits {
+    min-height:256px;
+    width:512px;
+    padding:12px;
+
+    border:2px solid var(--tertiaryColour);
+    display:flex;
+    gap:12px;
+}
+.verticalProfileHeader {
+    width:24px;
+    margin:0;
+    flex-shrink:0;
+    border:2px solid var(--tertiaryColour);
+}
+
+.pictureBoxAndStuff {
+    height:144px;
+    width:144px;
+    float:left;
+}
+.profilePictureHomeCredit {
+    height: 128px;
+    width: 128px;
+    border:2px solid var(--tertiaryColour);
+}
+
+.profileBoxCreditText {
+    font-size:clamp(14px, 2.5vw, 24px);
 }
 
 .sectionFour {
