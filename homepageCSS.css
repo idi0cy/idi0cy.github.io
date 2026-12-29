@@ -711,20 +711,28 @@ a:hover {
 }.scrollHighlightWrapper.shrunk2 {
     width:fit-content;
     height:fit-content;
+    /* margin-bottom:16px; */
+    padding:0px;
+    padding-top:24px;
+    padding-bottom:24px;
     margin-bottom:16px;
-    padding-top:0px;
-    padding-bottom:0px;
-    padding:0;
+
     animation: homepageBoxFocusThin 5s ease;
     animation-trigger: view();
     animation-timeline: view();
     animation-range: 15% 100%;
+}.scrollHighlightWrapper.shrunk2 > p {
+    margin:0px;
+
 }
 
 @keyframes homepageBoxFocusThin {
     0% {
         background-color:transparent;
         backdrop-filter: blur(0px);
+        padding:0;
+        padding-top:24px;
+        padding-bottom:24px;
         padding-left:0;
     }
     25% {
@@ -734,6 +742,8 @@ a:hover {
         background-color:var(--sideNavColourTrans);
         backdrop-filter:blur(2px);
         padding:0;
+        padding-top:24px;
+        padding-bottom:24px;
         padding-left:12px;
     }
     74% {
@@ -745,6 +755,9 @@ a:hover {
     100% {
         background-color:transparent;
         backdrop-filter: blur(0px);
+        padding:0;
+        padding-top:24px;
+        padding-bottom:24px;
         padding-left:0;
     }
 }
