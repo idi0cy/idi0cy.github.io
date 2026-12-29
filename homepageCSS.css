@@ -891,15 +891,14 @@ a:hover {
     background-color:var(--dullColour);
 
     overflow-x:scroll;
-
+    white-space: nowrap;
 }.sectionDivider > span {
     font-size:24px;
     font-weight:750;
     line-height:32px;
-
-    white-space: nowrap;
+    
     display:inline-block;
-    animation: textFlyby linear 20s infinite;
+    animation: textFlyby linear 30s infinite;
     margin:0;
 }
 
