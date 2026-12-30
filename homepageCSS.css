@@ -1095,9 +1095,68 @@ a:hover {
     width:224px;
     margin-top:-2px;
     margin-left:-2px;
+    box-sizing:border-box;
 
     border:2px solid var(--secondaryColour);
-    box-sizing:border-box;
+}
+
+.cleaveWrapper {
+    position:relative;
+    width:100%;
+    min-height:256px;
+    height:fit-content;
+}
+.cleaveChildFirst, .cleaveChildSecond {
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    min-width:0;
+}
+.cleaveChildFirst {
+    clip-path: polygon(0% 0%, 100% 0%, 100% 50%, 0% 50%);
+    animation: cleaveUp 2s ease infinite;
+    animation-delay:5s;
+}
+.cleaveChildSecond {
+    clip-path: polygon(0% 100%, 100% 100%, 100% 50%, 0% 50%);
+    animation: cleaveDown 2s ease infinite;
+    animation-delay:5s;
+}
+
+@keyframes cleaveUp {
+    0% {
+        opacity:1;
+        transform: translateY(0px) translateX(0px) scale(1) rotate(0deg);
+    }
+    50% {
+        opacity:1;
+        transform:translateY(-20vh) translateX(10vw) scale(1) rotate(7.5deg);
+    }
+    100% {
+        opacity:0;
+        transform: translateY(-30vh) translateX(15vw) scale(1.15) rotate(15deg);
+    }
+} @keyframes cleaveDown {
+    0% {
+        opacity:1;
+        transform: translateY(0px) translateX(0px) scale(1) rotate(0deg);
+    }
+    50% {
+        opacity:1;
+        transform:translateY(20vh) translateX(-10vw) scale(1) rotate(-7.5deg);
+    }
+    100% {
+        opacity:0;
+        transform: translateY(30vh) translateX(-15vw) scale(1.15) rotate(-15deg);
+    }
+}
+
+.aiAssistFakeout {
+    min-height:256px;
+    width:100%;
+
+
 }
 
 @media only screen and (max-width: 768px) {
