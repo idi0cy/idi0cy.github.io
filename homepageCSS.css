@@ -1048,18 +1048,15 @@ a:hover {
     gap:12px;
 }
 .verticalProfileHeader {
-    width:24px;
-    max-width:24px;
+    min-width:24px;
     margin:0;
     flex-shrink:0;
     font-size:20px;
     line-height:24px;
 
     color:var(--baseColour);
-    writing-mode: vertical-lr;
+    writing-mode: vertical-rl;
     text-orientation:mixed;
-    transform:scale(-1);
-}.verticalProfileHeader.otherWay {
     transform:scale(1);
 }
 .pictureBoxAndStuff {
@@ -1073,20 +1070,34 @@ a:hover {
 .profilePictureHomeCredit {
     height: 128px;
     width: 128px;
-    border:2px solid var(--tertiaryColour);
+    border:2px solid var(--secondaryColour);
 }.profileBoxCreditText {
     font-size:clamp(14px, 2.5vw, 24px);
 }
 
 .longProfileBoxHomepage {
-    width:100%;
-    min-height:256px;
+    width:calc(100% - 32px);
+    min-height:224px;
     padding:16px;
+
+    display:flex;
+    gap:16px;
 }
 .bigPictureBox {
     height:224px;
+    width:240px;
+    box-sizing:border-box;
+
+    float:left;
+}
+.profilePictureHomeBigCredit {
+    height:224px;
     width:224px;
-    border: 2px solid var(--baseColour);
+    margin-top:-2px;
+    margin-left:-2px;
+
+    border:2px solid var(--secondaryColour);
+    box-sizing:border-box;
 }
 
 @media only screen and (max-width: 768px) {
