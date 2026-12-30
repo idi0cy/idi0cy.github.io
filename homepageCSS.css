@@ -723,21 +723,14 @@ a:hover {
 }.scrollHighlightWrapper.shrunk2 > p {
     margin:0px;
 }.scrollHighlightWrapper.shrunk3 {
+    padding:0;
     padding-top:0;
     padding-bottom:0;
+    padding-left:0;
     animation: homepageBoxFocusCreditProfile 5s ease;
-}.scrollHighlightWrapper.flyinRight {
-    animation: homepageBoxFocusCreditProfile 5s ease,
-        flyInAnimation2 5s ease;
     animation-trigger: view();
     animation-timeline: view();
-    animation-range: entry 0% cover 50%;
-}.scrollHighlightWrapper.flyinLeft {
-    animation: homepageBoxFocusCreditProfile 5s ease,
-        flyInAnimation 5s ease;
-    animation-trigger: view();
-    animation-timeline: view();
-    animation-range: entry 0% cover 50%;
+    animation-range: 15% 100%;
 }
 
 @keyframes homepageBoxFocusThin {
@@ -815,10 +808,19 @@ a:hover {
     25% {
         border:2px dashed var(--tertiaryColour);
     }
-    100% {
-        border:2px dashed var(--tertiaryColour);
+    50% {
         background-color:var(--sideNavColourTrans);
         backdrop-filter:blur(2px);
+    }
+    74% {
+        border:2px dashed var(--tertiaryColour);
+    }
+    75% {
+        border:none;
+    }
+    100% {
+        background-color:transparent;
+        backdrop-filter: blur(0px);
     }
 }
 
@@ -1036,10 +1038,10 @@ a:hover {
     display:flex;
     justify-content:center;
     gap:32px;
-}
-.profileBoxCredits {
+}.profileBoxCredits {
     min-height:256px;
-    width:512px;
+    max-height:fit-content;
+    max-width:512px;
     padding:12px;
 
     display:flex;
@@ -1056,21 +1058,41 @@ a:hover {
     color:var(--baseColour);
     writing-mode: vertical-lr;
     text-orientation:mixed;
+    transform:scale(-1);
+}.verticalProfileHeader.otherWay {
+    transform:scale(1);
 }
-
 .pictureBoxAndStuff {
     height:144px;
     width:144px;
+}.pictureBoxAndStuff.left {
     float:left;
+}.pictureBoxAndStuff.right {
+    float:right;
 }
 .profilePictureHomeCredit {
     height: 128px;
     width: 128px;
     border:2px solid var(--tertiaryColour);
+}.profileBoxCreditText {
+    font-size:clamp(14px, 2.5vw, 24px);
 }
 
-.profileBoxCreditText {
-    font-size:clamp(14px, 2.5vw, 24px);
+.longProfileBoxHomepage {
+    width:100%;
+    min-height:256px;
+    padding:16px;
+}
+.bigPictureBox {
+    height:224px;
+    width:224px;
+    border: 2px solid var(--baseColour);
+}
+
+@media only screen and (max-width: 768px) {
+    .twoProfileWrapper {
+        flex-direction:column;
+    }
 }
 
 .sectionFour {
