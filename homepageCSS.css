@@ -1115,17 +1115,48 @@ a:hover {
 }
 .cleaveChildFirst {
     clip-path: polygon(0% 0%, 100% 0%, 100% 50%, 0% 50%);
-    /* animation: cleaveUp 2s ease;
-    animation-delay:5s;
-    animation-fill-mode: forwards; */
 }
 .cleaveChildSecond {
     clip-path: polygon(0% 100%, 100% 100%, 100% 50%, 0% 50%);
-    /* animation: cleaveDown 2s ease;
-    animation-delay:5s;
-    animation-fill-mode: forwards; */
+}
+.cleavedBorderBottom {
+    position:absolute;
+    top:50%;
+    left:0;
+    width:100%;
+    height:2px;
+    background-color: var(--baseColour);
+
+    transform:scaleY(0);
+    transform-origin:top;
+}.cleavedBorderTop {
+    position:absolute;
+    bottom:50%;
+    left:0;
+    width:100%;
+    height:2px;
+    background-color: var(--baseColour);
+
+    transform:scaleY(0);
+    transform-origin:bottom;
 }
 
+@keyframes appearBorder {
+    0% {
+        transform:scaleY(0);
+    }
+    100% {
+        transform:scaleY(1);
+    }
+}
+@keyframes startSlicing {
+    0% {
+        width:0;
+    }
+    100% {
+        width:150vw;
+    }
+}
 @keyframes cleaveUp {
     0% {
         opacity:1;
@@ -1155,7 +1186,11 @@ a:hover {
 }
 
 .profileReveal {
-
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    min-height:256px;
 }
 
 .aiAssistFakeout {
