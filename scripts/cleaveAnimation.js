@@ -1,5 +1,5 @@
 
-var firstFakeoutCleaved = false
+var firstFakeoutCleaved = false // Must be false to work properly
 
 const cleaveUp_1 = document.querySelector(".cleaveChildFirst")
 const cleaveDown_1 = document.querySelector(".cleaveChildSecond")
