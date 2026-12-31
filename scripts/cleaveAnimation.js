@@ -29,10 +29,10 @@ function cleave(index) {
 
     if (!targetFakeoutCleaved) {
         targetCleaver.style.animation = "startSlicing 1s cubic-bezier(.21,.41,.53,-0.25) .5s normal 1 forwards"
-        targetCleaveUp.style.animation = "cleaveUp 2s ease 2s normal 1 forwards"
-        targetCleaveDown.style.animation = "cleaveDown 2s ease 2s normal 1 forwards"
-        targetBorderBottom.style.animation = "appearBorder 0.5s ease 1.5s normal 1 forwards"
-        targetBorderTop.style.animation = "appearBorder 0.5s ease 1.5s normal 1 forwards"
+        targetCleaveUp.style.animation = "cleaveUp 2s ease 2.25s normal 1 forwards"
+        targetCleaveDown.style.animation = "cleaveDown 2s ease 2.25s normal 1 forwards"
+        targetBorderBottom.style.animation = "appearBorder 0.5s ease 1.75s normal 1 forwards"
+        targetBorderTop.style.animation = "appearBorder 0.5s ease 1.75s normal 1 forwards"
     }
 }
 
