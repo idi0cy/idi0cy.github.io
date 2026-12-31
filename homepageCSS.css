@@ -1141,6 +1141,29 @@ a:hover {
     transform-origin:bottom;
 }
 
+.creditCleaver {
+    position:absolute;
+    top:calc(50% - 12px);
+    right:-96px;
+    width:24px;
+    height:24px;
+    background-color:var(--baseColour);
+    clip-path: polygon(50% 0%, 0% 50%, 50% 100%, 100% 100%, 100% 0%);
+}.creditCleaver::after {
+    content:'';
+    position:absolute;
+    top:2px;
+    right:2px;
+    width:19px;
+    height:20px;
+    background-color:var(--dullColour);
+    background-image:linear-gradient(90deg, var(--secondaryColour), transparent);
+    clip-path: polygon(50% 0%, 0% 50%, 50% 100%, 100% 100%, 100% 0%);
+}
+
+@keyframes sparks {
+    
+}
 @keyframes appearBorder {
     0% {
         transform:scaleY(0);
@@ -1151,10 +1174,10 @@ a:hover {
 }
 @keyframes startSlicing {
     0% {
-        width:0;
+        transform:translateX(0px);
     }
     100% {
-        width:150vw;
+        transform:translateX(-110vw);
     }
 }
 @keyframes cleaveUp {

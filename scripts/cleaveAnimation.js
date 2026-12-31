@@ -5,8 +5,7 @@ const cleaveUp_1 = document.querySelector(".cleaveChildFirst")
 const cleaveDown_1 = document.querySelector(".cleaveChildSecond")
 const cleavedBorderTop_1 = document.querySelector(".cleavedBorderTop")
 const cleavedBorderBottom_1 = document.querySelector(".cleavedBorderBottom")
-
-console.log(cleavedBorderBottom_1)
+const creditCleaver_1 = document.querySelector(".creditCleaver.first")
 
 function cleave(index) {
     let targetFakeoutCleaved
@@ -14,23 +13,26 @@ function cleave(index) {
     let targetCleaveDown
     let targetBorderBottom
     let targetBorderTop
+    let targetCleaver
     if (index === 0) {
         targetCleaveUp = cleaveUp_1
         targetCleaveDown = cleaveDown_1
         targetBorderTop = cleavedBorderTop_1
         targetBorderBottom = cleavedBorderBottom_1
+        targetCleaver = creditCleaver_1
         targetFakeoutCleaved = firstFakeoutCleaved
         firstFakeoutCleaved = true
     } else if (index === 1) {
-        //idk like just capture the other variables needed in this here side of the function
+        
     }
 
-    if (!targetFakeoutCleaved) {
-        targetCleaveUp.style.animation = "cleaveUp 2s ease 0.5s normal 1 forwards"
-        targetCleaveDown.style.animation = "cleaveDown 2s ease 0.5s normal 1 forwards"
 
-        targetBorderBottom.style.animation = "appearBorder 0.5s ease 0s normal 1 forwards"
-        targetBorderTop.style.animation = "appearBorder 0.5s ease 0s normal 1 forwards"
+    if (!targetFakeoutCleaved) {
+        targetCleaver.style.animation = "startSlicing 1s cubic-bezier(.21,.41,.53,-0.25) .5s normal 1 forwards"
+        targetCleaveUp.style.animation = "cleaveUp 2s ease 2s normal 1 forwards"
+        targetCleaveDown.style.animation = "cleaveDown 2s ease 2s normal 1 forwards"
+        targetBorderBottom.style.animation = "appearBorder 0.5s ease 1.5s normal 1 forwards"
+        targetBorderTop.style.animation = "appearBorder 0.5s ease 1.5s normal 1 forwards"
     }
 }
 
