@@ -64,14 +64,13 @@ function cleave(index) {
         thirdFakeoutCleaved = true
     }
 
-
     if (!targetFakeoutCleaved) {
-        targetCleaver.style.animation = "startSlicing 2s cubic-bezier(.21,.41,.53,-0.25) .5s normal 1 forwards"
-        targetCleaveUp.style.animation = "cleaveUp 2s ease 3.25s normal 1 forwards"
-        targetCleaveDown.style.animation = "cleaveDown 2s ease 3.25s normal 1 forwards"
-        targetBorderBottom.style.animation = "appearBorder 0.5s ease 2.75s normal 1 forwards"
-        targetBorderTop.style.animation = "appearBorder 0.5s ease 2.75s normal 1 forwards"
-        targetProfileReveal.style.animation = "revealProfile 2s cubic-bezier(.73,.31,.22,1) 4.25s normal 1 forwards"
+        targetCleaver.style.animation = "startSlicing 1s cubic-bezier(.21,.41,.53,-0.25) .5s normal 1 forwards"
+        targetCleaveUp.style.animation = "cleaveUp 2s ease 2.25s normal 1 forwards"
+        targetCleaveDown.style.animation = "cleaveDown 2s ease 2.25s normal 1 forwards"
+        targetBorderBottom.style.animation = "appearBorder 0.5s ease 1.75s normal 1 forwards"
+        targetBorderTop.style.animation = "appearBorder 0.5s ease 1.75s normal 1 forwards"
+        targetProfileReveal.style.animation = "revealProfile 2s cubic-bezier(.73,.31,.22,1) 3.25s normal 1 forwards"
     }
 }
 
@@ -112,6 +111,9 @@ const cleavableObserver3 = new IntersectionObserver (
                 cleave(2)
             }
         })
+    },
+    {
+        threshold:1
     }
 )
 cleavableObserver3.observe(cleaveUp_3)
