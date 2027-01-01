@@ -1233,8 +1233,6 @@ a:hover {
     opacity:0;
     pointer-events:none;
     transform-origin:center;
-
-    /* background-color:var(--baseColour); */
 }
 @keyframes revealProfile {
     0% {

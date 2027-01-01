@@ -197,4 +197,3 @@ if (weAreSafe()) {
 } else {
     setScrollTriggers()
 }
-
