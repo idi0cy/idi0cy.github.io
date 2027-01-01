@@ -1,5 +1,5 @@
 
-var firstFakeoutCleaved = false // Must be false to work properly
+var firstFakeoutCleaved = false
 var secondFakeoutCleaved = false
 var thirdFakeoutCleaved = false
 
@@ -23,6 +23,14 @@ const cleavedBorderTop_3 = document.querySelector(".cleavedBorderTop.third")
 const cleavedBorderBottom_3 = document.querySelector(".cleavedBorderBottom.third")
 const creditCleaver_3 = document.querySelector(".creditCleaver.third")
 const profileReveal_3 = document.querySelector(".profileReveal.third")
+
+function weAreSafe() {
+    if (navigator.userAgent.includes("Chrome")) {
+        return false
+    } else {
+        return true
+    }
+}
 
 function cleave(index) {
     let targetFakeoutCleaved
@@ -63,7 +71,6 @@ function cleave(index) {
 
         thirdFakeoutCleaved = true
     }
-
     if (!targetFakeoutCleaved) {
         targetCleaver.style.animation = "startSlicing 1s cubic-bezier(.21,.41,.53,-0.25) .5s normal 1 forwards"
         targetCleaveUp.style.animation = "cleaveUp 2s ease 2.25s normal 1 forwards"
@@ -88,8 +95,6 @@ const cleavableObserver = new IntersectionObserver(
         threshold: 1
     }
 )
-cleavableObserver.observe(cleaveUp_1)
-
 const cleavableObserver2 = new IntersectionObserver (
     (elements) => {
         elements.forEach((cleavable) => {
@@ -102,8 +107,6 @@ const cleavableObserver2 = new IntersectionObserver (
         threshold:1
     }
 )
-cleavableObserver2.observe(cleaveUp_2)
-
 const cleavableObserver3 = new IntersectionObserver (
     (elements) => {
         elements.forEach((cleavable) => {
@@ -116,4 +119,82 @@ const cleavableObserver3 = new IntersectionObserver (
         threshold:1
     }
 )
-cleavableObserver3.observe(cleaveUp_3)
+
+function setScrollTriggers() {
+    //I hate this stuff why does chrome exist
+
+    cleaveUp_1.style.animation = "cleaveUp 2s ease 2.25s normal 1 forwards"
+    cleaveUp_1.style.animationTrigger = "--trigger play-once"
+    cleaveUp_1.parentElement.style.timelineTriggerName = "--trigger"
+    cleaveUp_1.parentElement.style.timelineTriggerSource = "view()"
+
+    cleaveDown_1.style.animation = "cleaveDown 2s ease 2.25s normal 1 forwards"
+    cleaveDown_1.style.animationTrigger = "--trigger play-once"
+
+    cleavedBorderTop_1.style.animation = "appearBorder 0.5s ease 1.75s normal 1 forwards"
+    cleavedBorderTop_1.style.animationTrigger = "--trigger play-once"
+    cleavedBorderTop_1.parentElement.style.timelineTriggerName = "--trigger"
+    cleavedBorderTop_1.parentElement.style.timelineTriggerSource = "view()"
+
+    cleavedBorderBottom_1.style.animation = "appearBorder 0.5s ease 1.75s normal 1 forwards"
+    cleavedBorderBottom_1.style.animationTrigger = "--trigger play-once"
+
+    creditCleaver_1.style.animation = "startSlicing 1s cubic-bezier(.21,.41,.53,-0.25) .5s normal 1 forwards"
+    creditCleaver_1.style.animationTrigger = "--trigger play-once"
+
+    profileReveal_1.style.animation = "revealProfile 2s cubic-bezier(.73,.31,.22,1) 3.25s normal 1 forwards"
+    profileReveal_1.style.animationTrigger = "--trigger play-once"
+
+    cleaveUp_2.style.animation = "cleaveUp 2s ease 2.25s normal 1 forwards"
+    cleaveUp_2.style.animationTrigger = "--trigger play-once"
+    cleaveUp_2.parentElement.style.timelineTriggerName = "--trigger"
+    cleaveUp_2.parentElement.style.timelineTriggerSource = "view()"
+
+    cleaveDown_2.style.animation = "cleaveDown 2s ease 2.25s normal 1 forwards"
+    cleaveDown_2.style.animationTrigger = "--trigger play-once"
+    
+    cleavedBorderTop_2.style.animation = "appearBorder 0.5s ease 1.75s normal 1 forwards"
+    cleavedBorderTop_2.style.animationTrigger = "--trigger play-once"
+    cleavedBorderTop_2.parentElement.style.timelineTriggerName = "--trigger"
+    cleavedBorderTop_2.parentElement.style.timelineTriggerSource = "view()"
+
+    cleavedBorderBottom_2.style.animation = "appearBorder 0.5s ease 1.75s normal 1 forwards"
+    cleavedBorderBottom_2.style.animationTrigger = "--trigger play-once"
+
+    creditCleaver_2.style.animation = "startSlicing 1s cubic-bezier(.21,.41,.53,-0.25) .5s normal 1 forwards"
+    creditCleaver_2.style.animationTrigger = "--trigger play-once"
+
+    profileReveal_2.style.animation = "revealProfile 2s cubic-bezier(.73,.31,.22,1) 3.25s normal 1 forwards"
+    profileReveal_2.style.animationTrigger = "--trigger play-once"
+
+    cleaveUp_3.style.animation = "cleaveUp 2s ease 2.25s normal 1 forwards"
+    cleaveUp_3.style.animationTrigger = "--trigger play-once"
+    cleaveUp_3.parentElement.style.timelineTriggerName = "--trigger"
+    cleaveUp_3.parentElement.style.timelineTriggerSource = "view()"
+
+    cleaveDown_3.style.animation = "cleaveDown 2s ease 2.25s normal 1 forwards"
+    cleaveDown_3.style.animationTrigger = "--trigger play-once"
+
+    cleavedBorderTop_3.style.animation = "appearBorder 0.5s ease 1.75s normal 1 forwards"
+    cleavedBorderTop_3.style.animationTrigger = "--trigger play-once"
+    cleavedBorderTop_3.parentElement.style.timelineTriggerName = "--trigger"
+    cleavedBorderTop_3.parentElement.style.timelineTriggerSource = "view()"
+
+    cleavedBorderBottom_3.style.animation = "appearBorder 0.5s ease 1.75s normal 1 forwards"
+    cleavedBorderBottom_3.style.animationTrigger = "--trigger play-once"
+
+    creditCleaver_3.style.animation = "startSlicing 1s cubic-bezier(.21,.41,.53,-0.25) .5s normal 1 forwards"
+    creditCleaver_3.style.animationTrigger = "--trigger play-once"
+    
+    profileReveal_3.style.animation = "revealProfile 2s cubic-bezier(.73,.31,.22,1) 3.25s normal 1 forwards"
+    profileReveal_3.style.animationTrigger = "--trigger play-once"
+}
+
+if (weAreSafe()) {
+    cleavableObserver.observe(cleaveUp_1)
+    cleavableObserver2.observe(cleaveUp_2)
+    cleavableObserver3.observe(cleaveUp_3)
+} else {
+    setScrollTriggers()
+}
+
